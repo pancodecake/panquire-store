@@ -577,6 +577,12 @@
   pointer-events: none;
 }
 
-.pq-model-menu-panel .pq-black-friday-sale-price {
+.pq-model-menu-card .pq-black-friday-sale-price {
+  grid-auto-flow: column;
+  align-items: center;
   font-size: min(1.25em, 4.5vw);
+}
+
+.pq-model-menu-card .pq-sale-future {
+  margin-inline-start: 0;
 }
