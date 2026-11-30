@@ -91,6 +91,10 @@
         "offer_scope": "On everything"
       }
     },
+    "holiday_showcase": {
+      "type": "pq-holiday-showcase",
+      "settings": {}
+    },
     "feature": {
       "type": "pq-feature",
       "blocks": {
@@ -331,6 +335,7 @@
     "hero",
     "benefits",
     "black_friday",
+    "holiday_showcase",
     "feature",
     "black_friday_story",
     "motorcycle_details",

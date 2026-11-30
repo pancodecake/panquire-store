@@ -1,0 +1,358 @@
+{%- liquid
+  assign campaign_now = 'now' | date: '%s' | plus: 0
+  assign model_handles = 't-02,t-03,t-01' | split: ','
+  assign matching_offers = 0
+-%}
+{%- if campaign_now < 1798790400 -%}
+  {%- capture model_lineup -%}
+    {%- for handle in model_handles -%}
+      {%- liquid
+        assign bike = all_products[handle]
+        if bike == blank
+          continue
+        endif
+        assign variant = bike.selected_or_first_available_variant
+        assign model_name = handle | upcase
+        assign model_type = 'Electric Dirt Bike'
+        case handle
+          when 't-02'
+            assign image = 'pq-holiday-t02.png'
+            assign image_width = 853
+            assign image_height = 809
+          when 't-03'
+            assign image = 'pq-holiday-t03.png'
+            assign image_width = 470
+            assign image_height = 663
+            assign model_type = 'Mini Electric Motorcycle'
+          when 't-01'
+            assign image = 'pq-holiday-t01.png'
+            assign image_width = 795
+            assign image_height = 824
+        endcase
+        if variant.compare_at_price != blank and variant.compare_at_price > variant.price
+          assign discount = variant.compare_at_price | minus: variant.price | times: 100.0 | divided_by: variant.compare_at_price | round
+          if discount == 32
+            assign matching_offers = matching_offers | plus: 1
+          endif
+        else
+          capture campaign_price
+            render 'pq-black-friday-sale-cents', amount: variant.price, product_handle: bike.handle
+          endcapture
+          if campaign_price != blank
+            assign matching_offers = matching_offers | plus: 1
+          endif
+        endif
+      -%}
+      <article class="pq-holiday__model pq-holiday__model--{{ handle }}">
+        <div class="pq-holiday__details">
+          <h3>{{ model_name }}</h3>
+          <p class="pq-holiday__type">{{ model_type }}</p>
+          <dl class="pq-holiday__specs">
+            <div>
+              <dt>Peak power</dt>
+              <dd>{% render 'pq-model-data', model: handle, field: 'Peak motor power' %}</dd>
+            </div>
+            <div>
+              <dt>Battery</dt>
+              <dd>{% render 'pq-model-data', model: handle, field: 'Battery voltage' %}<span>{% render 'pq-model-data', model: handle, field: 'Battery capacity' %}</span></dd>
+            </div>
+            <div>
+              <dt>Top speed</dt>
+              <dd>{% render 'pq-model-data', model: handle, field: 'Maximum speed' %}</dd>
+            </div>
+          </dl>
+          <div class="pq-holiday__price">
+            {% render 'pq-local-money',
+              amount: variant.price,
+              compare_at_price: variant.compare_at_price,
+              product_handle: bike.handle,
+              with_currency: true,
+              show_sale_treatment: true
+            %}
+          </div>
+        </div>
+        <a class="pq-holiday__bike" href="{{ bike.url }}" aria-label="{{ bike.title | escape }}">
+          <img
+            src="{{ image | asset_url }}"
+            width="{{ image_width }}"
+            height="{{ image_height }}"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          >
+        </a>
+      </article>
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- if model_lineup != blank -%}
+    <section class="pq pq-holiday" aria-labelledby="HolidayShowcase-{{ section.id }}">
+      <div class="pq-holiday__backdrop" aria-hidden="true">
+        <img src="{{ 'pq-holiday-chevron.png' | asset_url }}" width="1672" height="941" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="pq-holiday__scene">
+        <header class="pq-holiday__heading">
+          <p class="pq-holiday__wordmark">{{ settings.pq_store_name | default: 'Panquire' | escape }}</p>
+          <h2 id="HolidayShowcase-{{ section.id }}">Holiday Sale</h2>
+        </header>
+        {% if matching_offers == model_handles.size %}
+          <p class="pq-holiday__offer"><span>All items</span><strong>−32%</strong></p>
+        {% endif %}
+        {{ model_lineup }}
+      </div>
+    </section>
+  {%- endif -%}
+{%- endif -%}
+
+{% stylesheet %}
+  .pq-holiday {
+    --pq-holiday-gold: #e9ab51;
+    position: relative;
+    isolation: isolate;
+    background: #080808;
+    color: #fff;
+    text-align: center;
+  }
+
+  .pq-holiday__backdrop {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .pq-holiday__backdrop img {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: fill;
+    filter: brightness(.76);
+  }
+
+  .pq-holiday__scene {
+    display: grid;
+    grid-template-areas: 'heading' 'offer' 't02' 't03' 't01';
+    gap: 24px;
+    inline-size: min(calc(100% - 32px), 480px);
+    margin-inline: auto;
+    padding-block: clamp(20px, 2vw, 38px) clamp(32px, 4vw, 72px);
+  }
+
+  .pq-holiday__heading {
+    grid-area: heading;
+  }
+
+  .pq-holiday__heading .pq-holiday__wordmark,
+  .pq-holiday .pq-holiday__heading h2 {
+    color: var(--pq-holiday-gold);
+    font-family: var(--pq-heading-font);
+    text-shadow: .045em .055em #080808b3;
+  }
+
+  .pq-holiday__heading .pq-holiday__wordmark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .38em;
+    font-size: clamp(27px, 3.3vw, 64px);
+    font-weight: 800;
+    font-style: italic;
+    line-height: 1.05;
+  }
+
+  .pq-holiday__wordmark::before,
+  .pq-holiday__wordmark::after {
+    content: '';
+    inline-size: 1.45em;
+    block-size: 2px;
+    background: var(--pq-holiday-gold);
+  }
+
+  .pq-holiday .pq-holiday__heading h2 {
+    margin-block-start: .12em;
+    font-size: clamp(34px, 5.7vw, 112px);
+    font-weight: 900;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  .pq-holiday__offer {
+    grid-area: offer;
+    justify-self: center;
+    align-self: start;
+    padding-block-end: .15em;
+    border-block-end: 2px solid var(--pq-holiday-gold);
+    font: italic 850 clamp(25px, 3.4vw, 66px)/1.05 var(--pq-heading-font);
+    text-transform: uppercase;
+    text-shadow: .04em .05em #080808b3;
+  }
+
+  .pq-holiday__offer strong {
+    display: block;
+    color: var(--pq-holiday-gold);
+  }
+
+  .pq-holiday__model {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(12px, 1vw, 20px);
+    min-inline-size: 0;
+  }
+
+  .pq-holiday__model--t-02 { grid-area: t02; --pq-tire-position: 63%; }
+  .pq-holiday__model--t-01 { grid-area: t01; --pq-tire-position: 14%; }
+  .pq-holiday__model--t-03 { grid-area: t03; --pq-tire-position: 38%; }
+  .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { order: -1; inline-size: 58%; }
+
+  .pq-holiday__details {
+    inline-size: 100%;
+    text-shadow: 0 2px 8px #000, 0 0 12px #0008;
+  }
+
+  .pq-holiday__details h3 {
+    color: var(--pq-holiday-gold);
+    font-size: clamp(28px, 2.75vw, 52px);
+    font-style: italic;
+    font-weight: 900;
+    line-height: 1.02;
+  }
+
+  .pq-holiday__type {
+    margin-block-start: 4px;
+    font-size: clamp(17px, 1.35vw, 26px);
+    font-weight: 700;
+    line-height: 1.12;
+  }
+
+  .pq-holiday__specs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: clamp(10px, .9vw, 18px) auto;
+  }
+
+  .pq-holiday__specs div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 3px;
+    padding-inline: 4px;
+  }
+
+  .pq-holiday__specs div + div {
+    border-inline-start: 1px solid var(--pq-holiday-gold);
+  }
+
+  .pq-holiday__specs dt {
+    font-size: clamp(10px, .78vw, 15px);
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+
+  .pq-holiday__specs dd {
+    font-size: clamp(16px, 1.5vw, 29px);
+    font-weight: 800;
+    line-height: 1.08;
+  }
+
+  .pq-holiday__specs dd span {
+    display: block;
+    font-size: .64em;
+    font-weight: 600;
+  }
+
+  .pq-holiday__price {
+    font-size: clamp(17px, 1.45vw, 28px);
+    line-height: 1.15;
+  }
+
+  .pq-holiday__price .pq-sale-future { margin-inline-start: 0; }
+
+  .pq-holiday__price .pq-sale-current {
+    display: inline-block;
+    font-style: italic;
+    text-shadow: none;
+  }
+
+  .pq-holiday__price .pq-sale-current::before {
+    inset-inline-end: 0;
+    border-radius: 999px;
+    background: var(--pq-holiday-gold);
+    transform: none;
+  }
+
+  .pq-holiday__price .pq-sale-current--without-badge { padding-inline: 1.25em; }
+  .pq-holiday__price .pq-sale-current--without-badge::before { inset-inline-start: 0; }
+
+  .pq-holiday__price .pq-sale-badge--percent {
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #fff;
+    font-size: .61em;
+    inline-size: 3.45em;
+    block-size: 3.45em;
+  }
+
+  .pq-holiday .pq-holiday__bike {
+    position: relative;
+    display: block;
+    inline-size: min(100%, 365px);
+    min-block-size: 44px;
+    border-radius: 4px;
+  }
+
+  .pq-holiday .pq-holiday__bike:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+  }
+
+  .pq-holiday__bike::before {
+    content: '';
+    position: absolute;
+    inset-block-end: -1%;
+    inset-inline-start: var(--pq-tire-position);
+    inline-size: 27%;
+    block-size: 4%;
+    border-radius: 50%;
+    background: #000c;
+    filter: blur(5px);
+    transform: translateX(-50%);
+  }
+
+  .pq-holiday__bike img {
+    position: relative;
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  @media (min-width: 990px) {
+    .pq-holiday__scene {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-areas: 'heading heading heading' 't02 offer t01' 't02 t03 t01';
+      column-gap: clamp(16px, 2.4vw, 46px);
+      row-gap: clamp(10px, 1.1vw, 22px);
+      inline-size: min(78%, 1420px);
+    }
+
+    .pq-holiday .pq-holiday__bike { inline-size: 100%; }
+    .pq-holiday__model--t-03 { margin-block-start: clamp(14px, 2vw, 38px); }
+  }
+
+  @media (max-width: 989px) {
+    .pq-holiday__backdrop img {
+      inline-size: 150%;
+      max-inline-size: none;
+      margin-inline-start: -25%;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Holiday sale showcase",
+  "enabled_on": { "templates": ["index"] },
+  "presets": [{ "name": "Holiday sale showcase" }]
+}
+{% endschema %}
