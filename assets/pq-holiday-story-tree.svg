@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="622" height="865" viewBox="22 30 622 865" fill="none">
+  <title>Christmas tree with five independently recolorable sections</title>
+  <desc>Transparent SVG. Five horizontal groups follow the reference red guide lines. Edit each group's stroke to a hex color or keep the original gradient. The red guides are not included.</desc>
+  <defs>
+<linearGradient id="gold" x1="330" y1="45" x2="330" y2="883" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F1D681"/>
+      <stop offset="0.28" stop-color="#E6C478"/>
+      <stop offset="0.62" stop-color="#D8B46A"/>
+      <stop offset="1" stop-color="#C7A063"/>
+    </linearGradient>
+    <clipPath id="clip-star" clipPathUnits="userSpaceOnUse"><rect x="22" y="30" width="622" height="154"/></clipPath>
+    <clipPath id="clip-upper" clipPathUnits="userSpaceOnUse"><rect x="22" y="184" width="622" height="175"/></clipPath>
+    <clipPath id="clip-middle" clipPathUnits="userSpaceOnUse"><rect x="22" y="359" width="622" height="180"/></clipPath>
+    <clipPath id="clip-lower" clipPathUnits="userSpaceOnUse"><rect x="22" y="539" width="622" height="172"/></clipPath>
+    <clipPath id="clip-base" clipPathUnits="userSpaceOnUse"><rect x="22" y="711" width="622" height="184"/></clipPath>
+  </defs>
+  <!-- Change the stroke attribute of any section to a color, e.g. #FFFFFF. -->
+  <g id="section-1-star" clip-path="url(#clip-star)" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M335 46 L352 93 L401 93 L361 125 L377 175 L335 147 L293 175 L309 125 L269 93 L318 93 Z"/>
+    <path d="M335 158 C332 229 264 294 192 356 C219 366 250 368 274 356 C237 423 183 482 119 521 C162 542 203 543 244 521 C197 600 125 664 36 711 C102 745 174 755 229 723"/>
+    <path d="M335 158 C338 229 406 294 478 356 C451 366 420 368 396 356 C433 423 487 482 551 521 C508 542 467 543 426 521 C473 600 545 664 634 711 C568 745 496 755 441 723"/>
+  </g>
+  <g id="section-2-upper" clip-path="url(#clip-upper)" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M335 158 C332 229 264 294 192 356 C219 366 250 368 274 356 C237 423 183 482 119 521 C162 542 203 543 244 521 C197 600 125 664 36 711 C102 745 174 755 229 723"/>
+    <path d="M335 158 C338 229 406 294 478 356 C451 366 420 368 396 356 C433 423 487 482 551 521 C508 542 467 543 426 521 C473 600 545 664 634 711 C568 745 496 755 441 723"/>
+  </g>
+  <g id="section-3-middle" clip-path="url(#clip-middle)" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M335 158 C332 229 264 294 192 356 C219 366 250 368 274 356 C237 423 183 482 119 521 C162 542 203 543 244 521 C197 600 125 664 36 711 C102 745 174 755 229 723"/>
+    <path d="M335 158 C338 229 406 294 478 356 C451 366 420 368 396 356 C433 423 487 482 551 521 C508 542 467 543 426 521 C473 600 545 664 634 711 C568 745 496 755 441 723"/>
+  </g>
+  <g id="section-4-lower" clip-path="url(#clip-lower)" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M335 158 C332 229 264 294 192 356 C219 366 250 368 274 356 C237 423 183 482 119 521 C162 542 203 543 244 521 C197 600 125 664 36 711 C102 745 174 755 229 723"/>
+    <path d="M335 158 C338 229 406 294 478 356 C451 366 420 368 396 356 C433 423 487 482 551 521 C508 542 467 543 426 521 C473 600 545 664 634 711 C568 745 496 755 441 723"/>
+  </g>
+  <g id="section-5-base" clip-path="url(#clip-base)" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M335 158 C332 229 264 294 192 356 C219 366 250 368 274 356 C237 423 183 482 119 521 C162 542 203 543 244 521 C197 600 125 664 36 711 C102 745 174 755 229 723"/>
+    <path d="M335 158 C338 229 406 294 478 356 C451 366 420 368 396 356 C433 423 487 482 551 521 C508 542 467 543 426 521 C473 600 545 664 634 711 C568 745 496 755 441 723"/>
+    <path d="M177 826 C230 826 280 800 316 778 L316 882"/>
+    <path d="M493 826 C440 826 390 800 354 778 L354 882"/>
+  </g>
+</svg>

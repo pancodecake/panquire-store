@@ -1,0 +1,312 @@
+{%- liquid
+  assign campaign_end = 1798790400
+  assign campaign_now = 'now' | date: '%s' | plus: 0
+-%}
+{% if campaign_now < campaign_end %}
+  <section class="pq-holiday-sales-story" aria-labelledby="HolidaySalesStory-{{ section.id }}">
+    <div class="pq-holiday-sales-story__composition">
+      <img
+        class="pq-holiday-sales-story__tree"
+        src="{{ 'pq-holiday-story-tree.svg' | asset_url }}"
+        alt=""
+        width="622"
+        height="865"
+        loading="lazy"
+        decoding="async"
+      >
+
+      <header class="pq-holiday-sales-story__header">
+        <h2 id="HolidaySalesStory-{{ section.id }}">
+          <span class="pq-holiday-sales-story__brand">Panquire's</span>
+          <span class="pq-holiday-sales-story__headline">Holiday Sale</span>
+          <span class="pq-holiday-sales-story__subtitle">Electric Dirt Bike</span>
+        </h2>
+      </header>
+
+      <div class="pq-holiday-sales-story__grid">
+        <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--opening">
+          <p>
+            This is our brand Panquire's
+            <em class="pq-holiday-sales-story__first">first-ever <strong>Holiday Sale</strong></em>
+            so we decided to
+            <strong class="pq-holiday-sales-story__statement">Make it count</strong>
+          </p>
+        </div>
+
+        <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--stock">
+          <p>Limited discounted stock</p>
+          <p class="pq-holiday-sales-story__allocation">
+            <strong>250</strong>
+            <span><b>E-dirt bikes</b><br>per model</span>
+          </p>
+          <p>For riders who value<br><span class="pq-holiday-sales-story__gold">battery, power and <strong>price</strong></span></p>
+        </div>
+
+        <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--discount">
+          <p>We calculated the maximum<br>discount we could offer:</p>
+          <p class="pq-holiday-sales-story__rate"><strong>−32%</strong></p>
+          <p>This exact discount allows us to<br>break even and you to save money</p>
+        </div>
+
+        <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--availability">
+          <p>The discount</p>
+          <p class="pq-holiday-sales-story__statement pq-holiday-sales-story__gold"><strong>Won't end</strong></p>
+          <p>
+            until the entire stock is
+            <strong class="pq-holiday-sales-story__statement">Sold out</strong>
+            or {{ campaign_end | date: '%B %e, %Y' }}, whichever comes first.
+          </p>
+        </div>
+
+        <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--comparison">
+          <p>
+            Our electric dirt bikes might not have the branding of Sur-Ron or the price of Qronge,
+            but we prefer to stay right in the middle.
+            <em>Just within your reach</em>
+          </p>
+        </div>
+
+        <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--greeting">
+          <p><em><span>Merry Christmas and</span><br>Happy Holidays, Riders!</em></p>
+          <div class="pq-holiday-sales-story__ornament">
+            <img
+              src="{{ 'pq-holiday-story-mistletoe.svg' | asset_url }}"
+              alt=""
+              width="68"
+              height="68"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endif %}
+
+{% stylesheet %}
+  .pq-holiday-sales-story {
+    --pq-holiday-night: #0b0c0e;
+    --pq-holiday-charcoal: #17181b;
+    --pq-holiday-red: #a92f36;
+    --pq-holiday-cranberry: #87242d;
+    --pq-holiday-bronze: #c5944e;
+    --pq-holiday-cream: #fff5e7;
+    padding-block: clamp(2.75rem, 6vw, 5.5rem);
+    background: linear-gradient(180deg, var(--color-bg-page, #0b0c0e), var(--pq-holiday-night) 18% 85%, var(--color-bg-page, #0b0c0e));
+    color: var(--pq-holiday-cream);
+    font: 400 clamp(1rem, 1.55vw, 1.45rem)/1.4 var(--pq-body-font);
+    text-align: center;
+  }
+
+  .pq-holiday-sales-story__composition {
+    position: relative;
+    isolation: isolate;
+    container-type: inline-size;
+    width: var(--pq-content-width, calc(100% - 2rem));
+    margin-inline: auto;
+  }
+
+  .pq-holiday-sales-story__tree {
+    position: absolute;
+    z-index: 1;
+    inset: 0 0 auto;
+    width: min(78%, 53rem);
+    height: calc(100% - 1rem);
+    margin: clamp(4rem, 7vw, 8rem) auto 0;
+    object-fit: contain;
+    object-position: 50% 100%;
+    opacity: .33;
+    pointer-events: none;
+  }
+
+  .pq-holiday-sales-story__header {
+    position: relative;
+    z-index: 2;
+    margin-block-end: clamp(.5rem, 1.3vw, 1rem);
+  }
+
+  .pq-holiday-sales-story .pq-holiday-sales-story__header h2 {
+    display: grid;
+    gap: .2em;
+    margin: 0;
+    color: var(--pq-holiday-bronze);
+    font: 700 clamp(1.35rem, 3.2cqi, 2.65rem)/1.12 var(--pq-heading-font);
+    text-wrap: balance;
+  }
+
+  .pq-holiday-sales-story .pq-holiday-sales-story__header h2 > span {
+    color: inherit;
+    -webkit-text-fill-color: currentColor;
+  }
+
+  .pq-holiday-sales-story .pq-holiday-sales-story__header h2 > .pq-holiday-sales-story__headline {
+    color: #e45459;
+    font-size: clamp(2.35rem, 6.1cqi, 5.2rem);
+    font-weight: 800;
+    line-height: .98;
+    letter-spacing: -.045em;
+    text-transform: uppercase;
+  }
+
+  .pq-holiday-sales-story__brand { font-style: italic; }
+  .pq-holiday-sales-story__subtitle { font-weight: 400; }
+
+  .pq-holiday-sales-story__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(.3rem, .65cqi, .7rem);
+    border-block-start: 1px solid color-mix(in srgb, var(--pq-holiday-bronze) 57%, transparent);
+  }
+
+  .pq-holiday-sales-story__panel {
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: .45em;
+    min-width: 0;
+    padding: clamp(1.4rem, 3.1cqi, 3.2rem);
+    border-radius: .25rem;
+    background: var(--pq-holiday-charcoal);
+  }
+
+  .pq-holiday-sales-story__panel > * {
+    position: relative;
+    z-index: 2;
+    max-width: 100%;
+    margin: 0;
+    text-wrap: pretty;
+  }
+
+  .pq-holiday-sales-story__first,
+  .pq-holiday-sales-story__statement {
+    display: block;
+    margin-block: .36em;
+  }
+
+  .pq-holiday-sales-story__first,
+  .pq-holiday-sales-story__gold { color: var(--pq-holiday-bronze); }
+
+  .pq-holiday-sales-story__first strong,
+  .pq-holiday-sales-story__statement { text-transform: uppercase; }
+
+  .pq-holiday-sales-story__statement {
+    font: 800 clamp(1.6rem, 4.1cqi, 3.9rem)/1.04 var(--pq-heading-font);
+    letter-spacing: -.037em;
+    text-wrap: balance;
+  }
+
+  .pq-holiday-sales-story__panel--opening .pq-holiday-sales-story__statement {
+    font-size: clamp(1.6rem, 3.7cqi, 3.5rem);
+  }
+
+  .pq-holiday-sales-story__panel--stock {
+    background: linear-gradient(145deg, #b83a40, var(--pq-holiday-red));
+  }
+
+  .pq-holiday-sales-story__panel--stock .pq-holiday-sales-story__gold,
+  .pq-holiday-sales-story__panel--greeting span { color: #f6d394; }
+
+  .pq-holiday-sales-story__allocation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .25em .65em;
+  }
+
+  .pq-holiday-sales-story__allocation > strong {
+    color: #f6d394;
+    font: 800 clamp(3.5rem, 9cqi, 8.25rem)/.95 var(--pq-heading-font);
+    letter-spacing: -.04em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pq-holiday-sales-story__allocation > span {
+    padding-inline-start: .65em;
+    border-inline-start: 1px solid currentColor;
+    line-height: 1.15;
+    text-align: start;
+  }
+
+  .pq-holiday-sales-story__panel--discount {
+    background: linear-gradient(148deg, #c99b55, var(--pq-holiday-bronze) 66%, #b38340);
+    color: #1e150e;
+  }
+
+  .pq-holiday-sales-story__rate {
+    font: 800 clamp(4.2rem, 11cqi, 10rem)/.9 var(--pq-heading-font);
+    letter-spacing: -.05em;
+    white-space: nowrap;
+  }
+
+  .pq-holiday-sales-story__panel--comparison {
+    justify-items: start;
+    background: transparent;
+    text-align: start;
+  }
+
+  .pq-holiday-sales-story__panel--comparison p {
+    padding-inline-start: .8em;
+    border-inline-start: 1px solid var(--pq-holiday-bronze);
+  }
+
+  .pq-holiday-sales-story__panel--comparison em,
+  .pq-holiday-sales-story__panel--greeting em {
+    display: block;
+    font: italic 700 clamp(1.4rem, 2.85cqi, 2.8rem)/1.18 var(--pq-heading-font);
+  }
+
+  .pq-holiday-sales-story__panel--comparison em {
+    margin-block-start: .5em;
+    color: var(--pq-holiday-bronze);
+  }
+
+  .pq-holiday-sales-story__panel--greeting {
+    gap: .65em;
+    background: linear-gradient(145deg, #962b32, var(--pq-holiday-cranberry));
+  }
+
+  .pq-holiday-sales-story__ornament {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: start;
+    gap: .35em;
+    width: min(90%, 25rem);
+  }
+
+  .pq-holiday-sales-story__ornament::before,
+  .pq-holiday-sales-story__ornament::after {
+    content: "";
+    height: 1px;
+    margin-block-start: .35em;
+    background: currentColor;
+    opacity: .8;
+  }
+
+  .pq-holiday-sales-story__ornament img {
+    display: block;
+    width: clamp(2.6rem, 6cqi, 4.25rem);
+    height: auto;
+  }
+
+  @media (max-width: 42rem) {
+    .pq-holiday-sales-story__grid { grid-template-columns: minmax(0, 1fr); }
+    .pq-holiday-sales-story__tree {
+      inset-block-start: 26%;
+      height: auto;
+      width: 100%;
+      margin: 0 auto;
+      opacity: .22;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Holiday Sale story",
+  "enabled_on": { "templates": ["index"] },
+  "settings": [],
+  "presets": [{ "name": "Holiday Sale story" }]
+}
+{% endschema %}

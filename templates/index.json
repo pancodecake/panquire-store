@@ -166,8 +166,8 @@
         "spacing": 70
       }
     },
-    "black_friday_story": {
-      "type": "pq-black-friday-story",
+    "holiday_sales_story": {
+      "type": "pq-holiday-sales-story",
       "settings": {}
     },
     "motorcycle_details": {
@@ -337,7 +337,7 @@
     "black_friday",
     "holiday_showcase",
     "feature",
-    "black_friday_story",
+    "holiday_sales_story",
     "motorcycle_details",
     "experts",
     "electricDirtBikeGuide",
