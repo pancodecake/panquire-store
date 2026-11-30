@@ -70,23 +70,7 @@
 .pq-placeholder { display: grid; place-items: center; width: 100%; height: 100%; min-height: inherit; background: var(--pq-placeholder); color: var(--pq-placeholder-ink); }
 .pq-placeholder span { padding: 12px; font: 400 12px/1.5 var(--pq-body-font); text-align: center; letter-spacing: .04em; }
 .pq-image { display: block; width: 100%; height: 100%; object-fit: cover; }
-.pq-announcement { position: relative; padding: 7px 24px; background: var(--color-bg-surface); color: var(--color-text-secondary); border-bottom: 1px solid var(--color-border); text-align: center; font-size: 12px; font-weight: 600; }
-.pq-announcement::after {
-  content: '';
-  position: absolute;
-  z-index: 1;
-  inset: 100% 0 auto;
-  block-size: 8px;
-  pointer-events: none;
-  background: linear-gradient(#edf3fa, #afc7dc);
-  clip-path: polygon(
-    0 0, 100% 0, 100% 14%, 95% 15%, 94% 68%, 93.5% 20%,
-    92% 24%, 91.5% 48%, 91% 16%, 81% 13%, 80% 40%, 79.5% 14%,
-    63% 13%, 62% 54%, 61.5% 17%, 41% 14%, 40% 40%, 39.5% 16%,
-    24% 14%, 23% 56%, 22.5% 17%, 10% 18%, 9% 100%, 8.5% 22%,
-    7% 24%, 6.5% 58%, 6% 15%, 0 13%
-  );
-}
+.pq-announcement { padding: 7px 24px; background: var(--color-bg-surface); color: var(--color-text-secondary); border-bottom: 1px solid var(--color-border); text-align: center; font-size: 12px; font-weight: 600; }
 .pq-header { background: rgb(8 9 11 / .96); border-bottom: 1px solid var(--color-border); position: relative; }
 .pq-header-row:has(.pq-model-menu) { position: static; }
 .pq-model-menu { position: relative; }
@@ -302,13 +286,6 @@
 .pq-email-row input { min-width: 0; width: 100%; padding: 8px 14px; color: #fff; background: transparent; border: 0; border-radius: 999px; font-size: 16px; }
 .pq-email-row button { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--color-action-solid); color: var(--color-text-on-action); }
 .pq-footer { padding-block: 0 30px; border-top: 1px solid var(--pq-line); }
-.pq-footer-snow {
-  block-size: clamp(36px, 6vw, 84px);
-  background:
-    radial-gradient(ellipse 67% 173% at 62% 214%, #b9c8dd 64%, #dce5f1 86%, #f7faff 99%, transparent 100%),
-    radial-gradient(ellipse 56% 142% at 11% 164%, #adbed5 60%, #d4e0ed 88%, #f3f7fc 99%, transparent 100%),
-    radial-gradient(ellipse 61% 126% at 78% 131%, #b5c4da 50%, #d5e0ef 84%, #edf3fa 99%, transparent 100%);
-}
 .pq-footer-lead { padding-block: 42px; background: var(--color-bg-surface); border-bottom: 1px solid var(--pq-line); }
 .pq-footer-lead__layout { display: grid; grid-template-columns: minmax(220px,.68fr) minmax(440px,1.32fr); align-items: center; gap: clamp(52px,8vw,112px); }
 .pq-footer-identity { display: grid; align-content: start; justify-items: start; gap: 22px; min-width: 0; }
