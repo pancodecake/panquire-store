@@ -86,7 +86,7 @@
     "black_friday": {
       "type": "pq-black-friday",
       "settings": {
-        "heading": "Black Friday",
+        "heading": "Holiday Sale",
         "offer": "32% off",
         "offer_scope": "On everything"
       }
