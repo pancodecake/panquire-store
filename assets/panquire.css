@@ -533,62 +533,50 @@
 .pq-black-friday-sale-price {
   display: inline-grid;
   justify-items: center;
-  gap: .32em;
-  padding: 0 .8em 1em;
+  gap: .42em;
+  font-family: var(--pq-body-font);
+  font-style: normal;
   line-height: 1.15;
+  letter-spacing: normal;
   vertical-align: middle;
   white-space: nowrap;
 }
 .pq-sale-future {
+  margin-inline-start: .85em;
+  color: #fff;
+  font-size: .9em;
+  font-weight: 400;
+  text-decoration: line-through #f47767;
+  text-decoration-thickness: max(1px, .08em);
+}
+.pq-sale-current {
   position: relative;
-  color: white;
-  font-size: .72em;
-  font-weight: 700;
+  isolation: isolate;
+  padding: .32em 1.25em .32em 2.65em;
+  color: #080808;
+  font-weight: 900;
 }
-.pq-sale-future::after {
-  content: "";
+.pq-sale-current::before {
+  content: '';
   position: absolute;
-  inset-inline: -.28em;
-  inset-block-start: 50%;
-  block-size: max(2px, .09em);
-  background: #A97832;
-  transform: translateY(-50%) rotate(7deg);
-  pointer-events: none;
+  inset: 0 .3em 0 1.1em;
+  z-index: -1;
+  border-radius: .48em;
+  background: #cd9146;
+  transform: skewX(-20deg);
 }
-.pq-sale-current { position: relative; isolation: isolate; color: #080808; padding: .25em .75em; font-weight: 800; }
-.pq-sale-current::before { content: ""; position: absolute; inset: 0 .15em; z-index: -1; transform: skewX(-22deg); background: #A97832; }
 
 .pq-sale-badge {
   position: absolute;
-  inset-block-end: 0;
+  inset-block-start: 50%;
   left: 0;
-  inline-size: 1.8em;
+  inline-size: 2.35em;
   max-inline-size: none;
-  block-size: 1.8em;
-  transform: translate(-50%, 50%);
+  block-size: 2.35em;
+  transform: translateY(-50%);
   pointer-events: none;
 }
 
 .pq-model-menu-panel .pq-black-friday-sale-price {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: .16em .45em;
-  padding: 0;
-  font-size: min(1.5em, 5vw);
+  font-size: min(1.25em, 4.5vw);
 }
-.pq-model-menu-panel .pq-sale-future { font-size: 1em; font-weight: 400; }
-.pq-model-menu-panel .pq-sale-future::after {
-  inset-inline: 0;
-  block-size: 2px;
-  background: #f4a000;
-  transform: translateY(-50%) rotate(-11deg);
-}
-.pq-model-menu-panel .pq-sale-current {
-  display: inline-flex;
-  align-items: baseline;
-  gap: .15em;
-  padding: 0;
-  color: #f4a000;
-}
-.pq-model-menu-panel .pq-sale-current::before { content: none; }
