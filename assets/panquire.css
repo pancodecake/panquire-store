@@ -294,6 +294,11 @@
 .pq-email-row input { min-width: 0; width: 100%; padding: 8px 14px; color: #fff; background: transparent; border: 0; border-radius: 999px; font-size: 16px; }
 .pq-email-row button { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--color-action-solid); color: var(--color-text-on-action); }
 .pq-footer { padding-block: 0 30px; border-top: 1px solid var(--pq-line); }
+.pq-footer-snowdrift {
+  --pq-snowdrift-width: clamp(640px, 62vw, 1440px);
+  block-size: calc(var(--pq-snowdrift-width) / 6);
+  background: var(--pq-footer-snowdrift-image) center bottom / var(--pq-snowdrift-width) auto repeat-x;
+}
 .pq-footer-lead { padding-block: 42px; background: var(--color-bg-surface); border-bottom: 1px solid var(--pq-line); }
 .pq-footer-lead__layout { display: grid; grid-template-columns: minmax(220px,.68fr) minmax(440px,1.32fr); align-items: center; gap: clamp(52px,8vw,112px); }
 .pq-footer-identity { display: grid; align-content: start; justify-items: start; gap: 22px; min-width: 0; }

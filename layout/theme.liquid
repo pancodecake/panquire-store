@@ -223,6 +223,11 @@
       <footer>
         {%- sections 'footer-group' -%}
       </footer>
+      <div
+        class="pq-footer-snowdrift"
+        style="--pq-footer-snowdrift-image: url('{{ 'pq-footer-snowdrift.png' | asset_url }}');"
+        aria-hidden="true"
+      ></div>
     </div>
 
     {% render 'pq-falling-particles' %}
