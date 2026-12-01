@@ -12,10 +12,11 @@
           continue
         endif
         assign variant = bike.selected_or_first_available_variant
-        assign model_name = handle | upcase
+        assign details_handle = handle
         assign model_type = 'Electric Dirt Bike'
         case handle
           when 't-02'
+            assign details_handle = 't-01'
             assign image = 'pq-holiday-t02.png'
             assign image_width = 853
             assign image_height = 809
@@ -46,20 +47,20 @@
       <article class="pq-holiday__model pq-holiday__model--{{ handle }}">
         <div class="pq-holiday__model-copy">
           <div class="pq-holiday__details">
-            <h3>{{ model_name }}</h3>
+            <h3>{{ details_handle | upcase }}</h3>
             <p class="visually-hidden">{{ model_type }}</p>
             {%- liquid
               capture peak_power
-                render 'pq-model-data', model: handle, field: 'Peak motor power'
+                render 'pq-model-data', model: details_handle, field: 'Peak motor power'
               endcapture
               capture battery_voltage
-                render 'pq-model-data', model: handle, field: 'Battery voltage'
+                render 'pq-model-data', model: details_handle, field: 'Battery voltage'
               endcapture
               capture battery_capacity
-                render 'pq-model-data', model: handle, field: 'Battery capacity'
+                render 'pq-model-data', model: details_handle, field: 'Battery capacity'
               endcapture
               capture top_speed
-                render 'pq-model-data', model: handle, field: 'Maximum speed'
+                render 'pq-model-data', model: details_handle, field: 'Maximum speed'
               endcapture
               assign power_unit = 'W'
               if peak_power contains 'kW'
