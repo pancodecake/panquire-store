@@ -127,10 +127,12 @@
           <p class="pq-holiday__wordmark">{{ settings.pq_store_name | default: 'Panquire' | escape }}</p>
           <h2 id="HolidayShowcase-{{ section.id }}">Holiday Sale</h2>
         </header>
-        {% if matching_offers == model_handles.size %}
-          <p class="pq-holiday__offer"><span>All items</span><strong>−32%</strong></p>
-        {% endif %}
-        {{ model_lineup }}
+        <div class="pq-holiday__lineup">
+          {% if matching_offers == model_handles.size %}
+            <p class="pq-holiday__offer"><span>All items</span><strong>−32%</strong></p>
+          {% endif %}
+          {{ model_lineup }}
+        </div>
       </div>
     </section>
   {%- endif -%}
@@ -205,16 +207,18 @@
   }
 
   .pq-holiday__scene {
-    display: grid;
-    grid-template-areas: 'heading' 'offer' 't02' 't03' 't01';
+    display: flex;
+    flex-direction: column;
     gap: 24px;
     inline-size: min(calc(100% - 32px), 480px);
     margin-inline: auto;
     padding-block: clamp(20px, 2vw, 38px) clamp(32px, 4vw, 72px);
   }
 
-  .pq-holiday__heading {
-    grid-area: heading;
+  .pq-holiday__lineup {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
   }
 
   .pq-holiday__heading .pq-holiday__wordmark,
@@ -252,9 +256,7 @@
   }
 
   .pq-holiday__offer {
-    grid-area: offer;
-    justify-self: center;
-    align-self: start;
+    align-self: center;
     font: italic 850 clamp(25px, 3.4vw, 66px)/1.05 var(--pq-heading-font);
     text-transform: uppercase;
     text-shadow: .04em .05em #080808b3;
@@ -273,20 +275,18 @@
   }
 
   .pq-holiday__model--t-02 {
-    grid-area: t02;
     --pq-tire-position: 63%;
     --pq-rear-tire-x: 11%;
     --pq-rear-tire-y: 58%;
   }
 
   .pq-holiday__model--t-01 {
-    grid-area: t01;
     --pq-tire-position: 14%;
     --pq-rear-tire-x: 85%;
     --pq-rear-tire-y: 59%;
   }
 
-  .pq-holiday__model--t-03 { grid-area: t03; --pq-tire-position: 38%; }
+  .pq-holiday__model--t-03 { --pq-tire-position: 38%; }
   .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { order: -1; inline-size: min(66%, 300px); }
 
   .pq-holiday__model-copy {
@@ -419,16 +419,35 @@
     .pq-holiday__backdrop { --pq-chevron-edge: 2.45%; }
 
     .pq-holiday__scene {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      grid-template-areas: 'heading heading heading' 't02 offer t01' 't02 t03 t01';
-      column-gap: clamp(16px, 2.4vw, 46px);
-      row-gap: clamp(10px, 1.1vw, 22px);
+      gap: clamp(10px, 1.1vw, 22px);
       inline-size: min(76.8%, 1520px);
     }
 
+    .pq-holiday__lineup {
+      --pq-model-width: calc((100% - 2 * clamp(16px, 2.4vw, 46px)) / 3);
+      --pq-center-bike-width: min(15.6vw, 285px);
+      --pq-center-top: 4px;
+      --pq-details-space: clamp(126px, 9.6vw, 192px);
+      position: relative;
+      min-block-size: max(
+        calc(var(--pq-center-top) + var(--pq-center-bike-width) * 663 / 470 + var(--pq-details-space)),
+        calc(min(27vw, 500px) * 809 / 853 + var(--pq-details-space))
+      );
+    }
+
+    .pq-holiday__lineup:has(.pq-holiday__offer) {
+      --pq-center-top: calc(2.1 * clamp(25px, 3.4vw, 66px) + 4px);
+    }
+
     .pq-holiday__model {
+      position: absolute;
+      inset-block-start: 0;
+      inline-size: var(--pq-model-width);
       gap: clamp(1px, .16vw, 3px);
     }
+
+    .pq-holiday__model--t-02 { inset-inline-start: 0; }
+    .pq-holiday__model--t-01 { inset-inline-end: 0; }
 
     .pq-holiday__details .pq-holiday__specs div {
       padding-inline: 1px;
@@ -441,27 +460,29 @@
     .pq-holiday .pq-holiday__model--t-02 .pq-holiday__bike {
       inline-size: min(27vw, 500px);
       inset-inline-end: min(.45vw, 9px);
-      margin-block-start: max(-5px, -.25vw);
+      inset-block-start: max(-5px, -.25vw);
     }
 
     .pq-holiday .pq-holiday__model--t-01 .pq-holiday__bike {
       inline-size: min(23.85vw, 442px);
       inset-inline-start: min(.45vw, 9px);
-      margin-block-start: min(.65vw, 12px);
+      inset-block-start: min(.65vw, 12px);
     }
 
     .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike {
-      inline-size: min(15.6vw, 285px);
+      inline-size: var(--pq-center-bike-width);
     }
 
     .pq-holiday__model--t-03 {
+      inset-block-start: var(--pq-center-top);
+      left: 50%;
+      translate: -50%;
       gap: 0;
-      margin-block-start: calc(4px - clamp(10px, 1.1vw, 22px));
     }
 
     .pq-holiday__model--t-03 .pq-holiday__model-copy {
       position: relative;
-      margin-block-start: max(-3px, -.18vw);
+      inset-block-start: max(-3px, -.18vw);
     }
   }
 {% endstylesheet %}
