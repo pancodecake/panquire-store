@@ -270,7 +270,7 @@
   }
 
   .pq-holiday__model--t-03 { grid-area: t03; --pq-tire-position: 38%; }
-  .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { order: -1; inline-size: min(72%, 320px); }
+  .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { order: -1; inline-size: min(66%, 300px); }
 
   .pq-holiday__details {
     --pq-details-bronze: #d69a3c;
@@ -433,31 +433,59 @@
       grid-template-areas: 'heading heading heading' 't02 offer t01' 't02 t03 t01';
       column-gap: clamp(16px, 2.4vw, 46px);
       row-gap: clamp(10px, 1.1vw, 22px);
-      inline-size: min(78%, 1420px);
+      inline-size: min(74.2%, 1456px);
     }
 
-    .pq-holiday__model:not(.pq-holiday__model--t-03) .pq-holiday__details {
-      min-block-size: clamp(136px, 11.87vw, 224px);
+    .pq-holiday__model {
+      gap: clamp(4px, .35vw, 7px);
+    }
+
+    .pq-holiday__model:not(.pq-holiday__model--t-03) {
+      margin-block-start: clamp(-22px, calc((1250px - 100vw) * .075), 0px);
+    }
+
+    .pq-holiday__details {
+      inline-size: min(100%, 20.9vw);
+    }
+
+    .pq-holiday__details .pq-holiday__specs div {
+      padding-inline: 1px;
+    }
+
+    .pq-holiday__details .pq-holiday__specs dd {
+      font-size: min(1.15em, 1.28vw);
+    }
+
+    .pq-holiday .pq-holiday__model--t-02 .pq-holiday__bike {
+      inline-size: min(23.3vw, 448px);
+      inset-inline-start: min(4.4vw, 86px);
+    }
+
+    .pq-holiday .pq-holiday__model--t-01 .pq-holiday__bike {
+      inline-size: min(21.31vw, 410px);
+      inset-inline-end: min(4.4vw, 86px);
+    }
+
+    .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike {
+      inline-size: min(13.1vw, 252px);
+    }
+
+    .pq-holiday__model--t-03 {
+      gap: clamp(10px, 1.1vw, 20px);
+      margin-block-start: max(-8px, -.4vw);
+    }
+  }
+
+  @media (min-width: 1920px) {
+    .pq-holiday__model:not(.pq-holiday__model--t-03) {
+      margin-block-start: max(-44px, -2.15vw);
     }
 
     .pq-holiday__details .pq-holiday__specs div:last-child dd {
       inline-size: max-content;
       min-inline-size: 100%;
+      letter-spacing: -.02em;
       white-space: nowrap;
-    }
-
-    .pq-holiday .pq-holiday__bike {
-      inline-size: 106%;
-      margin-block-start: clamp(12px, 1.15vw, 22px);
-    }
-
-    .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike {
-      inline-size: 72.5%;
-      margin-block-start: 0;
-    }
-
-    .pq-holiday__model--t-03 {
-      margin-block-start: clamp(54px, 4.5vw, 82px);
     }
   }
 {% endstylesheet %}
