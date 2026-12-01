@@ -11,7 +11,6 @@
         if bike == blank
           continue
         endif
-        assign variant = bike.selected_or_first_available_variant
         assign details_handle = handle
         assign model_type = 'Electric Dirt Bike'
         case handle
@@ -31,6 +30,8 @@
             assign image_width = 795
             assign image_height = 824
         endcase
+        assign price_product = all_products[details_handle]
+        assign variant = price_product.selected_or_first_available_variant
         if variant.compare_at_price != blank and variant.compare_at_price > variant.price
           assign discount = variant.compare_at_price | minus: variant.price | times: 100.0 | divided_by: variant.compare_at_price | round
           if discount == 32
@@ -38,7 +39,7 @@
           endif
         else
           capture campaign_price
-            render 'pq-black-friday-sale-cents', amount: variant.price, product_handle: bike.handle
+            render 'pq-black-friday-sale-cents', amount: variant.price, product_handle: price_product.handle
           endcapture
           if campaign_price != blank
             assign matching_offers = matching_offers | plus: 1
@@ -98,7 +99,7 @@
             {% render 'pq-local-money',
               amount: variant.price,
               compare_at_price: variant.compare_at_price,
-              product_handle: bike.handle,
+              product_handle: price_product.handle,
               with_currency: true,
               show_sale_treatment: true
             %}
