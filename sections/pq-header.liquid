@@ -17,7 +17,7 @@
     z-index: 1;
     height: 64px;
     margin-block-end: -64px;
-    background: var(--pq-snowcap) repeat-x center -13px / 350px 86px;
+    background: var(--pq-snowcap) repeat-x center -21px / 350px 86px;
     pointer-events: none;
   }
 
@@ -25,19 +25,9 @@
   .pq-announcement--snowcap::after { grid-column: 3; grid-row: 1; }
 
   .pq-announcement__message {
-    position: relative;
     grid-column: 2;
     grid-row: 1;
-    padding: 10px 12px 6px;
-  }
-
-  .pq-announcement__message::before {
-    content: "";
-    position: absolute;
-    inset: 0 0 auto;
-    height: 9px;
-    background: var(--pq-snowcap) repeat-x center -3px / 350px 15px;
-    pointer-events: none;
+    padding: 8px 12px;
   }
 {% endstyle %}
 <header class="pq pq-header">
