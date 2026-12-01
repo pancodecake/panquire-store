@@ -2,7 +2,7 @@
 {% style %}
   #shopify-section-{{ section.id }} { position: sticky; top: 0; z-index: 30; }
   .pq-announcement--snowcap {
-    --pq-snowcap-height: clamp(24px, 6vw, 64px);
+    --pq-snowcap-height: 57px;
     display: grid;
     grid-template-columns: minmax(0, 1fr) fit-content(calc(100% - 1rem)) minmax(0, 1fr);
     align-items: start;
@@ -18,12 +18,12 @@
     z-index: 1;
     height: var(--pq-snowcap-height);
     margin-block-end: calc(-1 * var(--pq-snowcap-height));
-    background: var(--pq-snowcap) no-repeat left top / 200% 100%;
+    background: var(--pq-snowcap) round no-repeat left top / 200px auto;
     pointer-events: none;
   }
 
   .pq-announcement--snowcap::before { grid-column: 1; grid-row: 1; }
-  .pq-announcement--snowcap::after { grid-column: 3; grid-row: 1; background-position: right top; }
+  .pq-announcement--snowcap::after { grid-column: 3; grid-row: 1; }
 
   .pq-announcement__message {
     grid-column: 2;
