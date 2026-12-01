@@ -2,37 +2,38 @@
 {% style %}
   #shopify-section-{{ section.id }} { position: sticky; top: 0; z-index: 30; }
   .pq-announcement--snowcap {
-    --pq-snowcap-height: 57px;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) fit-content(calc(100% - 1rem)) minmax(0, 1fr);
-    align-items: start;
     padding: 0;
     background: linear-gradient(#8f2029, #601018);
     color: #fff;
   }
 
-  .pq-announcement--snowcap::before,
-  .pq-announcement--snowcap::after {
-    content: "";
+  .pq-announcement__snowcap {
     position: relative;
-    z-index: 1;
-    height: var(--pq-snowcap-height);
-    margin-block-end: calc(-1 * var(--pq-snowcap-height));
-    background: var(--pq-snowcap) round no-repeat left top / 200px auto;
-    pointer-events: none;
+    overflow: hidden;
+    aspect-ratio: 2160 / 275;
+    background: #08090b;
   }
 
-  .pq-announcement--snowcap::before { grid-column: 1; grid-row: 1; }
-  .pq-announcement--snowcap::after { grid-column: 3; grid-row: 1; }
+  /* Frame the visible artwork within the original 2172 × 724 PNG. */
+  .pq-announcement__snowcap img {
+    display: block;
+    position: absolute;
+    width: calc(100% * 2172 / 2160);
+    max-width: none;
+    height: auto;
+    inset: calc(-100% * 228 / 275) auto auto calc(-100% * 7 / 2160);
+  }
 
   .pq-announcement__message {
-    grid-column: 2;
-    grid-row: 1;
+    display: block;
     padding: 8px 12px;
   }
 {% endstyle %}
 <header class="pq pq-header">
-  {% if section.settings.announcement != blank %}<div class="pq-announcement pq-announcement--snowcap" style="--pq-snowcap: url('{{ 'pq-announcement-snowcap.png' | asset_url }}');">
+  {% if section.settings.announcement != blank %}<div class="pq-announcement pq-announcement--snowcap">
+    <div class="pq-announcement__snowcap" aria-hidden="true">
+      <img src="{{ 'pq-announcement-snowcap.png' | asset_url }}" width="2172" height="724" alt="">
+    </div>
     <span class="pq-announcement__message">Panquire Electric Dirt Bike Holiday Sale is now LIVE</span>
   </div>{% endif %}
   <div class="pq-header-row pq-container">
