@@ -47,14 +47,25 @@
         <div class="pq-holiday__details">
           <h3>{{ model_name }}</h3>
           <p class="pq-holiday__type">{{ model_type }}</p>
+          {%- liquid
+            capture peak_power
+              render 'pq-model-data', model: handle, field: 'Peak motor power'
+            endcapture
+            capture battery_voltage
+              render 'pq-model-data', model: handle, field: 'Battery voltage'
+            endcapture
+            capture battery_capacity
+              render 'pq-model-data', model: handle, field: 'Battery capacity'
+            endcapture
+          -%}
           <dl class="pq-holiday__specs">
             <div>
               <dt>Peak power</dt>
-              <dd>{% render 'pq-model-data', model: handle, field: 'Peak motor power' %}</dd>
+              <dd>{{ peak_power | replace: 'W', ' W' | replace: 'k W', ' kW' | replace: '  ', ' ' }}</dd>
             </div>
             <div>
-              <dt>Battery</dt>
-              <dd>{% render 'pq-model-data', model: handle, field: 'Battery voltage' %}<span>{% render 'pq-model-data', model: handle, field: 'Battery capacity' %}</span></dd>
+              <dt>{% if battery_capacity != blank %}{{ battery_capacity | replace: 'Ah', ' Ah' | replace: '  ', ' ' }} {% endif %}Battery</dt>
+              <dd>{{ battery_voltage | replace: 'V', ' V' | replace: '  ', ' ' }}</dd>
             </div>
             <div>
               <dt>Top speed</dt>
@@ -274,8 +285,8 @@
     line-height: 1.02;
   }
 
-  .pq-holiday__type {
-    margin-block-start: 4px;
+  .pq-holiday__details .pq-holiday__type {
+    margin-block-start: 2px;
     font-size: clamp(17px, 1.35vw, 26px);
     font-weight: 700;
     line-height: 1.12;
@@ -283,38 +294,35 @@
 
   .pq-holiday__specs {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin: clamp(10px, .9vw, 18px) auto;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr) minmax(0, 1fr);
+    margin: clamp(14px, 1.05vw, 20px) auto clamp(10px, .65vw, 13px);
   }
 
   .pq-holiday__specs div {
     display: flex;
     flex-direction: column-reverse;
     justify-content: flex-end;
-    gap: 3px;
-    padding-inline: 4px;
+    gap: 5px;
+    padding-inline: 2px;
   }
 
   .pq-holiday__specs div + div {
-    border-inline-start: 1px solid var(--pq-holiday-gold);
+    border-inline-start: 1px solid #b8833a;
   }
 
   .pq-holiday__specs dt {
-    font-size: clamp(10px, .78vw, 15px);
+    font-size: clamp(10px, .72vw, 14px);
+    font-weight: 500;
     line-height: 1.1;
     text-transform: uppercase;
+    white-space: nowrap;
   }
 
   .pq-holiday__specs dd {
-    font-size: clamp(16px, 1.5vw, 29px);
+    font-size: clamp(14px, 1.45vw, 28px);
     font-weight: 800;
     line-height: 1.08;
-  }
-
-  .pq-holiday__specs dd span {
-    display: block;
-    font-size: .64em;
-    font-weight: 600;
+    white-space: nowrap;
   }
 
   .pq-holiday__price {
