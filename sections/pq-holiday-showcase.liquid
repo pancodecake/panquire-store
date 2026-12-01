@@ -117,12 +117,20 @@
   }
 
   .pq-holiday__backdrop {
+    --pq-chevron-edge: -22%;
     position: absolute;
     inset: 0;
     z-index: -1;
     overflow: hidden;
     pointer-events: none;
     background: #141213;
+    clip-path: polygon(
+      var(--pq-chevron-edge) 0,
+      calc(100% - var(--pq-chevron-edge)) 0,
+      calc(100% - var(--pq-chevron-edge)) 64%,
+      50% 100%,
+      var(--pq-chevron-edge) 64%
+    );
   }
 
   .pq-holiday__stripe {
@@ -148,7 +156,7 @@
 
   .pq-holiday__stripe::after {
     inset: var(--pq-holiday-horizon) 0 0;
-    background: linear-gradient(#59191d, #a33232 45%, #46151a);
+    background: linear-gradient(#59191d, #a33232 45%, #742127);
     clip-path: polygon(
       calc(var(--pq-wall-center) - 2.55%) 0,
       calc(var(--pq-wall-center) + 2.55%) 0,
@@ -161,7 +169,7 @@
     inset: 0;
     background:
       radial-gradient(ellipse at 50% 71%, #e8a05026, transparent 38%),
-      linear-gradient(#080808, transparent 13% calc(100% - 72px), #080808),
+      linear-gradient(#080808, transparent 13% 88%, #08080826),
       linear-gradient(90deg, #080808ad, transparent 24% 76%, #080808ad);
   }
 
@@ -391,6 +399,7 @@
 
   @media (min-width: 990px) {
     .pq-holiday { --pq-holiday-horizon: clamp(262px, 26vw, 425px); }
+    .pq-holiday__backdrop { --pq-chevron-edge: 2.45%; }
 
     .pq-holiday__scene {
       grid-template-columns: repeat(3, minmax(0, 1fr));
