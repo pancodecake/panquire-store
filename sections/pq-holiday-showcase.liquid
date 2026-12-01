@@ -259,7 +259,7 @@
   }
 
   .pq-holiday__model--t-03 { grid-area: t03; --pq-tire-position: 38%; }
-  .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { order: -1; inline-size: min(78%, 340px); }
+  .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { order: -1; inline-size: min(72%, 320px); }
 
   .pq-holiday__details {
     inline-size: 100%;
@@ -353,7 +353,7 @@
   .pq-holiday .pq-holiday__bike {
     position: relative;
     display: block;
-    inline-size: min(95%, 365px);
+    inline-size: min(100%, 380px);
     min-block-size: 44px;
     border-radius: 4px;
     background: transparent;
@@ -409,12 +409,18 @@
       inline-size: min(78%, 1420px);
     }
 
-    .pq-holiday .pq-holiday__bike { inline-size: 100%; }
-    .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { inline-size: 86%; }
+    .pq-holiday .pq-holiday__bike {
+      inline-size: 106%;
+      margin-block-start: clamp(12px, 1.15vw, 22px);
+    }
+
+    .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike {
+      inline-size: 72.5%;
+      margin-block-start: 0;
+    }
+
     .pq-holiday__model--t-03 {
-      position: relative;
-      z-index: 1;
-      margin-block-start: clamp(60px, 5.1vw, 96px);
+      margin-block-start: clamp(54px, 4.5vw, 82px);
     }
   }
 {% endstylesheet %}
