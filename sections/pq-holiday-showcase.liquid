@@ -44,34 +44,54 @@
         endif
       -%}
       <article class="pq-holiday__model pq-holiday__model--{{ handle }}">
-        <div class="pq-holiday__details">
-          <h3>{{ model_name }}</h3>
-          <p class="pq-holiday__type">{{ model_type }}</p>
-          {%- liquid
-            capture peak_power
-              render 'pq-model-data', model: handle, field: 'Peak motor power'
-            endcapture
-            capture battery_voltage
-              render 'pq-model-data', model: handle, field: 'Battery voltage'
-            endcapture
-            capture battery_capacity
-              render 'pq-model-data', model: handle, field: 'Battery capacity'
-            endcapture
-          -%}
-          <dl class="pq-holiday__specs">
-            <div>
-              <dt>Peak power</dt>
-              <dd>{{ peak_power | replace: 'W', ' W' | replace: 'k W', ' kW' | replace: '  ', ' ' }}</dd>
-            </div>
-            <div>
-              <dt>{% if battery_capacity != blank %}{{ battery_capacity | replace: 'Ah', ' Ah' | replace: '  ', ' ' }} {% endif %}Battery</dt>
-              <dd>{{ battery_voltage | replace: 'V', ' V' | replace: '  ', ' ' }}</dd>
-            </div>
-            <div>
-              <dt>Top speed</dt>
-              <dd>{% render 'pq-model-data', model: handle, field: 'Maximum speed' %}</dd>
-            </div>
-          </dl>
+        <div class="pq-holiday__model-copy">
+          <div class="pq-holiday__details">
+            <h3>{{ model_name }}</h3>
+            <p class="visually-hidden">{{ model_type }}</p>
+            {%- liquid
+              capture peak_power
+                render 'pq-model-data', model: handle, field: 'Peak motor power'
+              endcapture
+              capture battery_voltage
+                render 'pq-model-data', model: handle, field: 'Battery voltage'
+              endcapture
+              capture battery_capacity
+                render 'pq-model-data', model: handle, field: 'Battery capacity'
+              endcapture
+              capture top_speed
+                render 'pq-model-data', model: handle, field: 'Maximum speed'
+              endcapture
+              assign power_unit = 'W'
+              if peak_power contains 'kW'
+                assign power_unit = 'kW'
+              endif
+              assign power_value = peak_power | remove: power_unit | remove: ',' | strip
+              assign voltage_value = battery_voltage | remove: 'V' | strip
+              assign speed_value = top_speed | split: 'km/h' | first | strip
+            -%}
+            <dl class="pq-holiday__specs">
+              <div>
+                <dt>Peak power</dt>
+                <dd>
+                  {% if peak_power contains power_unit %}{{ power_value }} <span>{{ power_unit }}</span>{% else %}{{ peak_power }}{% endif %}
+                </dd>
+              </div>
+              <div>
+                <dt class="pq-holiday__battery">
+                  {% if battery_capacity != blank %}<span>{{ battery_capacity | replace: 'Ah', ' Ah' | replace: '  ', ' ' }}</span> {% endif %}Battery
+                </dt>
+                <dd>
+                  {% if battery_voltage contains 'V' %}{{ voltage_value }} <span>V</span>{% else %}{{ battery_voltage }}{% endif %}
+                </dd>
+              </div>
+              <div>
+                <dt>Top speed</dt>
+                <dd>
+                  {% if top_speed contains 'km/h' %}{{ speed_value }} <span>km/h</span>{% else %}{{ top_speed }}{% endif %}
+                </dd>
+              </div>
+            </dl>
+          </div>
           <div class="pq-holiday__price">
             {% render 'pq-local-money',
               amount: variant.price,
@@ -269,109 +289,82 @@
   .pq-holiday__model--t-03 { grid-area: t03; --pq-tire-position: 38%; }
   .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { order: -1; inline-size: min(66%, 300px); }
 
-  .pq-holiday__details {
-    --pq-details-bronze: #d69a3c;
+  .pq-holiday__model-copy {
     inline-size: 100%;
-    background: transparent;
-    color: #fff;
     font-size: clamp(14px, 1.12vw, 22px);
+  }
+
+  .pq-holiday__details {
+    --pq-spec-gold: #f4bd3c;
+    inline-size: min(100%, 17.9em);
+    margin-inline: auto;
+    color: #fff;
     text-shadow: none;
   }
 
   .pq-holiday .pq-holiday__details h3 {
-    color: var(--pq-details-bronze);
-    font-size: 1.92em;
-    font-style: italic;
-    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .52em;
+    color: var(--pq-spec-gold);
+    font-size: 1.4em;
+    font-style: normal;
+    font-weight: 800;
     line-height: 1;
   }
 
-  .pq-holiday__details .pq-holiday__type {
-    margin-block-start: .18em;
-    font-size: 1em;
-    font-weight: 700;
-    line-height: 1.1;
+  .pq-holiday__details h3::before,
+  .pq-holiday__details h3::after {
+    content: '';
+    inline-size: 2.8em;
+    block-size: 2px;
+    background: var(--pq-spec-gold);
   }
 
   .pq-holiday__details .pq-holiday__specs {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr) minmax(0, 1fr);
-    inline-size: min(100%, 17.6em);
-    margin: .67em auto .52em;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: .52em 0 0;
   }
 
   .pq-holiday__details .pq-holiday__specs div {
     display: flex;
     flex-direction: column-reverse;
     justify-content: space-between;
-    gap: .18em;
+    gap: .28em;
     padding-inline: 2px;
   }
 
   .pq-holiday__details .pq-holiday__specs div + div {
-    border-inline-start: 1px solid #b8833a;
+    border-inline-start: 1px solid #bc9b5d;
   }
 
   .pq-holiday__details .pq-holiday__specs dt {
-    color: #f5f1ec;
-    font-size: max(8px, .56em);
-    font-weight: 550;
+    font-size: max(8px, .57em);
+    font-weight: 700;
+    letter-spacing: .075em;
     line-height: 1.1;
     text-transform: uppercase;
     white-space: nowrap;
   }
 
   .pq-holiday__details .pq-holiday__specs dd {
-    font-size: 1.15em;
+    font-size: 1.42em;
     font-weight: 800;
     line-height: 1.08;
     white-space: nowrap;
   }
 
-  .pq-holiday__details .pq-holiday__specs div:last-child dd {
-    white-space: normal;
-    text-wrap: balance;
+  .pq-holiday__details .pq-holiday__specs dd span {
+    font-size: .66em;
   }
 
-  .pq-holiday__details .pq-holiday__price .pq-black-friday-sale-price { gap: .28em; }
+  .pq-holiday__details .pq-holiday__specs .pq-holiday__battery { letter-spacing: 0; }
+  .pq-holiday__battery span { text-transform: none; }
 
-  .pq-holiday__details .pq-holiday__price .pq-sale-future {
-    margin-inline-start: 0;
-    font-size: 1.02em;
-    font-weight: 500;
-    text-decoration-color: #d8483e;
-  }
-
-  .pq-holiday__details .pq-holiday__price .pq-sale-current {
-    display: inline-block;
-    padding: .5em 1.05em .5em 2.85em;
-    font-size: 1.05em;
-    font-style: italic;
-  }
-
-  .pq-holiday__details .pq-holiday__price .pq-sale-current::before {
-    inset-inline-end: 0;
-    border-radius: 999px;
-    background: var(--pq-details-bronze);
-    transform: none;
-  }
-
-  .pq-holiday__details .pq-holiday__price .pq-sale-current--without-badge { padding-inline: 1.25em; }
-  .pq-holiday__details .pq-holiday__price .pq-sale-current--without-badge::before { inset-inline-start: 0; }
-
-  .pq-holiday__details .pq-sale-badge {
-    inline-size: 2.55em;
-    block-size: 2.55em;
-  }
-
-  .pq-holiday__details .pq-sale-badge--percent {
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: #fff;
-    font-size: .61em;
-    inline-size: 3.45em;
-    block-size: 3.45em;
+  .pq-holiday__price {
+    margin-block-start: .65em;
   }
 
   .pq-holiday .pq-holiday__bike {
@@ -437,16 +430,12 @@
       gap: clamp(1px, .16vw, 3px);
     }
 
-    .pq-holiday__details {
-      inline-size: min(100%, 20.9vw);
-    }
-
     .pq-holiday__details .pq-holiday__specs div {
       padding-inline: 1px;
     }
 
     .pq-holiday__details .pq-holiday__specs dd {
-      font-size: min(1.15em, 1.28vw);
+      font-size: min(1.5em, 1.65vw);
     }
 
     .pq-holiday .pq-holiday__model--t-02 .pq-holiday__bike {
@@ -470,19 +459,9 @@
       margin-block-start: calc(4px - clamp(10px, 1.1vw, 22px));
     }
 
-    .pq-holiday__model--t-03 .pq-holiday__details {
+    .pq-holiday__model--t-03 .pq-holiday__model-copy {
       position: relative;
       margin-block-start: max(-3px, -.18vw);
-    }
-  }
-
-  @media (min-width: 1440px) {
-
-    .pq-holiday__details .pq-holiday__specs div:last-child dd {
-      inline-size: max-content;
-      min-inline-size: 100%;
-      letter-spacing: -.02em;
-      white-space: nowrap;
     }
   }
 {% endstylesheet %}

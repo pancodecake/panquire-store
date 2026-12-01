@@ -585,6 +585,23 @@
   pointer-events: none;
 }
 
+.pq-sale-current--without-badge {
+  display: inline-block;
+  padding-inline: 1.25em;
+}
+
+.pq-sale-current--without-badge::before { inset-inline-start: .15em; }
+
+.pq-sale-badge--percent {
+  display: grid;
+  place-items: center;
+  inline-size: 3.4em;
+  block-size: 3.4em;
+  border-radius: 50%;
+  background: #fff;
+  font-size: .61em;
+}
+
 .pq-model-menu-card .pq-black-friday-sale-price {
   grid-auto-flow: column;
   align-items: center;
