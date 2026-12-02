@@ -2,16 +2,28 @@
 {% style %}
   #shopify-section-{{ section.id }} { position: sticky; top: 0; z-index: 30; }
   .pq-announcement--snowcap {
+    --pq-announcement-clearance: min(43%, 172px);
+    position: relative;
     padding: 0;
     background: linear-gradient(#8f2029, #601018);
     color: #fff;
   }
 
   .pq-announcement__snowcap {
-    position: relative;
-    overflow: hidden;
-    aspect-ratio: 2160 / 275;
-    background: #08090b;
+    --pq-snowcap-taper: min(4%, 40px);
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 1;
+    height: clamp(24px, 6vw, 82px);
+    pointer-events: none;
+    clip-path: polygon(
+      0 0, 100% 0, 100% 100%,
+      calc(50% + var(--pq-announcement-clearance) + var(--pq-snowcap-taper)) 100%,
+      calc(50% + var(--pq-announcement-clearance)) 4px,
+      calc(50% - var(--pq-announcement-clearance)) 4px,
+      calc(50% - var(--pq-announcement-clearance) - var(--pq-snowcap-taper)) 100%,
+      0 100%
+    );
   }
 
   /* Frame the visible artwork within the original 2172 × 724 PNG. */
@@ -20,13 +32,16 @@
     position: absolute;
     width: calc(100% * 2172 / 2160);
     max-width: none;
-    height: auto;
+    height: calc(100% * 724 / 275);
     inset: calc(-100% * 228 / 275) auto auto calc(-100% * 7 / 2160);
   }
 
   .pq-announcement__message {
     display: block;
-    padding: 8px 12px;
+    box-sizing: border-box;
+    max-width: calc(2 * var(--pq-announcement-clearance));
+    margin-inline: auto;
+    padding: 12px;
   }
 {% endstyle %}
 <header class="pq pq-header">
