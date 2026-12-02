@@ -39,7 +39,6 @@
 .pq-purchase__review-count { color: var(--color-text-secondary); font-size: 13px; text-decoration: none; cursor: default; }
 .pq-purchase__price-row { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 16px; }
 .pq-purchase__price-row > strong { color: var(--color-text-primary); font-size: 40px; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-.pq-purchase__price-row s { color: var(--color-text-secondary); font-size: 14px; }
 .pq-purchase__price-row:has([data-pq-fixed-eur]) > :is(s, .pq-purchase__discount) { display: none; }
 .pq-purchase__discount { padding: 5px 10px; border: 1px solid var(--color-border); border-radius: 999px; background: var(--surface); color: var(--color-accent-solid); font-size: 11px; font-weight: 700; }
 .pq-purchase .pq-purchase__stock--status { display: table; margin: 0 0 14px; padding: 6px 10px; border: 1px solid var(--color-border); border-radius: 999px; background: var(--surface); color: var(--color-text-primary); font-size: 12px; }
