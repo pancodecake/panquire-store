@@ -11,6 +11,7 @@
 
   .pq-announcement__snowcap {
     --pq-snowcap-clearance: var(--pq-announcement-clearance);
+    --pq-snowcap-fade: 8px;
     position: absolute;
     inset: 0 0 auto;
     z-index: 1;
@@ -21,9 +22,9 @@
   .pq-announcement__snowcap-sides {
     mask-image: linear-gradient(
       to right,
-      #000 0 calc(50% - var(--pq-snowcap-clearance)),
+      #000 0 calc(50% - var(--pq-snowcap-clearance) - var(--pq-snowcap-fade)),
       transparent calc(50% - var(--pq-snowcap-clearance)) calc(50% + var(--pq-snowcap-clearance)),
-      #000 calc(50% + var(--pq-snowcap-clearance)) 100%
+      #000 calc(50% + var(--pq-snowcap-clearance) + var(--pq-snowcap-fade)) 100%
     );
   }
 
@@ -31,12 +32,15 @@
     display: block;
     position: absolute;
     inset: 0 0 auto;
-    width: calc(2 * var(--pq-announcement-clearance));
+    width: calc(2 * var(--pq-announcement-clearance) + 20px);
     height: auto;
     margin-inline: auto;
+    mask-image: linear-gradient(to right, transparent, #000 2px calc(100% - 2px), transparent);
   }
 
   .pq-announcement__snowcap-art {
+    position: relative;
+    z-index: 1;
     display: block;
     width: 100%;
     height: 100%;
@@ -45,6 +49,7 @@
   @media (max-width: 749px) {
     .pq-announcement__snowcap {
       --pq-snowcap-clearance: min(43%, 344px);
+      --pq-snowcap-fade: 16px;
       height: 38px;
     }
 
