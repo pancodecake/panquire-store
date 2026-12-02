@@ -1,7 +1,7 @@
 // Motion tuning. Speeds are CSS pixels per second and angles are in degrees.
 const motion = {
-  minimumGutter: 60,
-  edge: 8,
+  minimumGutter: 16,
+  edge: 4,
   size: [88, 176],
   speed: [32, 61],
   spinTime: [11, 23],

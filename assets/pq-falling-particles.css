@@ -90,8 +90,8 @@ body:has(.page-wrapper--drawer-open, dialog[open]) #PanquireParticles :is(.pq-pa
   animation-play-state: paused;
 }
 
-/* Full-bleed video, promotional art and navigation sit above the fixed rails. */
-body:has(#PanquireParticles:not([hidden])) :is(.pq-hero, .pq-black-friday) {
+/* Keep the campaign artwork above the fixed rails. */
+body:has(#PanquireParticles:not([hidden])) .pq-black-friday {
   z-index: 2;
 }
 
