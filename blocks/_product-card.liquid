@@ -2,6 +2,7 @@
 
 {%- doc -%}
   @param {string} [product_view_context] - Context value passed through to the card snippet.
+  @param {string} [recommendation_details] - Model details supplied by the recommendations section.
 {%- enddoc -%}
 
 {% liquid
@@ -10,6 +11,7 @@
 
 {% capture children %}
   {% content_for 'blocks', closest.product: product %}
+  {{ recommendation_details }}
 {% endcapture %}
 
 {% render 'product-card', children: children, product: product, product_view_context: product_view_context %}

@@ -176,7 +176,6 @@
               "type": "product-title",
               "name": "t:names.product_title",
               "settings": {
-                "show_model_classification": true,
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",

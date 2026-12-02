@@ -5,29 +5,7 @@
   {% assign product_title = '<p role="heading" aria-level="3">' | append: text | append: '</p>' %}
   {% render 'text', fallback_text: product_title, block: block %}
 {% else %}
-  {%- assign card_product = closest.product -%}
-  {%- capture product_title -%}
-    <p role="heading" aria-level="3">
-      {%- if block.settings.show_model_classification -%}
-        {%- liquid
-          assign model_name = card_product.title
-          assign classification = card_product.type
-          if card_product.handle == 't-01' or card_product.handle == 't-02' or card_product.handle == 't-03'
-            assign model_name = card_product.handle | upcase | prepend: 'Panquire '
-          endif
-          if card_product.handle == 't-03'
-            assign classification = classification | remove_first: 'Mini '
-          endif
-        -%}
-        <span class="pq-recommendation-model">{{ model_name | escape }}</span>
-        {%- if classification != blank -%}
-          <span class="pq-purchase__classification pq-purchase__classifications">{{ classification | escape }}</span>
-        {%- endif -%}
-      {%- else -%}
-        {{- card_product.title | escape -}}
-      {%- endif -%}
-    </p>
-  {%- endcapture -%}
+  {% assign product_title = '<p role="heading" aria-level="3">' | append: closest.product.title | append: '</p>' %}
   <a
     class="contents user-select-text"
     ref="productTitleLink"
@@ -42,12 +20,6 @@
   "name": "t:names.product_title",
   "tag": null,
   "settings": [
-    {
-      "type": "checkbox",
-      "id": "show_model_classification",
-      "label": "Show model name and classification",
-      "default": false
-    },
     {
       "type": "paragraph",
       "content": "t:content.resource_reference_product_title"

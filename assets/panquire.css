@@ -541,8 +541,11 @@
 }
 .pq-header .pq-wordmark { display:inline-flex; align-items:center; gap:10px; flex-shrink:0; }
 .pq-brand-emblem { display:block; width:72px; height:72px; object-fit:contain; flex-shrink:0; }
-.pq-recommendation-model { display: block; font-family: var(--pq-heading-font); font-weight: 700; }
-.pq-recommendation-model + .pq-purchase__classification { display: block; }
+.product-card__content > .pq-recommendation-details { margin: 0; }
+.pq-recommendation-details > span { display: block; }
+.pq-recommendation-model { font-family: var(--pq-heading-font); font-weight: 700; }
+.product-card__content:has(> .pq-recommendation-details) > [ref="productTitleLink"] { display: none; }
+.product-card__content:has(> .pq-recommendation-details) > product-price { order: 1; }
 @media(max-width:600px) { .pq-header .pq-wordmark { gap:7px; } .pq-brand-emblem { width:60px; height:60px; } }
 
 .pq-black-friday-sale-price {

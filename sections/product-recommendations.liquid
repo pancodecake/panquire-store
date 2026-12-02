@@ -97,12 +97,27 @@
       %}
       {% capture list_items %}
         {% for product in products limit: section.settings.max_products %}
+          {%- capture recommendation_details -%}
+            {%- if product.handle == 't-01' or product.handle == 't-02' or product.handle == 't-03' -%}
+              {%- assign classification = product.type -%}
+              {%- if product.handle == 't-03' -%}
+                {%- assign classification = classification | remove_first: 'Mini ' -%}
+              {%- endif -%}
+              <p class="pq-recommendation-details" role="heading" aria-level="3">
+                <span class="pq-recommendation-model">Panquire {{ product.handle | upcase }}</span>
+                {%- if classification != blank -%}
+                  <span class="pq-purchase__classification pq-purchase__classifications">{{ classification | escape }}</span>
+                {%- endif -%}
+              </p>
+            {%- endif -%}
+          {%- endcapture -%}
           <div class="resource-list__item">
             {% content_for 'block',
               type: '_product-card',
               id: 'static-product-card',
               closest.product: product,
-              product_view_context: 'recommendation'
+              product_view_context: 'recommendation',
+              recommendation_details: recommendation_details
             %}
           </div>
           {% unless forloop.last %}
