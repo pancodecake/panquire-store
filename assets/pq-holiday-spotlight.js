@@ -4,9 +4,16 @@ const fragment = `
 precision highp float;
 uniform vec2 size;
 uniform vec2 foot;
+uniform vec2 halfWheelbase;
 uniform float spread;
 uniform float opening;
 uniform float intensity;
+
+float shadowFalloff(vec2 offset, vec2 radius) {
+  vec2 distance = offset / radius;
+  return exp(-dot(distance, distance));
+}
+
 void main() {
   vec2 p = vec2(gl_FragCoord.x, size.y - gl_FragCoord.y) / size.y;
   float height = foot.y;
@@ -29,6 +36,14 @@ void main() {
   float distanceOnFloor = length(floorUV) / mix(0.32, 1.0, arrival);
   float pool = (1.0 - smoothstep(0.48, 1.08, distanceOnFloor))
     * exp(-0.48 * distanceOnFloor * distanceOnFloor) * arrival;
+  // Soften the cast shadow under the frame and tighten it at the tire contacts.
+  vec2 wheelOffset = halfWheelbase / (spread * vec2(1.0, 0.39));
+  vec2 wheelAxis = normalize(wheelOffset);
+  vec2 frameOffset = vec2(dot(floorUV, wheelAxis), dot(floorUV, vec2(-wheelAxis.y, wheelAxis.x)));
+  float frameShadow = shadowFalloff(frameOffset, vec2(length(wheelOffset) * 0.82 + 0.16, 0.25));
+  float frontContact = shadowFalloff(floorUV - wheelOffset, vec2(0.15, 0.19));
+  float rearContact = shadowFalloff(floorUV + wheelOffset, vec2(0.13, 0.16));
+  pool *= (1.0 - 0.45 * frameShadow) * (1.0 - 0.64 * max(frontContact, rearContact));
   float nearRim = sqrt(max(0.0, 1.0 - floorUV.x * floorUV.x));
   shaft *= front * (1.0 - smoothstep(nearRim - 0.5, nearRim, floorUV.y));
   float air = 1.0 - exp(-intensity * opening * 0.52 * shaft);
@@ -66,7 +81,7 @@ function createRenderer(canvas) {
   const point = gl.getAttribLocation(program, 'point');
   gl.enableVertexAttribArray(point);
   gl.vertexAttribPointer(point, 2, gl.FLOAT, false, 0, 0);
-  const uniform = Object.fromEntries(['size', 'foot', 'spread', 'opening', 'intensity']
+  const uniform = Object.fromEntries(['size', 'foot', 'halfWheelbase', 'spread', 'opening', 'intensity']
     .map(name => [name, gl.getUniformLocation(program, name)]));
   gl.uniform1f(uniform.intensity, 0.88);
   return {
@@ -84,6 +99,7 @@ function createRenderer(canvas) {
       const dy = bike.height / stage.height;
       gl.uniform2f(uniform.foot, (bike.left - stage.left) / stage.width * w / h + dx * (rearX + frontX) / 2,
         (bike.top - stage.top) / stage.height + dy * (rearY + frontY) / 2);
+      gl.uniform2f(uniform.halfWheelbase, dx * (frontX - rearX) / 2, dy * (frontY - rearY) / 2);
       gl.uniform1f(uniform.spread, bike.width * 0.61 / stage.height);
       gl.uniform1f(uniform.opening, opening);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
