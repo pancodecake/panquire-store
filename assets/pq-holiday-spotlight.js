@@ -4,6 +4,7 @@ const fragment = `
 precision highp float;
 uniform vec2 size;
 uniform vec2 foot;
+uniform vec2 wheelbase;
 uniform float spread;
 uniform float opening;
 uniform float intensity;
@@ -24,8 +25,12 @@ void main() {
   float front = 1.0 - smoothstep(reach - 0.16, reach, t);
   float shaft = depth * chord / (8.0 * spread) / (0.26 + t * t);
   shaft *= front * (1.0 - smoothstep(0.96, 1.025, t));
-  vec2 floorUV = (p - foot) / vec2(spread, spread * 0.16);
-  float pool = exp(-2.6 * dot(floorUV, floorUV)) * smoothstep(0.83, 1.0, opening);
+  vec2 axis = normalize(wheelbase);
+  vec2 offset = p - foot;
+  vec2 floorUV = vec2(dot(offset, axis), dot(offset, vec2(-axis.y, axis.x)))
+    / vec2(length(wheelbase) * 0.62 + spread * 0.25, spread * 0.34);
+  float arrival = smoothstep(0.77, 1.0, opening);
+  float pool = exp(-1.65 * dot(floorUV, floorUV) / (0.22 + 0.78 * arrival)) * arrival;
   float alpha = 1.0 - exp(-intensity * opening * (0.52 * shaft + 0.9 * pool));
   gl_FragColor = vec4(vec3(1.0, 0.79, 0.59) * alpha, alpha);
 }`;
@@ -57,11 +62,11 @@ function createRenderer(canvas) {
   const point = gl.getAttribLocation(program, 'point');
   gl.enableVertexAttribArray(point);
   gl.vertexAttribPointer(point, 2, gl.FLOAT, false, 0, 0);
-  const uniform = Object.fromEntries(['size', 'foot', 'spread', 'opening', 'intensity']
+  const uniform = Object.fromEntries(['size', 'foot', 'wheelbase', 'spread', 'opening', 'intensity']
     .map(name => [name, gl.getUniformLocation(program, name)]));
   gl.uniform1f(uniform.intensity, 0.88);
   return {
-    draw(stage, bike, opening) {
+    draw(stage, bike, opening, [rearX, rearY, frontX, frontY]) {
       const scale = Math.min(0.85, 1400 / Math.max(stage.width, stage.height));
       const w = Math.max(1, Math.round(stage.width * scale));
       const h = Math.max(1, Math.round(stage.height * scale));
@@ -71,8 +76,11 @@ function createRenderer(canvas) {
         gl.viewport(0, 0, w, h);
       }
       gl.uniform2f(uniform.size, w, h);
-      gl.uniform2f(uniform.foot, ((bike.left + bike.width / 2 - stage.left) / stage.width) * w / h,
-        (bike.bottom - stage.top) / stage.height);
+      const dx = bike.width / stage.width * w / h;
+      const dy = bike.height / stage.height;
+      gl.uniform2f(uniform.foot, (bike.left - stage.left) / stage.width * w / h + dx * (rearX + frontX) / 2,
+        (bike.top - stage.top) / stage.height + dy * (rearY + frontY) / 2);
+      gl.uniform2f(uniform.wheelbase, dx * (frontX - rearX), dy * (frontY - rearY));
       gl.uniform1f(uniform.spread, bike.width * 0.61 / stage.height);
       gl.uniform1f(uniform.opening, opening);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
@@ -121,7 +129,7 @@ class HolidaySpotlight extends HTMLElement {
       const bounds = stage.getBoundingClientRect();
       const bike = active.getBoundingClientRect();
       if (bounds.height && bounds.width && bike.width) {
-        renderer.draw(bounds, bike, ease);
+        renderer.draw(bounds, bike, ease, contacts.get(active));
         const arrival = (bike.top + bike.height * 0.3 - bounds.top) / (bike.bottom - bounds.top || 1);
         const illumination = Math.max(0, Math.min(1, (ease - arrival) / Math.max(0.02, 1 - arrival)));
         active.style.setProperty('--pq-bike-light', String(1 + 0.18 * illumination));
@@ -129,7 +137,13 @@ class HolidaySpotlight extends HTMLElement {
       if (progress < 1 || !opening) schedule();
       else last = 0;
     }
+    // Rear and front ground contacts in each photograph's normalized coordinates.
+    // The front-facing T-03 hides its rear wheel behind the front tire.
+    const contacts = new Map();
     for (const bike of bikes) {
+      const model = bike.closest('.pq-holiday__model').classList;
+      contacts.set(bike, model.contains('pq-holiday__model--t-01') ? [0.11, 0.57, 0.63, 0.93] :
+        model.contains('pq-holiday__model--t-02') ? [0.83, 0.60, 0.20, 0.89] : [0.44, 0.76, 0.41, 0.97]);
       listen(bike, 'pointerenter', e => { if (e.pointerType !== 'touch') { hovered = bike; select(); } });
       listen(bike, 'pointerleave', () => { if (hovered === bike) hovered = null; select(); });
       listen(bike, 'pointerdown', e => { if (e.pointerType === 'touch') { pressed = bike; select(); } });
