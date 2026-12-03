@@ -4,7 +4,6 @@ const fragment = `
 precision highp float;
 uniform vec2 size;
 uniform vec2 foot;
-uniform vec2 wheelbase;
 uniform float spread;
 uniform float opening;
 uniform float intensity;
@@ -24,15 +23,18 @@ void main() {
   float reach = opening * 1.16;
   float front = 1.0 - smoothstep(reach - 0.16, reach, t);
   float shaft = depth * chord / (8.0 * spread) / (0.26 + t * t);
-  shaft *= front * (1.0 - smoothstep(0.96, 1.025, t));
-  vec2 axis = normalize(wheelbase);
-  vec2 offset = p - foot;
-  vec2 floorUV = vec2(dot(offset, axis), dot(offset, vec2(-axis.y, axis.x)))
-    / vec2(length(wheelbase) * 0.62 + spread * 0.25, spread * 0.34);
-  float arrival = smoothstep(0.77, 1.0, opening);
-  float pool = exp(-1.65 * dot(floorUV, floorUV) / (0.22 + 0.78 * arrival)) * arrival;
-  float alpha = 1.0 - exp(-intensity * opening * (0.52 * shaft + 0.9 * pool));
-  gl_FragColor = vec4(vec3(1.0, 0.79, 0.59) * alpha, alpha);
+  // A circular beam meets the horizontal floor as a foreshortened ellipse.
+  vec2 floorUV = (p - foot) / (spread * vec2(1.0, 0.39));
+  float arrival = smoothstep(0.78, 1.0, opening);
+  float distanceOnFloor = length(floorUV) / mix(0.32, 1.0, arrival);
+  float pool = (1.0 - smoothstep(0.48, 1.08, distanceOnFloor))
+    * exp(-0.48 * distanceOnFloor * distanceOnFloor) * arrival;
+  float nearRim = sqrt(max(0.0, 1.0 - floorUV.x * floorUV.x));
+  shaft *= front * (1.0 - smoothstep(nearRim - 0.5, nearRim, floorUV.y));
+  float air = 1.0 - exp(-intensity * opening * 0.52 * shaft);
+  float ground = 1.0 - exp(-intensity * opening * 1.9 * pool);
+  vec3 color = vec3(1.0, 0.79, 0.59) * air + vec3(1.0, 0.91, 0.78) * ground * (1.0 - air);
+  gl_FragColor = vec4(color, air + ground * (1.0 - air));
 }`;
 
 function createRenderer(canvas) {
@@ -62,7 +64,7 @@ function createRenderer(canvas) {
   const point = gl.getAttribLocation(program, 'point');
   gl.enableVertexAttribArray(point);
   gl.vertexAttribPointer(point, 2, gl.FLOAT, false, 0, 0);
-  const uniform = Object.fromEntries(['size', 'foot', 'wheelbase', 'spread', 'opening', 'intensity']
+  const uniform = Object.fromEntries(['size', 'foot', 'spread', 'opening', 'intensity']
     .map(name => [name, gl.getUniformLocation(program, name)]));
   gl.uniform1f(uniform.intensity, 0.88);
   return {
@@ -80,7 +82,6 @@ function createRenderer(canvas) {
       const dy = bike.height / stage.height;
       gl.uniform2f(uniform.foot, (bike.left - stage.left) / stage.width * w / h + dx * (rearX + frontX) / 2,
         (bike.top - stage.top) / stage.height + dy * (rearY + frontY) / 2);
-      gl.uniform2f(uniform.wheelbase, dx * (frontX - rearX), dy * (frontY - rearY));
       gl.uniform1f(uniform.spread, bike.width * 0.61 / stage.height);
       gl.uniform1f(uniform.opening, opening);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
