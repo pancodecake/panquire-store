@@ -15,16 +15,19 @@
         assign model_type = 'Electric Dirt Bike'
         case handle
           when 't-02'
-            assign image = 'pq-holiday-t02-shadow.png'
+            assign image = 'pq-holiday-t02-shadow2.png'
+            assign cutout = 'pq-holiday-t02-shadow.png'
             assign image_width = 1254
             assign image_height = 1254
           when 't-03'
-            assign image = 'pq-holiday-t03-shadow.png'
-            assign image_width = 1122
-            assign image_height = 1402
+            assign image = 'pq-holiday-t03-shadow2.png'
+            assign cutout = 'pq-holiday-t03-shadow.png'
+            assign image_width = 1254
+            assign image_height = 1254
             assign model_type = 'Mini Electric Motorcycle'
           when 't-01'
-            assign image = 'pq-holiday-t01-shadow.png'
+            assign image = 'pq-holiday-t01-shadow2.png'
+            assign cutout = 'pq-holiday-t01-shadow.png'
             assign image_width = 1254
             assign image_height = 1254
         endcase
@@ -106,6 +109,7 @@
         <a class="pq-holiday__bike" href="{{ bike.url }}" aria-label="{{ bike.title | escape }}">
           <img
             src="{{ image | asset_url }}"
+            style="--pq-bike-cutout: url('{{ cutout | asset_url }}')"
             width="{{ image_width }}"
             height="{{ image_height }}"
             alt=""
@@ -393,6 +397,12 @@
     block-size: auto;
     z-index: 1;
     filter: brightness(var(--pq-bike-light, 1));
+    mask: var(--pq-bike-cutout) center / 100% 100% no-repeat;
+  }
+
+  .pq-holiday__model--t-03 .pq-holiday__bike img {
+    mask-position: 8% top;
+    mask-size: 88% 99%;
   }
 
   @media (min-width: 990px) {
@@ -411,7 +421,7 @@
       --pq-details-space: clamp(126px, 9.6vw, 192px);
       position: relative;
       min-block-size: max(
-        calc(var(--pq-center-top) + var(--pq-center-bike-width) * 1402 / 1122 + var(--pq-details-space)),
+        calc(var(--pq-center-top) + var(--pq-center-bike-width) + var(--pq-details-space)),
         calc(min(27vw, 500px) + var(--pq-details-space))
       );
     }

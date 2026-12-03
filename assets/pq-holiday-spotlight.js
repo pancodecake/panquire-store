@@ -162,7 +162,7 @@ class HolidaySpotlight extends HTMLElement {
     for (const bike of bikes) {
       const model = bike.closest('.pq-holiday__model').classList;
       contacts.set(bike, model.contains('pq-holiday__model--t-01') ? [0.11, 0.57, 0.63, 0.93] :
-        model.contains('pq-holiday__model--t-02') ? [0.83, 0.60, 0.20, 0.89] : [0.44, 0.76, 0.41, 0.97]);
+        model.contains('pq-holiday__model--t-02') ? [0.83, 0.60, 0.20, 0.89] : [0.42, 0.76, 0.40, 0.96]);
       listen(bike, 'pointerenter', e => { if (e.pointerType !== 'touch') { hovered = bike; select(); } });
       listen(bike, 'pointerleave', () => { if (hovered === bike) hovered = null; select(); });
       listen(bike, 'pointerdown', e => { if (e.pointerType === 'touch') { pressed = bike; select(); } });
