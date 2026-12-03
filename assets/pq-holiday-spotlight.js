@@ -33,7 +33,8 @@ void main() {
   shaft *= front * (1.0 - smoothstep(nearRim - 0.5, nearRim, floorUV.y));
   float air = 1.0 - exp(-intensity * opening * 0.52 * shaft);
   float ground = 1.0 - exp(-intensity * opening * 1.9 * pool);
-  vec3 color = vec3(1.0, 0.79, 0.59) * air + vec3(1.0, 0.91, 0.78) * ground * (1.0 - air);
+  const vec3 gold = vec3(233.0, 171.0, 81.0) / 255.0;
+  vec3 color = gold * air + vec3(1.0, 0.76, 0.34) * ground * (1.0 - air);
   gl_FragColor = vec4(color, air + ground * (1.0 - air));
 }`;
 
