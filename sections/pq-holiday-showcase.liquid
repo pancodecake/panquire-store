@@ -125,6 +125,8 @@
           <span class="pq-holiday__stripe" style="--pq-stripe-index: {{ column | minus: 6 }}"></span>
         {%- endfor -%}
       </div>
+      <pq-holiday-spotlight aria-hidden="true"><canvas></canvas></pq-holiday-spotlight>
+      <script type="module" src="{{ 'pq-holiday-spotlight.js' | asset_url }}"></script>
       <div class="pq-holiday__scene">
         <header class="pq-holiday__heading">
           <p class="pq-holiday__wordmark">{{ settings.pq_store_name | default: 'Panquire' | escape }}</p>
@@ -150,6 +152,20 @@
     background: #080808;
     color: #fff;
     text-align: center;
+  }
+
+  .pq-holiday > pq-holiday-spotlight,
+  .pq-holiday > pq-holiday-spotlight canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .pq-holiday > pq-holiday-spotlight {
+    z-index: -1;
+    mix-blend-mode: screen;
   }
 
   .pq-holiday__backdrop {
@@ -415,7 +431,7 @@
     inline-size: 100%;
     block-size: auto;
     z-index: 1;
-    filter: drop-shadow(0 4px 7px #0006);
+    filter: brightness(var(--pq-bike-light, 1)) drop-shadow(0 4px 7px #0006);
   }
 
   @media (min-width: 990px) {
