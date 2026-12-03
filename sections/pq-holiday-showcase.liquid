@@ -16,19 +16,19 @@
         case handle
           when 't-02'
             assign details_handle = 't-01'
-            assign image = 'pq-holiday-t02.png'
-            assign image_width = 853
-            assign image_height = 809
+            assign image = 'pq-holiday-t02-shadow.png'
+            assign image_width = 1254
+            assign image_height = 1254
           when 't-03'
-            assign image = 'pq-holiday-t03.png'
-            assign image_width = 470
-            assign image_height = 663
+            assign image = 'pq-holiday-t03-shadow.png'
+            assign image_width = 1122
+            assign image_height = 1402
             assign model_type = 'Mini Electric Motorcycle'
           when 't-01'
             assign details_handle = 't-02'
-            assign image = 'pq-holiday-t01.png'
-            assign image_width = 795
-            assign image_height = 824
+            assign image = 'pq-holiday-t01-shadow.png'
+            assign image_width = 1254
+            assign image_height = 1254
         endcase
         assign price_product = all_products[details_handle]
         assign variant = price_product.selected_or_first_available_variant
@@ -293,19 +293,6 @@
     min-inline-size: 0;
   }
 
-  .pq-holiday__model--t-02 {
-    --pq-tire-position: 63%;
-    --pq-rear-tire-x: 11%;
-    --pq-rear-tire-y: 58%;
-  }
-
-  .pq-holiday__model--t-01 {
-    --pq-tire-position: 14%;
-    --pq-rear-tire-x: 85%;
-    --pq-rear-tire-y: 59%;
-  }
-
-  .pq-holiday__model--t-03 { --pq-tire-position: 38%; }
   .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { order: -1; inline-size: min(66%, 300px); }
 
   .pq-holiday__model-copy {
@@ -401,37 +388,13 @@
     outline-offset: 4px;
   }
 
-  .pq-holiday__bike::before,
-  .pq-holiday__model--t-02 .pq-holiday__bike::after,
-  .pq-holiday__model--t-01 .pq-holiday__bike::after {
-    content: '';
-    position: absolute;
-    top: 99.5%;
-    left: var(--pq-tire-position);
-    inline-size: 32%;
-    block-size: 8%;
-    border-radius: 50%;
-    background: radial-gradient(ellipse, #080808 0%, #080808b3 33%, transparent 72%);
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-  }
-
-  .pq-holiday__model--t-02 .pq-holiday__bike::after,
-  .pq-holiday__model--t-01 .pq-holiday__bike::after {
-    top: var(--pq-rear-tire-y);
-    left: var(--pq-rear-tire-x);
-    inline-size: 21%;
-    block-size: 6%;
-    opacity: .78;
-  }
-
   .pq-holiday__bike img {
     position: relative;
     display: block;
     inline-size: 100%;
     block-size: auto;
     z-index: 1;
-    filter: brightness(var(--pq-bike-light, 1)) drop-shadow(0 4px 7px #0006);
+    filter: brightness(var(--pq-bike-light, 1));
   }
 
   @media (min-width: 990px) {
@@ -450,8 +413,8 @@
       --pq-details-space: clamp(126px, 9.6vw, 192px);
       position: relative;
       min-block-size: max(
-        calc(var(--pq-center-top) + var(--pq-center-bike-width) * 663 / 470 + var(--pq-details-space)),
-        calc(min(27vw, 500px) * 809 / 853 + var(--pq-details-space))
+        calc(var(--pq-center-top) + var(--pq-center-bike-width) * 1402 / 1122 + var(--pq-details-space)),
+        calc(min(27vw, 500px) + var(--pq-details-space))
       );
     }
 
