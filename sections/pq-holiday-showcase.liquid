@@ -1,6 +1,6 @@
 {%- liquid
   assign campaign_now = 'now' | date: '%s' | plus: 0
-  assign model_handles = 't-02,t-03,t-01' | split: ','
+  assign model_handles = 't-03,t-02,t-01' | split: ','
   assign matching_offers = 0
 -%}
 {%- if campaign_now < 1798790400 -%}
@@ -295,8 +295,7 @@
     min-inline-size: 0;
   }
 
-  .pq-holiday .pq-holiday__model--t-02 .pq-holiday__bike,
-  .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { order: -1; }
+  .pq-holiday .pq-holiday__model > .pq-holiday__bike { order: -1; }
 
   .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { inline-size: min(66%, 300px); }
 
