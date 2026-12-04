@@ -18,6 +18,7 @@
         <span class="pq-header-location__selected">
           {{ active_country | image_url: width: 48 | image_tag: width: 20, height: 20, class: 'pq-header-location__flag', alt: '' }}
           <span data-location-name>{{ active_country.name | replace: '&amp;', '&' | escape }}</span>
+          <span class="pq-header-location__selected-currency" data-location-selected-currency>{{ active_country.currency.iso_code | default: shop.currency | escape }}</span>
         </span>
       </span>
       <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -150,7 +151,8 @@
   .pq-header-location__copy { display: grid; min-width: 0; gap: 2px; }
   .pq-header-location__label { color: var(--location-muted); font-size: 10px; line-height: 1.1; }
   .pq-header-location__selected { display: flex; align-items: center; min-width: 0; gap: 7px; font-size: 12px; font-weight: 600; }
-  .pq-header-location__selected > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pq-header-location__selected [data-location-name] { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pq-header-location__selected-currency { flex: none; font-size: 10px; font-variant-numeric: tabular-nums; }
   .pq-header-location img.pq-header-location__flag {
     flex: none;
     inline-size: 24px;

@@ -1,6 +1,6 @@
 # Panquire exchange-rate refresh
 
-The theme reads the shop-level JSON metafield `panquire.exchange_rates` from Liquid. It stores the USD base, Frankfurter source date, the last successful refresh timestamp, rates, and per-currency source dates. Storefront code sends zero rate requests. Shopify still handles the country-selection form and persists the market between pages. The page also applies the chosen display currency immediately while Shopify processes the form.
+The theme reads the shop-level JSON metafield `panquire.exchange_rates` from Liquid. It stores the USD base, Frankfurter source date, the last successful refresh timestamp, rates, and per-currency source dates. Storefront code sends zero rate requests. Shopify still handles the country-selection form and persists the market between pages. The header uses Shopify's country suggestion on the first visit to the default storefront and submits the native country selector for supported destinations. A manual choice takes precedence on later visits. The header shows the selected country and its national currency code, and the page applies the display currency while Shopify processes the form. Fixed EUR catalog pricing applies to eurozone destinations. Other local amounts use the exchange-rate snapshot when eligible.
 
 ## Enable the daily refresh
 

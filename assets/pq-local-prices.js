@@ -1,4 +1,4 @@
-import { currencyForCountry, isEuCountry } from '@theme/pq-country-currencies';
+import { currencyForCountry, usesFixedEuroPrices } from '@theme/pq-country-currencies';
 
 const target = '[data-pq-usd-cents]';
 const maximumRateAge = 7 * 86400000;
@@ -69,7 +69,7 @@ function updatePrice(element) {
 function selectCountry(country) {
   if (country !== activeCountry) {
     activeCountry = country;
-    showFixedEuroPrices = document.body.dataset.pqCartCurrency === 'USD' && isEuCountry(country);
+    showFixedEuroPrices = document.body.dataset.pqCartCurrency === 'USD' && usesFixedEuroPrices(country);
     estimate = estimateFor(country);
     document.querySelectorAll(target).forEach(updatePrice);
   }

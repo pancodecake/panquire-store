@@ -1,7 +1,7 @@
 {%- if amount != blank -%}
   {%- capture campaign_price -%}{% render 'pq-black-friday-sale-cents', amount: amount, product_handle: product_handle %}{%- endcapture -%}
   {%- liquid
-    assign eu_members = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE' | split: ' '
+    assign euro_countries = 'AT BE BG CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL PT SI SK' | split: ' '
     assign models = 't-01 t-02 t-03' | split: ' '
     assign units = quantity | default: 1
     assign regular_price = amount
@@ -14,7 +14,7 @@
       assign sale_price = amount
       assign discount_percent = regular_price | minus: sale_price | times: 100.0 | divided_by: regular_price | round
     endif
-    if cart.currency.iso_code == 'USD' and eu_members contains localization.country.iso_code and models contains product_handle
+    if cart.currency.iso_code == 'USD' and euro_countries contains localization.country.iso_code and models contains product_handle
       assign regular_eur = regular_price | divided_by: 109.92 | round | times: units
       assign sale_eur = sale_price | plus: 0 | divided_by: 109.92 | round | times: units
     endif

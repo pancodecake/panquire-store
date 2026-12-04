@@ -1,8 +1,12 @@
-import { currencyForCountry, isEuCountry } from '@theme/pq-country-currencies';
+import { currencyForCountry } from '@theme/pq-country-currencies';
 import { languageForCountry } from './pq-country-languages.js';
 
 const normalize = (value) => value.normalize('NFD').replace(/\p{Mark}/gu, '').toLowerCase();
 const languagePreferenceKey = 'panquire-language-preference';
+const manualCountryKey = 'panquire-manual-country';
+const countryLookupKey = 'panquire-country-lookup';
+let countryWasSelected = false;
+let detectedCountryButton;
 let languagePreference = '';
 try { languagePreference = localStorage.getItem(languagePreferenceKey) || ''; } catch { /* Storage is optional. */ }
 const featuredCountries = [
@@ -21,6 +25,7 @@ function setupLocation(details) {
   const languagePicker = form.querySelector('[data-location-language]');
   const published = new Set(languageInput.dataset.publishedLanguages.toLowerCase().split(','));
   const confirmed = form.querySelector('[aria-current="true"]');
+  if (confirmed) updateTrigger(details, confirmed);
   if (languagePicker) {
     languagePicker.closest('label').hidden = false;
     languagePicker.addEventListener('change', () => {
@@ -42,6 +47,10 @@ function setupLocation(details) {
     const selected = event.submitter;
     if (event.defaultPrevented || selected?.name !== 'country_code') return;
 
+    if (selected !== detectedCountryButton) {
+      countryWasSelected = true;
+      try { localStorage.setItem(manualCountryKey, selected.value); } catch { /* Shopify also persists the selection. */ }
+    }
     const available = selected.dataset.languages.split(',').filter((code) => published.has(code.toLowerCase()));
     const activeLanguage = document.documentElement.lang.toLowerCase();
     const language = languageForCountry(
@@ -76,8 +85,13 @@ function updateTrigger(details, option) {
   const name = details.querySelector('[data-location-name]');
   const flag = details.querySelector('.pq-header-location__selected img');
   name.textContent = optionFlag.nextElementSibling.textContent;
-  flag.removeAttribute('srcset');
-  flag.src = optionFlag.currentSrc || optionFlag.src;
+  details.querySelector('[data-location-selected-currency]').textContent =
+    currencyForCountry(option.value, option.dataset.currency);
+  const source = optionFlag.currentSrc || optionFlag.src;
+  if (source !== (flag.currentSrc || flag.src)) {
+    flag.removeAttribute('srcset');
+    flag.src = source;
+  }
 }
 
 function prepareLocation(details, trigger) {
@@ -92,7 +106,7 @@ function prepareLocation(details, trigger) {
     : null;
   const currencySymbols = new Map();
   const options = [...list.querySelectorAll('button')].map((button) => {
-    const currency = isEuCountry(button.value) ? 'EUR' : currencyForCountry(button.value, button.dataset.currency);
+    const currency = currencyForCountry(button.value, button.dataset.currency);
     if (!currencySymbols.has(currency)) {
       const symbol = new Intl.NumberFormat(document.documentElement.lang || 'en', {
         style: 'currency', currency, currencyDisplay: 'narrowSymbol',
@@ -182,7 +196,38 @@ function setupLocations(root = document) {
   root.querySelectorAll('[data-header-location]').forEach(setupLocation);
 }
 
+async function selectDetectedCountry() {
+  const details = document.querySelector('[data-header-location]');
+  const root = window.Shopify?.routes?.root;
+  if (!details || root !== '/' || document.documentElement.classList.contains('shopify-design-mode')) return;
+
+  try {
+    // Let Shopify resolve the visitor's country once per tab. Manual selections take precedence.
+    if (localStorage.getItem(manualCountryKey) || sessionStorage.getItem(countryLookupKey)) return;
+    sessionStorage.setItem(countryLookupKey, '1');
+
+    const url = new URL(root + 'browsing_context_suggestions.json', location.origin);
+    url.searchParams.set('country[enabled]', 'true');
+    const response = await fetch(url, { signal: AbortSignal.timeout(3000) });
+    if (!response.ok) return;
+    const { detected_values, suggestions } = await response.json();
+    const country = detected_values?.country?.handle ?? suggestions?.[0]?.parts?.country?.handle;
+    if (!country || countryWasSelected || localStorage.getItem(manualCountryKey) ||
+        details.open || details.hasAttribute('data-location-pending')) return;
+
+    const option = Array.from(details.querySelectorAll('button[name="country_code"]'))
+      .find((button) => button.value === country && !button.hasAttribute('aria-current'));
+    if (!option) return;
+
+    detectedCountryButton = option;
+    try { option.form.requestSubmit(option); } finally { detectedCountryButton = undefined; }
+  } catch {
+    // Keep the country Shopify rendered if detection or browser storage is unavailable.
+  }
+}
+
 setupLocations();
+selectDetectedCountry();
 document.addEventListener('shopify:section:load', (event) => setupLocations(event.target));
 window.addEventListener('pageshow', (event) => {
   if (!event.persisted) return;
