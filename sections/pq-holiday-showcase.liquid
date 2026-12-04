@@ -106,7 +106,7 @@
             %}
           </div>
         </div>
-        <a class="pq-holiday__bike" href="{{ bike.url }}" aria-label="{{ bike.title | escape }}">
+        {%- capture bike_image -%}
           <img
             src="{{ image | asset_url }}"
             style="--pq-bike-cutout: url('{{ cutout | asset_url }}')"
@@ -116,6 +116,16 @@
             loading="lazy"
             decoding="async"
           >
+        {%- endcapture -%}
+        <a class="pq-holiday__bike" href="{{ bike.url }}" aria-label="{{ bike.title | escape }}">
+          {% if handle == 't-03' %}
+            <picture>
+              <source media="(min-width: 990px)" srcset="{{ cutout | asset_url }}" width="1122" height="1402">
+              {{ bike_image }}
+            </picture>
+          {% else %}
+            {{ bike_image }}
+          {% endif %}
         </a>
       </article>
     {%- endfor -%}
@@ -412,6 +422,8 @@
     mask-size: 88% 99%;
   }
 
+  .pq-holiday__bike picture { display: block; }
+
   @media (min-width: 990px) {
     .pq-holiday { --pq-holiday-horizon: clamp(262px, 26vw, 425px); }
     .pq-holiday__backdrop { --pq-chevron-edge: 2.45%; }
@@ -428,7 +440,7 @@
       --pq-details-space: clamp(126px, 9.6vw, 192px);
       position: relative;
       min-block-size: max(
-        calc(var(--pq-center-top) + var(--pq-center-bike-width) + var(--pq-details-space)),
+        calc(var(--pq-center-top) + var(--pq-center-bike-width) * 1402 / 1122 + var(--pq-details-space)),
         calc(min(27vw, 500px) + var(--pq-details-space))
       );
     }
@@ -470,6 +482,8 @@
     .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike {
       inline-size: var(--pq-center-bike-width);
     }
+
+    .pq-holiday__model--t-03 .pq-holiday__bike img { mask: none; }
 
     .pq-holiday__model--t-03 {
       inset-block-start: var(--pq-center-top);

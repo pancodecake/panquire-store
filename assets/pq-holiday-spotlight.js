@@ -117,6 +117,8 @@ class HolidaySpotlight extends HTMLElement {
     const events = new AbortController();
     const listen = (el, type, fn) => el.addEventListener(type, fn, { signal: events.signal });
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const desktop = matchMedia('(min-width: 990px)');
+    const centerBike = stage.querySelector('.pq-holiday__model--t-03 .pq-holiday__bike');
     let renderer, active, wanted, hovered, focused, pressed, frame, last;
     let available = true, visible = false, progress = 0;
     const schedule = () => {
@@ -148,7 +150,10 @@ class HolidaySpotlight extends HTMLElement {
       const bounds = stage.getBoundingClientRect();
       const bike = active.getBoundingClientRect();
       if (bounds.height && bounds.width && bike.width) {
-        renderer.draw(bounds, bike, ease, contacts.get(active));
+        const wheelContacts = active === centerBike && desktop.matches
+          ? [0.44, 0.76, 0.41, 0.97]
+          : contacts.get(active);
+        renderer.draw(bounds, bike, ease, wheelContacts);
         const arrival = (bike.top + bike.height * 0.3 - bounds.top) / (bike.bottom - bounds.top || 1);
         const illumination = Math.max(0, Math.min(1, (ease - arrival) / Math.max(0.02, 1 - arrival)));
         active.style.setProperty('--pq-bike-light', String(1 + 0.18 * illumination));
