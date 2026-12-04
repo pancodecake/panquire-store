@@ -122,6 +122,21 @@
   elsif request.page_type == 'password'
     assign og_url = request.origin
   endif
+
+  assign seo_description = og_description
+  if seo_language == 'en' and request.page_type == 'product'
+    case product.handle
+      when 't-01'
+        assign og_title = 'Panquire T-01 Electric Dirt Bike | 9,500 W Peak, 60 V 31.2 Ah'
+        assign og_description = 'The T-01 is an agile off-road bike with 9,500 W of peak power, a removable 60 V 31.2 Ah battery, and 19-inch front and 17-inch rear tires. It weighs 55 kg, supports a maximum load of 150 kg, and reaches 50 mph (80 km/h).'
+      when 't-02'
+        assign og_title = 'Panquire T-02 Electric Dirt Bike | 13,000 W Peak, 72 V 41 Ah'
+        assign og_description = 'The T-02 delivers 13,000 W of peak power, with a removable 72 V 41 Ah battery and 19-inch front and 17-inch rear off-road tires. It weighs 55 kg, supports a maximum load of 150 kg, and reaches 62 mph (100 km/h).'
+      when 't-03'
+        assign og_title = 'Panquire T-03 Mini Electric Motorcycle | 9,500 W Peak, 60 V 31.2 Ah'
+        assign og_description = 'The T-03 packs 9,500 W of peak power into a compact bike designed for paved riding, with a removable 60 V 31.2 Ah battery and 12-inch Kenda road tires front and rear. It weighs 55 kg, supports a maximum load of 150 kg, and reaches 50 mph (80 km/h).'
+    endcase
+  endif
 %}
 {% if request.page_type == 'collection' or request.page_type == 'list-collections' or request.page_type == 'search' or request.page_type == 'cart' %}
   <meta name="robots" content="noindex, follow">
@@ -210,9 +225,9 @@
   href="{{ seo_canonical_url | escape }}"
 >
 
-{% if og_description != blank %}
+{% if seo_description != blank %}
   <meta
     name="description"
-    content="{{ og_description | escape }}"
+    content="{{ seo_description | escape }}"
   >
 {% endif %}
