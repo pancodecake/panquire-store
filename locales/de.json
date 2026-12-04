@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Elektro-Dirtbikes",
+      "electric_motorcycles": "Elektromotorräder",
       "shipping_included": "Der kostenlose Versand ist im Produktpreis enthalten.",
       "taxes_may_apply": "Es können Steuern anfallen.",
       "conversion_fees": "Ihre Bank oder Ihr Kartenanbieter kann Umrechnungsgebühren erheben.",

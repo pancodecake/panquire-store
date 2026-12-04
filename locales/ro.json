@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Motociclete electrice de teren",
+      "electric_motorcycles": "Motociclete electrice",
       "shipping_included": "Transportul gratuit este inclus în prețul produsului.",
       "taxes_may_apply": "Se pot aplica taxe.",
       "conversion_fees": "Banca sau emitentul cardului poate percepe comisioane de conversie.",

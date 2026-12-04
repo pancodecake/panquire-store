@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "电动越野摩托车",
+      "electric_motorcycles": "电动摩托车",
       "shipping_included": "商品价格已包含免运费配送。",
       "taxes_may_apply": "可能需要缴纳税费。",
       "conversion_fees": "您的银行或发卡机构可能收取货币转换费。",

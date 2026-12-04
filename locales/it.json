@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Moto elettriche da cross",
+      "electric_motorcycles": "Moto elettriche",
       "shipping_included": "La spedizione gratuita è inclusa nel prezzo del prodotto.",
       "taxes_may_apply": "Potrebbero essere applicate imposte.",
       "conversion_fees": "La tua banca o l’emittente della carta potrebbe addebitare commissioni di conversione.",

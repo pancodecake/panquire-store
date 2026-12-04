@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Elektrische crossmotoren",
+      "electric_motorcycles": "Elektrische motorfietsen",
       "shipping_included": "Gratis verzending is inbegrepen in de productprijs.",
       "taxes_may_apply": "Er kunnen belastingen van toepassing zijn.",
       "conversion_fees": "Je bank of kaartaanbieder kan omrekenkosten in rekening brengen.",

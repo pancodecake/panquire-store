@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "دراجات كهربائية للطرق الوعرة",
+      "electric_motorcycles": "دراجات نارية كهربائية",
       "shipping_included": "الشحن المجاني مشمول في سعر المنتج.",
       "taxes_may_apply": "قد تُطبق ضرائب.",
       "conversion_fees": "قد يفرض مصرفك أو مزود بطاقتك رسوم تحويل.",

@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Motor trail listrik",
+      "electric_motorcycles": "Sepeda motor listrik",
       "shipping_included": "Harga produk sudah termasuk pengiriman gratis.",
       "taxes_may_apply": "Pajak mungkin berlaku.",
       "conversion_fees": "Bank atau penerbit kartu Anda dapat mengenakan biaya konversi.",

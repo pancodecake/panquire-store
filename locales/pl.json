@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Elektryczne motocykle terenowe",
+      "electric_motorcycles": "Motocykle elektryczne",
       "shipping_included": "Cena produktu obejmuje bezpłatną dostawę.",
       "taxes_may_apply": "Mogą obowiązywać podatki.",
       "conversion_fees": "Twój bank lub wydawca karty może pobrać opłatę za przewalutowanie.",

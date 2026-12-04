@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "電動ダートバイク",
+      "electric_motorcycles": "電動モーターサイクル",
       "shipping_included": "商品価格に送料無料が含まれます。",
       "taxes_may_apply": "税金がかかる場合があります。",
       "conversion_fees": "銀行やカード発行会社により、為替手数料がかかる場合があります。",

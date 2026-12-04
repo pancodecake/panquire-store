@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Motos électriques tout-terrain",
+      "electric_motorcycles": "Motos électriques",
       "shipping_included": "La livraison gratuite est comprise dans le prix du produit.",
       "taxes_may_apply": "Des taxes peuvent s’appliquer.",
       "conversion_fees": "Votre banque ou l’émetteur de votre carte peut facturer des frais de conversion.",

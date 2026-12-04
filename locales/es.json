@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Motos eléctricas de campo",
+      "electric_motorcycles": "Motos eléctricas",
       "shipping_included": "El precio del producto incluye el envío gratuito.",
       "taxes_may_apply": "Pueden aplicarse impuestos.",
       "conversion_fees": "Tu banco o proveedor de tarjeta puede cobrar comisiones por conversión.",

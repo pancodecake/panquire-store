@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Elektriska dirtbikes",
+      "electric_motorcycles": "Elektriska motorcyklar",
       "shipping_included": "Fri frakt ingår i produktpriset.",
       "taxes_may_apply": "Skatter kan tillkomma.",
       "conversion_fees": "Din bank eller kortutgivare kan ta ut en växlingsavgift.",

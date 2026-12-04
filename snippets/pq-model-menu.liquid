@@ -4,7 +4,7 @@
   @param {string} handles - Comma-separated product handles.
 {% enddoc %}
 <details class="pq-model-menu">
-  <summary>{{ label | escape }}</summary>
+  <summary>{{ label | escape_once }}</summary>
   <div class="pq-model-menu-panel">
     <div class="pq-container pq-model-menu-grid">
       {% assign models = handles | split: ',' %}

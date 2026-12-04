@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Motos elétricas off-road",
+      "electric_motorcycles": "Motos elétricas",
       "shipping_included": "O frete grátis está incluído no preço do produto.",
       "taxes_may_apply": "Podem incidir impostos.",
       "conversion_fees": "Seu banco ou emissor do cartão pode cobrar taxas de conversão.",

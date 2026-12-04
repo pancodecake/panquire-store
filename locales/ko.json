@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "전기 더트 바이크",
+      "electric_motorcycles": "전기 모터사이클",
       "shipping_included": "상품 가격에 무료 배송이 포함되어 있습니다.",
       "taxes_may_apply": "세금이 부과될 수 있습니다.",
       "conversion_fees": "은행 또는 카드사가 환전 수수료를 부과할 수 있습니다.",

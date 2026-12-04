@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Elektrikli arazi motosikletleri",
+      "electric_motorcycles": "Elektrikli motosikletler",
       "shipping_included": "Ücretsiz gönderim ürün fiyatına dahildir.",
       "taxes_may_apply": "Vergi uygulanabilir.",
       "conversion_fees": "Bankanız veya kart sağlayıcınız döviz dönüştürme ücreti alabilir.",

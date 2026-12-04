@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Xe mô tô điện địa hình",
+      "electric_motorcycles": "Xe mô tô điện",
       "shipping_included": "Giá sản phẩm đã bao gồm phí giao hàng miễn phí.",
       "taxes_may_apply": "Có thể áp dụng thuế.",
       "conversion_fees": "Ngân hàng hoặc đơn vị phát hành thẻ có thể thu phí chuyển đổi ngoại tệ.",

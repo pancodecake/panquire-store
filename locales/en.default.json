@@ -10,6 +10,8 @@
 {
   "panquire": {
     "shopping": {
+      "electric_dirt_bikes": "Electric Dirt Bikes",
+      "electric_motorcycles": "Electric Motorcycles",
       "shipping_included": "Free shipping is included in the product price.",
       "taxes_may_apply": "Taxes may apply.",
       "conversion_fees": "Your bank or card provider may charge conversion fees.",
