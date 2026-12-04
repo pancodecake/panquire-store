@@ -54,7 +54,7 @@ function setupLocation(details) {
     const available = selected.dataset.languages.split(',').filter((code) => published.has(code.toLowerCase()));
     const activeLanguage = document.documentElement.lang.toLowerCase();
     const language = languageForCountry(
-      selected.value, available, activeLanguage, languagePreference, ...(navigator.languages ?? []),
+      selected.value, available, languagePreference, navigator.languages,
     );
     const changesLanguage = language && language.toLowerCase() !== activeLanguage;
     if (details.hasAttribute('data-location-pending') || (selected === confirmed && !changesLanguage)) {
@@ -216,7 +216,7 @@ async function selectDetectedCountry() {
         details.open || details.hasAttribute('data-location-pending')) return;
 
     const option = Array.from(details.querySelectorAll('button[name="country_code"]'))
-      .find((button) => button.value === country && !button.hasAttribute('aria-current'));
+      .find((button) => button.value === country);
     if (!option) return;
 
     detectedCountryButton = option;
