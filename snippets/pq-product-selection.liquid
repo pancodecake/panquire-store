@@ -2,7 +2,6 @@
   Model-specific buying context and links, preserving product metafield content.
   @param {product} product - Current product.
 {% enddoc %}
-{% if request.locale.iso_code == 'en' %}
 {% if product.handle == 't-01' %}
   {% render 'pq-t01-buying-guide', product: product %}
 {% elsif product.handle == 't-02' %}
@@ -14,5 +13,4 @@
     <p>{{ 'panquire.storefront.the_panquire_t_03_uses_12_inch' | t | escape_once }}</p>
     <p>{{ 'panquire.storefront.the_t_03_is_designed_for_paved' | t | escape_once }} <a href="{{ all_products['t-01'].url }}">T-01</a> {{ 'panquire.storefront.or' | t | escape_once }} <a href="{{ all_products['t-02'].url }}">{{ 'panquire.storefront.t_02_electric_dirt_bike' | t | escape_once }}</a>{{ 'panquire.storefront.check_your_local_rules_for_vehicle_classification' | t | escape_once }}</p>
   </section>
-{% endif %}
 {% endif %}

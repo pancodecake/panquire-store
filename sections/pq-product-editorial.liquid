@@ -1,11 +1,11 @@
 {% liquid
   assign data = product.metafields.panquire
   assign t01_editorial = false
-  if product.handle == 't-01' and request.locale.iso_code == 'en'
+  if product.handle == 't-01'
     assign t01_editorial = true
   endif
   assign t02_editorial = false
-  if product.handle == 't-02' and request.locale.iso_code == 'en'
+  if product.handle == 't-02'
     assign t02_editorial = true
   endif
 %}
@@ -46,7 +46,7 @@
         <summary><h2>{{ 'panquire.product_page.geometry' | t }}</h2><span aria-hidden="true">+</span></summary>
         <div class="pq-product-geometry">
           {{ data.geometry_image.value | image_url: width: 1800 | image_tag: widths: '600,900,1200,1800', sizes: '(min-width: 990px) 65vw, 100vw', loading: 'lazy', alt: product.title }}
-          <dl>{% for item in data.geometry_rows.value %}{% if item.value != blank %}<div><dt>{{ item.label | escape }}</dt><dd>{{ item.value | escape }}</dd></div>{% endif %}{% endfor %}</dl>
+          <dl>{% for item in data.geometry_rows.value %}{% if item.value != blank %}<div><dt>{% render 'pq-spec-label', label: item.label %}</dt><dd>{{ item.value | escape }}</dd></div>{% endif %}{% endfor %}</dl>
         </div>
       </details>
     {% endif %}
@@ -57,14 +57,14 @@
       {% assign rows = source | newline_to_br | split: '<br />' %}
       {% assign categories = 'Overview,Performance,Battery & charging,Suspension & brakes,Dimensions & weight' | split: ',' %}
       <div class="pq-product-specifications">
-        {% for category in categories %}<section><h3>{{ category | escape }}</h3><dl>
+        {% for category in categories %}<section><h3>{% render 'pq-spec-label', label: category %}</h3><dl>
           {% assign shown_labels = "|" %}
           {% for row in rows %}
             {% assign cells = row | strip | split: "|" %}
             {% assign label_token = cells[1] | prepend: "|" | append: "|" %}
             {% if cells[0] == category and cells[2] != blank %}
               {% unless shown_labels contains label_token %}
-                <div><dt>{{ cells[1] | escape }}</dt><dd>{{ cells[2] | escape }}</dd></div>
+                <div><dt>{% render 'pq-spec-label', label: cells[1] %}</dt><dd>{{ cells[2] | escape }}</dd></div>
                 {% assign shown_labels = shown_labels | append: cells[1] | append: "|" %}
               {% endunless %}
             {% endif %}

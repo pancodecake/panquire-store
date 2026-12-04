@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire الیکٹرک ڈرٹ بائیکس اور موٹر سائیکلیں",
+      "home_description": "Panquire کی الیکٹرک ڈرٹ بائیکس اور منی الیکٹرک موٹر سائیکلیں دیکھیں۔ کچے راستوں اور پختہ سڑکوں کے لیے T-01، T-02 اور T-03 کا موازنہ کریں۔",
+      "overview": "عمومی جائزہ",
+      "performance": "کارکردگی",
+      "charging": "بیٹری اور چارجنگ",
+      "suspension": "سسپنشن اور بریک",
+      "dimensions": "ابعاد اور وزن"
+    },
     "shopping": {
       "electric_dirt_bikes": "الیکٹرک ڈرٹ بائیکس",
       "electric_motorcycles": "الیکٹرک موٹر سائیکلیں",

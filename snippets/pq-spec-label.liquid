@@ -1,0 +1,21 @@
+{%- doc -%}
+  Localizes known specification labels without changing the model data used in comparisons.
+  @param {string} label - Specification row or category label.
+{%- enddoc -%}
+{%- assign normalized_label = label | strip | downcase -%}
+{%- case normalized_label -%}
+  {%- when 'overview' -%}{{ 'panquire.localization.overview' | t }}
+  {%- when 'performance' -%}{{ 'panquire.localization.performance' | t }}
+  {%- when 'battery & charging', 'battery and charging' -%}{{ 'panquire.localization.charging' | t }}
+  {%- when 'suspension & brakes', 'suspension and brakes' -%}{{ 'panquire.localization.suspension' | t }}
+  {%- when 'dimensions & weight', 'dimensions and weight' -%}{{ 'panquire.localization.dimensions' | t }}
+  {%- when 'battery' -%}{{ 'panquire.product_page.battery' | t }}
+  {%- when 'peak motor power', 'peak power' -%}{{ 'panquire.product_page.power' | t }}
+  {%- when 'maximum speed', 'top speed' -%}{{ 'panquire.product_page.speed' | t }}
+  {%- when 'battery capacity' -%}{{ 'panquire.model_comparison.battery_capacity' | t }}
+  {%- when 'peak torque' -%}{{ 'panquire.model_comparison.torque' | t }}
+  {%- when 'max load', 'maximum load' -%}{{ 'panquire.product_page.load' | t }}
+  {%- when 'bike weight' -%}{{ 'panquire.product_page.weight' | t }}
+  {%- when 'recommended rider height', 'rider height' -%}{{ 'panquire.model_comparison.rider_height' | t }}
+  {%- else -%}{{ label | escape }}
+{%- endcase -%}

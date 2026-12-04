@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Motos électriques tout-terrain et de route",
+      "home_description": "Découvrez les motos électriques tout-terrain et les mini-motos électriques Panquire. Comparez les T-01, T-02 et T-03 pour les chemins et les routes goudronnées.",
+      "overview": "Vue d’ensemble",
+      "performance": "Performances",
+      "charging": "Batterie et recharge",
+      "suspension": "Suspension et freins",
+      "dimensions": "Dimensions et poids"
+    },
     "shopping": {
       "electric_dirt_bikes": "Motos électriques tout-terrain",
       "electric_motorcycles": "Motos électriques",

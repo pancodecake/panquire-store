@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Motos elétricas off-road e urbanas",
+      "home_description": "Conheça as motos elétricas off-road e as minimotos elétricas Panquire. Compare T-01, T-02 e T-03 para trilhas e vias pavimentadas.",
+      "overview": "Visão geral",
+      "performance": "Desempenho",
+      "charging": "Bateria e recarga",
+      "suspension": "Suspensão e freios",
+      "dimensions": "Dimensões e peso"
+    },
     "shopping": {
       "electric_dirt_bikes": "Motos elétricas off-road",
       "electric_motorcycles": "Motos elétricas",

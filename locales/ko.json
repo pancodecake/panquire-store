@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire 전기 더트 바이크 및 모터사이클",
+      "home_description": "Panquire의 전기 더트 바이크와 미니 전기 모터사이클을 살펴보세요. 오프로드부터 포장도로까지 T-01, T-02, T-03을 비교하세요.",
+      "overview": "개요",
+      "performance": "성능",
+      "charging": "배터리 및 충전",
+      "suspension": "서스펜션 및 브레이크",
+      "dimensions": "치수 및 무게"
+    },
     "shopping": {
       "electric_dirt_bikes": "전기 더트 바이크",
       "electric_motorcycles": "전기 모터사이클",

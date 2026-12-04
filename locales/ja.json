@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire 電動ダートバイク＆電動モーターサイクル",
+      "home_description": "Panquireの電動ダートバイクと小型電動モーターサイクル。未舗装路から舗装路まで、T-01、T-02、T-03を比較できます。",
+      "overview": "概要",
+      "performance": "性能",
+      "charging": "バッテリーと充電",
+      "suspension": "サスペンションとブレーキ",
+      "dimensions": "寸法と重量"
+    },
     "shopping": {
       "electric_dirt_bikes": "電動ダートバイク",
       "electric_motorcycles": "電動モーターサイクル",

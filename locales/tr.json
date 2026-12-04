@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Elektrikli arazi ve yol motosikletleri",
+      "home_description": "Panquire elektrikli arazi motosikletlerini ve mini elektrikli motosikletlerini keşfedin. Arazi ve asfalt sürüşleri için T-01, T-02 ve T-03 modellerini karşılaştırın.",
+      "overview": "Genel bakış",
+      "performance": "Performans",
+      "charging": "Batarya ve şarj",
+      "suspension": "Süspansiyon ve frenler",
+      "dimensions": "Boyutlar ve ağırlık"
+    },
     "shopping": {
       "electric_dirt_bikes": "Elektrikli arazi motosikletleri",
       "electric_motorcycles": "Elektrikli motosikletler",

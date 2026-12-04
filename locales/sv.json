@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Elektriska dirtbikes och motorcyklar",
+      "home_description": "Upptäck Panquires elektriska dirtbikes och minimotorcyklar. Jämför T-01, T-02 och T-03 för terrängkörning och asfalterade vägar.",
+      "overview": "Översikt",
+      "performance": "Prestanda",
+      "charging": "Batteri och laddning",
+      "suspension": "Fjädring och bromsar",
+      "dimensions": "Mått och vikt"
+    },
     "shopping": {
       "electric_dirt_bikes": "Elektriska dirtbikes",
       "electric_motorcycles": "Elektriska motorcyklar",

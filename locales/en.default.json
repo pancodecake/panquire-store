@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire Electric Dirt Bikes & Motorcycles",
+      "home_description": "Explore Panquire electric dirt bikes and mini electric motorcycles. Compare the T-01, T-02 and T-03, from off-road trails to paved rides.",
+      "overview": "Overview",
+      "performance": "Performance",
+      "charging": "Battery & charging",
+      "suspension": "Suspension & brakes",
+      "dimensions": "Dimensions & weight"
+    },
     "shopping": {
       "electric_dirt_bikes": "Electric Dirt Bikes",
       "electric_motorcycles": "Electric Motorcycles",

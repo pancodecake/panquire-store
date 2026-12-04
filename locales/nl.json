@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Elektrische crossmotoren en motorfietsen",
+      "home_description": "Ontdek de elektrische crossmotoren en minimotorfietsen van Panquire. Vergelijk de T-01, T-02 en T-03 voor onverharde paden en verharde wegen.",
+      "overview": "Overzicht",
+      "performance": "Prestaties",
+      "charging": "Accu en opladen",
+      "suspension": "Vering en remmen",
+      "dimensions": "Afmetingen en gewicht"
+    },
     "shopping": {
       "electric_dirt_bikes": "Elektrische crossmotoren",
       "electric_motorcycles": "Elektrische motorfietsen",

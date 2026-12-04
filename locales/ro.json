@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Motociclete electrice de teren și de stradă",
+      "home_description": "Descoperă motocicletele electrice de teren și mini-motocicletele Panquire. Compară T-01, T-02 și T-03 pentru trasee off-road și drumuri asfaltate.",
+      "overview": "Prezentare generală",
+      "performance": "Performanță",
+      "charging": "Baterie și încărcare",
+      "suspension": "Suspensie și frâne",
+      "dimensions": "Dimensiuni și greutate"
+    },
     "shopping": {
       "electric_dirt_bikes": "Motociclete electrice de teren",
       "electric_motorcycles": "Motociclete electrice",

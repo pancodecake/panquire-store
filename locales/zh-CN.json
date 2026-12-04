@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire 电动越野摩托车与电动摩托车",
+      "home_description": "探索 Panquire 电动越野摩托车和迷你电动摩托车。比较适合越野小径和铺装路面的 T-01、T-02 和 T-03。",
+      "overview": "概览",
+      "performance": "性能",
+      "charging": "电池与充电",
+      "suspension": "悬架与制动",
+      "dimensions": "尺寸与重量"
+    },
     "shopping": {
       "electric_dirt_bikes": "电动越野摩托车",
       "electric_motorcycles": "电动摩托车",

@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Xe mô tô điện địa hình và đường phố",
+      "home_description": "Khám phá xe mô tô điện địa hình và xe mô tô điện mini Panquire. So sánh T-01, T-02 và T-03 cho đường mòn và đường trải nhựa.",
+      "overview": "Tổng quan",
+      "performance": "Hiệu năng",
+      "charging": "Pin và sạc",
+      "suspension": "Hệ thống treo và phanh",
+      "dimensions": "Kích thước và trọng lượng"
+    },
     "shopping": {
       "electric_dirt_bikes": "Xe mô tô điện địa hình",
       "electric_motorcycles": "Xe mô tô điện",

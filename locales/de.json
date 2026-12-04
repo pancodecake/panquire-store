@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire Elektro-Dirtbikes & Elektromotorräder",
+      "home_description": "Entdecke die Elektro-Dirtbikes und elektrischen Mini-Motorräder von Panquire. Vergleiche T-01, T-02 und T-03 für Gelände und befestigte Wege.",
+      "overview": "Übersicht",
+      "performance": "Leistung",
+      "charging": "Akku und Laden",
+      "suspension": "Fahrwerk und Bremsen",
+      "dimensions": "Maße und Gewicht"
+    },
     "shopping": {
       "electric_dirt_bikes": "Elektro-Dirtbikes",
       "electric_motorcycles": "Elektromotorräder",

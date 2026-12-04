@@ -49,7 +49,11 @@ function setupLocation(details) {
 
     if (selected !== detectedCountryButton) {
       countryWasSelected = true;
-      try { localStorage.setItem(manualCountryKey, selected.value); } catch { /* Shopify also persists the selection. */ }
+      languagePreference = '';
+      try {
+        localStorage.setItem(manualCountryKey, selected.value);
+        localStorage.removeItem(languagePreferenceKey);
+      } catch { /* Shopify also persists the selection. */ }
     }
     const available = selected.dataset.languages.split(',').filter((code) => published.has(code.toLowerCase()));
     const activeLanguage = document.documentElement.lang.toLowerCase();

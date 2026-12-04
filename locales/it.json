@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Moto elettriche da cross e da strada",
+      "home_description": "Scopri le moto elettriche da cross e le mini moto elettriche Panquire. Confronta T-01, T-02 e T-03 per il fuoristrada e i percorsi asfaltati.",
+      "overview": "Panoramica",
+      "performance": "Prestazioni",
+      "charging": "Batteria e ricarica",
+      "suspension": "Sospensioni e freni",
+      "dimensions": "Dimensioni e peso"
+    },
     "shopping": {
       "electric_dirt_bikes": "Moto elettriche da cross",
       "electric_motorcycles": "Moto elettriche",

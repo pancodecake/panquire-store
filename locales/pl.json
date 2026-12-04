@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Elektryczne motocykle terenowe i szosowe",
+      "home_description": "Poznaj elektryczne motocykle terenowe i minimotocykle Panquire. Porównaj T-01, T-02 i T-03 do jazdy w terenie i po asfalcie.",
+      "overview": "Informacje ogólne",
+      "performance": "Osiągi",
+      "charging": "Akumulator i ładowanie",
+      "suspension": "Zawieszenie i hamulce",
+      "dimensions": "Wymiary i masa"
+    },
     "shopping": {
       "electric_dirt_bikes": "Elektryczne motocykle terenowe",
       "electric_motorcycles": "Motocykle elektryczne",

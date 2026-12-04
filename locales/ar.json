@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "دراجات Panquire الكهربائية للطرق الوعرة والدراجات النارية",
+      "home_description": "اكتشف دراجات Panquire الكهربائية للطرق الوعرة والدراجات النارية الكهربائية الصغيرة. قارن بين T-01 وT-02 وT-03 للقيادة على الطرق الترابية والمعبّدة.",
+      "overview": "نظرة عامة",
+      "performance": "الأداء",
+      "charging": "البطارية والشحن",
+      "suspension": "التعليق والمكابح",
+      "dimensions": "الأبعاد والوزن"
+    },
     "shopping": {
       "electric_dirt_bikes": "دراجات كهربائية للطرق الوعرة",
       "electric_motorcycles": "دراجات نارية كهربائية",

@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Motos eléctricas de campo y de calle",
+      "home_description": "Descubre las motos eléctricas de campo y las minimotos eléctricas Panquire. Compara la T-01, la T-02 y la T-03 para rodar por caminos y asfalto.",
+      "overview": "Descripción general",
+      "performance": "Rendimiento",
+      "charging": "Batería y carga",
+      "suspension": "Suspensión y frenos",
+      "dimensions": "Dimensiones y peso"
+    },
     "shopping": {
       "electric_dirt_bikes": "Motos eléctricas de campo",
       "electric_motorcycles": "Motos eléctricas",

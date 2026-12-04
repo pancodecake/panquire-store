@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Электрические питбайки и мотоциклы",
+      "home_description": "Откройте для себя электрические питбайки и мини-мотоциклы Panquire. Сравните T-01, T-02 и T-03 для бездорожья и поездок по асфальту.",
+      "overview": "Обзор",
+      "performance": "Характеристики",
+      "charging": "Батарея и зарядка",
+      "suspension": "Подвеска и тормоза",
+      "dimensions": "Размеры и вес"
+    },
     "shopping": {
       "electric_dirt_bikes": "Электрические питбайки",
       "electric_motorcycles": "Электромотоциклы",

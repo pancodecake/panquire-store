@@ -9,6 +9,15 @@
  */
 {
   "panquire": {
+    "localization": {
+      "home_title": "Panquire — Motor Trail dan Sepeda Motor Listrik",
+      "home_description": "Jelajahi motor trail listrik dan motor listrik mini Panquire. Bandingkan T-01, T-02, dan T-03 untuk jalur off-road dan jalan beraspal.",
+      "overview": "Ringkasan",
+      "performance": "Performa",
+      "charging": "Baterai dan pengisian daya",
+      "suspension": "Suspensi dan rem",
+      "dimensions": "Dimensi dan berat"
+    },
     "shopping": {
       "electric_dirt_bikes": "Motor trail listrik",
       "electric_motorcycles": "Sepeda motor listrik",
