@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "الشحن المجاني مشمول في سعر المنتج.",
+      "taxes_may_apply": "قد تُطبق ضرائب.",
+      "conversion_fees": "قد يفرض مصرفك أو مزود بطاقتك رسوم تحويل.",
+      "stock_counter": "عداد المخزون",
+      "stock_remaining": "الوحدات المتبقية في المخزون"
+    },
+    "holiday": {
+      "purchase_notice_one": "اشترى {{ name }} للتو دراجة كهربائية للطرق الوعرة",
+      "purchase_notice_other": "اشترى {{ name }} للتو {{ number }} دراجات كهربائية للطرق الوعرة",
+      "availability_date": "أو حتى {{ date }}، أيهما أسبق.",
+      "announcement": "بدأت الآن عروض Panquire الموسمية لدراجات الطرق الوعرة الكهربائية",
+      "title": "عروض الموسم",
+      "all_items": "جميع المنتجات",
+      "mini_electric_motorcycle": "دراجة نارية كهربائية صغيرة",
+      "brand": "من Panquire",
+      "greeting": "عيد ميلاد مجيد وعطلة سعيدة لكم يا راكبي الدراجات!"
+    },
     "purchase": {
       "configuration": "ترتيب",
       "select_variant": "اختار",

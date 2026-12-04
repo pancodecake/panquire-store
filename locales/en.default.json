@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "Free shipping is included in the product price.",
+      "taxes_may_apply": "Taxes may apply.",
+      "conversion_fees": "Your bank or card provider may charge conversion fees.",
+      "stock_counter": "Black Friday · Stock Counter",
+      "stock_remaining": "Units Remaining in Stock"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} just purchased an e-dirt bike",
+      "purchase_notice_other": "{{ name }} just purchased {{ number }} e-dirt bikes",
+      "availability_date": "or {{ date }}, whichever comes first.",
+      "announcement": "Panquire Electric Dirt Bike Holiday Sale is now LIVE",
+      "title": "Holiday Sale",
+      "all_items": "All items",
+      "mini_electric_motorcycle": "Mini Electric Motorcycle",
+      "brand": "Panquire's",
+      "greeting": "Merry Christmas and Happy Holidays, Riders!"
+    },
     "purchase": {
       "configuration": "Configuration",
       "select_variant": "Select",

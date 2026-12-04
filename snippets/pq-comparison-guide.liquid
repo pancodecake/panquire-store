@@ -38,7 +38,7 @@
           {% assign symbol = '$' %}
           {% if comparison_currency == 'EUR' %}{% assign symbol = '€' %}{% endif %}
           <tr>
-            <th scope="row">Regular price</th>
+            <th scope="row">{{ 'content.price_regular' | t }}</th>
             <td>{{ symbol }}{{ first_price | times: 100 | money_without_currency | remove: '.00' }}</td>
             <td>{{ symbol }}{{ second_price | times: 100 | money_without_currency | remove: '.00' }}</td>
           </tr>

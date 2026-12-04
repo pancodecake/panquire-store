@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "Fri frakt ingår i produktpriset.",
+      "taxes_may_apply": "Skatter kan tillkomma.",
+      "conversion_fees": "Din bank eller kortutgivare kan ta ut en växlingsavgift.",
+      "stock_counter": "Lagersaldo",
+      "stock_remaining": "Antal kvar i lager"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} köpte precis en elektrisk dirtbike",
+      "purchase_notice_other": "{{ name }} köpte precis {{ number }} elektriska dirtbikes",
+      "availability_date": "eller till {{ date }}, beroende på vilket som inträffar först.",
+      "announcement": "Panquires julrea på elektriska dirtbikes har börjat",
+      "title": "Julrea",
+      "all_items": "Alla artiklar",
+      "mini_electric_motorcycle": "Elektrisk minimotorcykel",
+      "brand": "Från Panquire",
+      "greeting": "God jul och trevliga helger, alla förare!"
+    },
     "purchase": {
       "configuration": "Konfiguration",
       "select_variant": "Välj",

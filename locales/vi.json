@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "Giá sản phẩm đã bao gồm phí giao hàng miễn phí.",
+      "taxes_may_apply": "Có thể áp dụng thuế.",
+      "conversion_fees": "Ngân hàng hoặc đơn vị phát hành thẻ có thể thu phí chuyển đổi ngoại tệ.",
+      "stock_counter": "Bộ đếm tồn kho",
+      "stock_remaining": "Số lượng còn hàng"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} vừa mua một xe mô tô điện địa hình",
+      "purchase_notice_other": "{{ name }} vừa mua {{ number }} xe mô tô điện địa hình",
+      "availability_date": "hoặc đến {{ date }}, tùy điều kiện nào đến trước.",
+      "announcement": "Ưu đãi mùa lễ hội dành cho xe mô tô điện địa hình Panquire đã bắt đầu",
+      "title": "Ưu đãi mùa lễ hội",
+      "all_items": "Tất cả sản phẩm",
+      "mini_electric_motorcycle": "Xe mô tô điện mini",
+      "brand": "Từ Panquire",
+      "greeting": "Chúc các tay lái Giáng sinh an lành và kỳ nghỉ vui vẻ!"
+    },
     "purchase": {
       "configuration": "Cấu hình",
       "select_variant": "Lựa chọn",

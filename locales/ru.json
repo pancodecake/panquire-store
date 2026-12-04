@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "Бесплатная доставка включена в стоимость товара.",
+      "taxes_may_apply": "Могут применяться налоги.",
+      "conversion_fees": "Ваш банк или эмитент карты может взимать комиссию за конвертацию.",
+      "stock_counter": "Счётчик запасов",
+      "stock_remaining": "Осталось в наличии"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} только что купил(а) электрический питбайк",
+      "purchase_notice_other": "{{ name }} только что купил(а) {{ number }} электрических питбайка",
+      "availability_date": "или до {{ date }}, в зависимости от того, что наступит раньше.",
+      "announcement": "Праздничная распродажа электрических питбайков Panquire уже началась",
+      "title": "Праздничная распродажа",
+      "all_items": "Все товары",
+      "mini_electric_motorcycle": "Электрический мини-мотоцикл",
+      "brand": "От Panquire",
+      "greeting": "С Рождеством и счастливых праздников, мотоциклисты!"
+    },
     "purchase": {
       "configuration": "Конфигурация",
       "select_variant": "Выбрать",

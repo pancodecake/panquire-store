@@ -6,6 +6,7 @@ const root = path.resolve(__dirname, '..');
 const prepare = source => source
   .replace(/{%-?\s*doc\s*-?%}[\s\S]*?{%-?\s*enddoc\s*-?%}/g, '')
   .replace(/{%-?\s*stylesheet\s*-?%}[\s\S]*?{%-?\s*endstylesheet\s*-?%}/g, '')
+  .replace(/{%-?\s*style\s*-?%}[\s\S]*?{%-?\s*endstyle\s*-?%}/g, '')
   .replace(/{%-?\s*form\s+[^%]+%}/g, '<form>')
   .replace(/{%-?\s*endform\s*-?%}/g, '</form>');
 const translations = JSON.parse(fs.readFileSync(path.join(root, 'locales/en.default.json'), 'utf8')

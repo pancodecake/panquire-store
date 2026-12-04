@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "La spedizione gratuita è inclusa nel prezzo del prodotto.",
+      "taxes_may_apply": "Potrebbero essere applicate imposte.",
+      "conversion_fees": "La tua banca o l’emittente della carta potrebbe addebitare commissioni di conversione.",
+      "stock_counter": "Contatore delle scorte",
+      "stock_remaining": "Unità rimaste"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} ha appena acquistato una moto elettrica da cross",
+      "purchase_notice_other": "{{ name }} ha appena acquistato {{ number }} moto elettriche da cross",
+      "availability_date": "o fino al {{ date }}, a seconda di quale condizione si verifica per prima.",
+      "announcement": "La promozione delle feste sulle moto elettriche da cross Panquire è iniziata",
+      "title": "Offerte delle feste",
+      "all_items": "Tutti gli articoli",
+      "mini_electric_motorcycle": "Mini moto elettrica",
+      "brand": "Di Panquire",
+      "greeting": "Buon Natale e buone feste a tutti i motociclisti!"
+    },
     "purchase": {
       "configuration": "Configurazione",
       "select_variant": "Selezionare",

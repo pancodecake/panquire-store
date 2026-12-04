@@ -9,9 +9,9 @@
 {%- if can_purchase or theme_editor -%}
   {%- assign minimum_demo_stock = 30 -%}
   {%- assign maximum_demo_stock = 250 -%}
-  <pq-stock-counter class="pq-purchase__stock pq-stock-counter" data-demo-minimum="{{ minimum_demo_stock }}" data-demo-maximum="{{ maximum_demo_stock }}">
+  <pq-stock-counter class="pq-purchase__stock pq-stock-counter" data-notice-one="{{ 'panquire.holiday.purchase_notice_one' | t: name: '__NAME__' | escape_once }}" data-notice-other="{{ 'panquire.holiday.purchase_notice_other' | t: name: '__NAME__', number: '__NUMBER__' | escape_once }}" data-demo-minimum="{{ minimum_demo_stock }}" data-demo-maximum="{{ maximum_demo_stock }}">
     <div class="pq-stock-counter__panel">
-      <p class="pq-stock-counter__heading">Black Friday · Stock Counter</p>
+      <p class="pq-stock-counter__heading">{{ 'panquire.shopping.stock_counter' | t }}</p>
       <div class="pq-stock-counter__notice-slot">
         <span class="pq-stock-counter__notice"></span>
       </div>
@@ -19,7 +19,7 @@
       <div class="pq-stock-counter__track" aria-hidden="true">
         <div class="pq-stock-counter__fill"></div>
       </div>
-      <p class="pq-stock-counter__label">Units Remaining in Stock</p>
+      <p class="pq-stock-counter__label">{{ 'panquire.shopping.stock_remaining' | t }}</p>
     </div>
   </pq-stock-counter>
 {%- else -%}

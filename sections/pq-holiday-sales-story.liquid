@@ -17,57 +17,57 @@
 
       <header class="pq-holiday-sales-story__header">
         <h2 id="HolidaySalesStory-{{ section.id }}">
-          <span class="pq-holiday-sales-story__brand">Panquire's</span>
-          <span class="pq-holiday-sales-story__headline">Holiday Sale</span>
-          <span class="pq-holiday-sales-story__subtitle">Electric Dirt Bike</span>
+          <span class="pq-holiday-sales-story__brand">{{ 'panquire.holiday.brand' | t }}</span>
+          <span class="pq-holiday-sales-story__headline">{{ 'panquire.holiday.title' | t }}</span>
+          <span class="pq-holiday-sales-story__subtitle">{{ 'panquire.model.electric_dirt_bike' | t }}</span>
         </h2>
       </header>
 
       <div class="pq-holiday-sales-story__grid">
         <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--opening">
           <p>
-            This is our brand Panquire's
-            <em class="pq-holiday-sales-story__first">first-ever <strong>Holiday Sale</strong></em>
-            so we decided to
-            <strong class="pq-holiday-sales-story__statement">Make it count</strong>
+            {{ section.settings.opening | escape }}
+            <em class="pq-holiday-sales-story__first">{{ section.settings.first_sale }}</em>
+            {{ section.settings.opening_transition | escape }}
+            <strong class="pq-holiday-sales-story__statement">{{ section.settings.statement | escape }}</strong>
           </p>
         </div>
 
         <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--stock">
-          <p>Limited discounted stock</p>
+          <p>{{ section.settings.limited_stock | escape }}</p>
           <p class="pq-holiday-sales-story__allocation">
             <strong>250</strong>
-            <span><b>E-dirt bikes</b><br>per model</span>
+            <span>{{ section.settings.allocation }}</span>
           </p>
-          <p>For riders who value<br><span class="pq-holiday-sales-story__gold">battery, power and <strong>price</strong></span></p>
+          <p>{{ section.settings.riders | escape }}<br><span class="pq-holiday-sales-story__gold">{{ section.settings.rider_values }}</span></p>
         </div>
 
         <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--discount">
-          <p>We calculated the maximum<br>discount we could offer:</p>
+          <p>{{ section.settings.discount_intro | escape }}</p>
           <p class="pq-holiday-sales-story__rate"><strong>−32%</strong></p>
-          <p>This exact discount allows us to<br>break even and you to save money</p>
+          <p>{{ section.settings.discount_terms | escape }}</p>
         </div>
 
         <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--availability">
-          <p>The discount</p>
-          <p class="pq-holiday-sales-story__statement pq-holiday-sales-story__gold"><strong>Won't end</strong></p>
+          <p>{{ section.settings.availability | escape }}</p>
+          <p class="pq-holiday-sales-story__statement pq-holiday-sales-story__gold"><strong>{{ section.settings.availability_statement | escape }}</strong></p>
           <p>
-            until the entire stock is
-            <strong class="pq-holiday-sales-story__statement">Sold out</strong>
-            or {{ campaign_end | date: '%B %e, %Y' }}, whichever comes first.
+            {{ section.settings.availability_condition | escape }}
+            <strong class="pq-holiday-sales-story__statement">{{ section.settings.availability_end | escape }}</strong>
+            {% assign campaign_end_date = campaign_end | date: format: 'abbreviated_date' %}
+            {{ 'panquire.holiday.availability_date' | t: date: campaign_end_date }}
           </p>
         </div>
 
         <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--comparison">
           <p>
-            Our electric dirt bikes might not have the branding of Sur-Ron or the price of Qronge,
-            but we prefer to stay right in the middle.
-            <em>Just within your reach</em>
+            {{ section.settings.comparison | escape }}
+            <em>{{ section.settings.closing | escape }}</em>
           </p>
         </div>
 
         <div class="pq-holiday-sales-story__panel pq-holiday-sales-story__panel--greeting">
-          <p><em><span>Merry Christmas and</span><br>Happy Holidays, Riders!</em></p>
+          <p><em><span>{{ 'panquire.holiday.greeting' | t }}</span></em></p>
           <div class="pq-holiday-sales-story__ornament">
             <img
               src="{{ 'pq-holiday-story-mistletoe.svg' | asset_url }}"
@@ -306,7 +306,104 @@
 {
   "name": "Holiday Sale story",
   "enabled_on": { "templates": ["index"] },
-  "settings": [],
+  "settings": [
+    {
+      "type": "text",
+      "id": "opening",
+      "label": "Opening line",
+      "default": "This is our brand Panquire's"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "first_sale",
+      "label": "First sale",
+      "default": "first-ever <strong>Holiday Sale</strong>"
+    },
+    {
+      "type": "text",
+      "id": "opening_transition",
+      "label": "Opening transition",
+      "default": "so we decided to"
+    },
+    {
+      "type": "text",
+      "id": "statement",
+      "label": "Opening statement",
+      "default": "Make it count"
+    },
+    {
+      "type": "text",
+      "id": "limited_stock",
+      "label": "Stock heading",
+      "default": "Limited discounted stock"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "allocation",
+      "label": "Allocation label",
+      "default": "<strong>E-dirt bikes</strong> per model"
+    },
+    {
+      "type": "text",
+      "id": "riders",
+      "label": "Rider message",
+      "default": "For riders who value"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "rider_values",
+      "label": "Rider priorities",
+      "default": "battery, power and <strong>price</strong>"
+    },
+    {
+      "type": "text",
+      "id": "discount_intro",
+      "label": "Discount introduction",
+      "default": "We calculated the maximum discount we could offer:"
+    },
+    {
+      "type": "text",
+      "id": "discount_terms",
+      "label": "Discount explanation",
+      "default": "This exact discount allows us to break even and you to save money"
+    },
+    {
+      "type": "text",
+      "id": "availability",
+      "label": "Discount availability",
+      "default": "The discount"
+    },
+    {
+      "type": "text",
+      "id": "availability_statement",
+      "label": "Availability statement",
+      "default": "Won't end"
+    },
+    {
+      "type": "text",
+      "id": "availability_condition",
+      "label": "Stock condition",
+      "default": "until the entire stock is"
+    },
+    {
+      "type": "text",
+      "id": "availability_end",
+      "label": "Availability end",
+      "default": "Sold out"
+    },
+    {
+      "type": "text",
+      "id": "comparison",
+      "label": "Comparison",
+      "default": "Our electric dirt bikes might not have the branding of Sur-Ron or the price of Qronge, but we prefer to stay right in the middle."
+    },
+    {
+      "type": "text",
+      "id": "closing",
+      "label": "Closing line",
+      "default": "Just within your reach"
+    }
+  ],
   "presets": [{ "name": "Holiday Sale story" }]
 }
 {% endschema %}

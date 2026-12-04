@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "상품 가격에 무료 배송이 포함되어 있습니다.",
+      "taxes_may_apply": "세금이 부과될 수 있습니다.",
+      "conversion_fees": "은행 또는 카드사가 환전 수수료를 부과할 수 있습니다.",
+      "stock_counter": "재고 카운터",
+      "stock_remaining": "남은 재고 수량"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }}님이 전기 더트 바이크 1대를 구매했습니다",
+      "purchase_notice_other": "{{ name }}님이 전기 더트 바이크 {{ number }}대를 구매했습니다",
+      "availability_date": "또는 {{ date }} 중 먼저 도래하는 시점까지입니다.",
+      "announcement": "Panquire 전기 더트 바이크 홀리데이 세일이 시작되었습니다",
+      "title": "홀리데이 세일",
+      "all_items": "전 상품",
+      "mini_electric_motorcycle": "미니 전기 모터사이클",
+      "brand": "Panquire의",
+      "greeting": "라이더 여러분, 즐거운 성탄절과 연말 보내세요!"
+    },
     "purchase": {
       "configuration": "구성",
       "select_variant": "선택하다",

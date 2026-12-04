@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "El precio del producto incluye el envío gratuito.",
+      "taxes_may_apply": "Pueden aplicarse impuestos.",
+      "conversion_fees": "Tu banco o proveedor de tarjeta puede cobrar comisiones por conversión.",
+      "stock_counter": "Contador de existencias",
+      "stock_remaining": "Unidades disponibles"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} acaba de comprar una moto eléctrica de campo",
+      "purchase_notice_other": "{{ name }} acaba de comprar {{ number }} motos eléctricas de campo",
+      "availability_date": "o hasta el {{ date }}, lo que ocurra primero.",
+      "announcement": "Ya están aquí las ofertas de fiestas en motos eléctricas de campo Panquire",
+      "title": "Ofertas de fiestas",
+      "all_items": "Todos los artículos",
+      "mini_electric_motorcycle": "Mini moto eléctrica",
+      "brand": "De Panquire",
+      "greeting": "¡Feliz Navidad y felices fiestas a todos los pilotos!"
+    },
     "purchase": {
       "configuration": "Configuración",
       "select_variant": "Seleccionar",

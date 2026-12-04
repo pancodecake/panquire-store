@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "商品价格已包含免运费配送。",
+      "taxes_may_apply": "可能需要缴纳税费。",
+      "conversion_fees": "您的银行或发卡机构可能收取货币转换费。",
+      "stock_counter": "库存计数",
+      "stock_remaining": "剩余库存"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} 刚刚购买了一辆电动越野摩托车",
+      "purchase_notice_other": "{{ name }} 刚刚购买了 {{ number }} 辆电动越野摩托车",
+      "availability_date": "或截至 {{ date }}，以先到者为准。",
+      "announcement": "Panquire 电动越野摩托车节日促销现已开启",
+      "title": "节日促销",
+      "all_items": "全场商品",
+      "mini_electric_motorcycle": "迷你电动摩托车",
+      "brand": "来自 Panquire",
+      "greeting": "祝各位骑手圣诞快乐、节日愉快！"
+    },
     "purchase": {
       "configuration": "组态",
       "select_variant": "选择",

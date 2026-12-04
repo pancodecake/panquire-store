@@ -89,6 +89,7 @@ if (!customElements.get('pq-stock-counter')) {
       this.fill = this.querySelector('.pq-stock-counter__fill');
       this.notice = this.querySelector('.pq-stock-counter__notice');
       this.maximum = Number(this.dataset.demoMaximum);
+      this.formatNumber = new Intl.NumberFormat(document.documentElement.lang || undefined);
 
       this.demoController = new AbortController();
       const options = { signal: this.demoController.signal };
@@ -152,7 +153,7 @@ if (!customElements.get('pq-stock-counter')) {
     }
 
     renderStock() {
-      this.number.textContent = this.stock;
+      this.number.textContent = this.formatNumber.format(this.stock);
       this.fill.style.setProperty('--pq-stock-ratio', this.stock / this.initialStock);
     }
 
@@ -170,8 +171,10 @@ if (!customElements.get('pq-stock-counter')) {
       // Skip the previous name without drawing again.
       const nameIndex = randomInteger(0, demo.names.length - (this.lastNameIndex == null ? 1 : 2));
       this.lastNameIndex = nameIndex >= this.lastNameIndex ? nameIndex + 1 : nameIndex;
-      const bikes = amount === 1 ? 'an e-dirt bike' : `${amount} e-dirt bikes`;
-      this.notice.textContent = `${demo.names[this.lastNameIndex]} just purchased ${bikes}`;
+      const message = amount === 1 ? this.dataset.noticeOne : this.dataset.noticeOther;
+      this.notice.textContent = message
+        .replace('__NAME__', demo.names[this.lastNameIndex])
+        .replace('__NUMBER__', this.formatNumber.format(amount));
       this.setAttribute('data-updating', '');
     }
 

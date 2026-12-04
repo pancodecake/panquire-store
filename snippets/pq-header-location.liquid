@@ -10,7 +10,7 @@
   assign active_country = localization.country
   assign published_languages = shop.published_locales | map: 'iso_code'
 %}
-{% if country_count > 1 %}
+{% if country_count > 1 or localization.available_languages.size > 1 %}
   <details class="pq-header-location" data-header-location>
     <summary class="pq-header-location__trigger">
       <span class="pq-header-location__copy">

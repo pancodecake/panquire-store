@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "O frete grátis está incluído no preço do produto.",
+      "taxes_may_apply": "Podem incidir impostos.",
+      "conversion_fees": "Seu banco ou emissor do cartão pode cobrar taxas de conversão.",
+      "stock_counter": "Contador de estoque",
+      "stock_remaining": "Unidades restantes em estoque"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} acabou de comprar uma moto elétrica off-road",
+      "purchase_notice_other": "{{ name }} acabou de comprar {{ number }} motos elétricas off-road",
+      "availability_date": "ou até {{ date }}, o que ocorrer primeiro.",
+      "announcement": "Começou a promoção de fim de ano das motos elétricas off-road Panquire",
+      "title": "Promoção de fim de ano",
+      "all_items": "Todos os produtos",
+      "mini_electric_motorcycle": "Minimoto elétrica",
+      "brand": "Da Panquire",
+      "greeting": "Feliz Natal e boas festas, pilotos!"
+    },
     "purchase": {
       "configuration": "Configuração",
       "select_variant": "Selecionar",

@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "Transportul gratuit este inclus în prețul produsului.",
+      "taxes_may_apply": "Se pot aplica taxe.",
+      "conversion_fees": "Banca sau emitentul cardului poate percepe comisioane de conversie.",
+      "stock_counter": "Contor de stoc",
+      "stock_remaining": "Unități rămase în stoc"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} tocmai a cumpărat o motocicletă electrică de teren",
+      "purchase_notice_other": "{{ name }} tocmai a cumpărat {{ number }} motociclete electrice de teren",
+      "availability_date": "sau până la {{ date }}, oricare dintre acestea survine prima.",
+      "announcement": "Au început ofertele de sărbători la motocicletele electrice de teren Panquire",
+      "title": "Oferte de sărbători",
+      "all_items": "Toate produsele",
+      "mini_electric_motorcycle": "Mini-motocicletă electrică",
+      "brand": "De la Panquire",
+      "greeting": "Crăciun fericit și sărbători frumoase tuturor motocicliștilor!"
+    },
     "purchase": {
       "configuration": "Configurație",
       "select_variant": "Selecta",

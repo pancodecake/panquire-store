@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "Cena produktu obejmuje bezpłatną dostawę.",
+      "taxes_may_apply": "Mogą obowiązywać podatki.",
+      "conversion_fees": "Twój bank lub wydawca karty może pobrać opłatę za przewalutowanie.",
+      "stock_counter": "Licznik zapasów",
+      "stock_remaining": "Pozostałe sztuki"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} właśnie kupił(a) elektryczny motocykl terenowy",
+      "purchase_notice_other": "{{ name }} właśnie kupił(a) {{ number }} elektryczne motocykle terenowe",
+      "availability_date": "lub do {{ date }}, w zależności od tego, co nastąpi wcześniej.",
+      "announcement": "Świąteczna wyprzedaż elektrycznych motocykli terenowych Panquire już trwa",
+      "title": "Świąteczna wyprzedaż",
+      "all_items": "Wszystkie produkty",
+      "mini_electric_motorcycle": "Miniaturowy motocykl elektryczny",
+      "brand": "Od Panquire",
+      "greeting": "Wesołych Świąt i udanego wypoczynku wszystkim motocyklistom!"
+    },
     "purchase": {
       "configuration": "Konfiguracja",
       "select_variant": "Wybierać",

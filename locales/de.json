@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "Der kostenlose Versand ist im Produktpreis enthalten.",
+      "taxes_may_apply": "Es können Steuern anfallen.",
+      "conversion_fees": "Ihre Bank oder Ihr Kartenanbieter kann Umrechnungsgebühren erheben.",
+      "stock_counter": "Bestandsanzeige",
+      "stock_remaining": "Verbleibende Stückzahl"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} hat gerade ein Elektro-Dirtbike gekauft",
+      "purchase_notice_other": "{{ name }} hat gerade {{ number }} Elektro-Dirtbikes gekauft",
+      "availability_date": "oder bis zum {{ date }}, je nachdem, was zuerst eintritt.",
+      "announcement": "Der Panquire-Festtagsverkauf für Elektro-Dirtbikes läuft jetzt",
+      "title": "Festtagsangebote",
+      "all_items": "Alle Artikel",
+      "mini_electric_motorcycle": "Elektrisches Mini-Motorrad",
+      "brand": "Von Panquire",
+      "greeting": "Frohe Weihnachten und schöne Feiertage, liebe Fahrerinnen und Fahrer!"
+    },
     "purchase": {
       "configuration": "Konfiguration",
       "select_variant": "Wählen",

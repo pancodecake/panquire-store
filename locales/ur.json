@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "مفت شپنگ مصنوعات کی قیمت میں شامل ہے۔",
+      "taxes_may_apply": "ٹیکس لاگو ہو سکتے ہیں۔",
+      "conversion_fees": "آپ کا بینک یا کارڈ فراہم کنندہ کرنسی تبدیل کرنے کی فیس لے سکتا ہے۔",
+      "stock_counter": "اسٹاک کاؤنٹر",
+      "stock_remaining": "اسٹاک میں باقی یونٹس"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} نے ابھی ایک الیکٹرک ڈرٹ بائیک خریدی ہے",
+      "purchase_notice_other": "{{ name }} نے ابھی {{ number }} الیکٹرک ڈرٹ بائیکس خریدی ہیں",
+      "availability_date": "یا {{ date }} تک، جو پہلے ہو۔",
+      "announcement": "Panquire کی الیکٹرک ڈرٹ بائیکس کی تعطیلاتی سیل شروع ہو گئی ہے",
+      "title": "تعطیلاتی سیل",
+      "all_items": "تمام مصنوعات",
+      "mini_electric_motorcycle": "منی الیکٹرک موٹر سائیکل",
+      "brand": "Panquire کی جانب سے",
+      "greeting": "تمام رائیڈرز کو کرسمس اور تعطیلات مبارک!"
+    },
     "purchase": {
       "configuration": "ترتیب",
       "select_variant": "منتخب کریں",

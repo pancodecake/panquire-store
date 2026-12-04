@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "商品価格に送料無料が含まれます。",
+      "taxes_may_apply": "税金がかかる場合があります。",
+      "conversion_fees": "銀行やカード発行会社により、為替手数料がかかる場合があります。",
+      "stock_counter": "在庫カウンター",
+      "stock_remaining": "残りの在庫数"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }}さんが電動ダートバイクを1台購入しました",
+      "purchase_notice_other": "{{ name }}さんが電動ダートバイクを{{ number }}台購入しました",
+      "availability_date": "または{{ date }}のいずれか早い方まで。",
+      "announcement": "Panquireの電動ダートバイク ホリデーセール開催中",
+      "title": "ホリデーセール",
+      "all_items": "全商品",
+      "mini_electric_motorcycle": "小型電動モーターサイクル",
+      "brand": "Panquireの",
+      "greeting": "ライダーのみなさん、メリークリスマス！よい年末年始を！"
+    },
     "purchase": {
       "configuration": "コンフィグレーション",
       "select_variant": "セレクト",

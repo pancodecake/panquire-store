@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "Gratis verzending is inbegrepen in de productprijs.",
+      "taxes_may_apply": "Er kunnen belastingen van toepassing zijn.",
+      "conversion_fees": "Je bank of kaartaanbieder kan omrekenkosten in rekening brengen.",
+      "stock_counter": "Voorraadteller",
+      "stock_remaining": "Resterende voorraad"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} heeft zojuist een elektrische crossmotor gekocht",
+      "purchase_notice_other": "{{ name }} heeft zojuist {{ number }} elektrische crossmotoren gekocht",
+      "availability_date": "of tot {{ date }}, afhankelijk van wat het eerst gebeurt.",
+      "announcement": "De feestdagenactie voor elektrische crossmotoren van Panquire is begonnen",
+      "title": "Feestdagenactie",
+      "all_items": "Alle artikelen",
+      "mini_electric_motorcycle": "Elektrische minimotor",
+      "brand": "Van Panquire",
+      "greeting": "Fijne kerstdagen en fijne feestdagen, rijders!"
+    },
     "purchase": {
       "configuration": "Configuratie",
       "select_variant": "Kiezen",

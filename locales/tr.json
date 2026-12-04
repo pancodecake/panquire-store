@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "Ücretsiz gönderim ürün fiyatına dahildir.",
+      "taxes_may_apply": "Vergi uygulanabilir.",
+      "conversion_fees": "Bankanız veya kart sağlayıcınız döviz dönüştürme ücreti alabilir.",
+      "stock_counter": "Stok sayacı",
+      "stock_remaining": "Stokta kalan adet"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} az önce bir elektrikli arazi motosikleti satın aldı",
+      "purchase_notice_other": "{{ name }} az önce {{ number }} elektrikli arazi motosikleti satın aldı",
+      "availability_date": "veya {{ date }} tarihine kadar, hangisi önce gerçekleşirse.",
+      "announcement": "Panquire elektrikli arazi motosikletlerinde yıl sonu indirimi başladı",
+      "title": "Yıl Sonu İndirimi",
+      "all_items": "Tüm ürünler",
+      "mini_electric_motorcycle": "Mini elektrikli motosiklet",
+      "brand": "Panquire'dan",
+      "greeting": "Tüm sürücülere mutlu Noeller ve iyi tatiller!"
+    },
     "purchase": {
       "configuration": "Biçim",
       "select_variant": "Seçmek",

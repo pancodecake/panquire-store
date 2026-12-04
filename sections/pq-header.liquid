@@ -31,7 +31,7 @@
     <svg class="pq-announcement__snowcap-overlay" viewBox="0 230 2172 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
       <image href="{{ 'pq-announcement-snowcap-overlay.png' | asset_url }}" width="2172" height="724" />
     </svg>
-    <span class="pq-announcement__message">Panquire Electric Dirt Bike Holiday Sale is now LIVE</span>
+    <span class="pq-announcement__message">{{ 'panquire.holiday.announcement' | t }}</span>
   </div>{% endif %}
   <div class="pq-header-row pq-container">
     <a class="pq-wordmark" href="{{ routes.root_url }}"><img class="pq-brand-emblem" src="{{ 'panquire-logo-transparent.svg' | asset_url }}" width="36" height="36" alt="{{ settings.pq_store_name | default: 'Panquire' | escape }}"></a>

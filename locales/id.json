@@ -9,6 +9,24 @@
  */
 {
   "panquire": {
+    "shopping": {
+      "shipping_included": "Harga produk sudah termasuk pengiriman gratis.",
+      "taxes_may_apply": "Pajak mungkin berlaku.",
+      "conversion_fees": "Bank atau penerbit kartu Anda dapat mengenakan biaya konversi.",
+      "stock_counter": "Penghitung stok",
+      "stock_remaining": "Unit yang tersisa"
+    },
+    "holiday": {
+      "purchase_notice_one": "{{ name }} baru saja membeli satu motor trail listrik",
+      "purchase_notice_other": "{{ name }} baru saja membeli {{ number }} motor trail listrik",
+      "availability_date": "atau sampai {{ date }}, mana yang lebih dulu.",
+      "announcement": "Promo liburan motor trail listrik Panquire sudah dimulai",
+      "title": "Promo Liburan",
+      "all_items": "Semua produk",
+      "mini_electric_motorcycle": "Motor listrik mini",
+      "brand": "Dari Panquire",
+      "greeting": "Selamat Natal dan selamat berlibur, para pengendara!"
+    },
     "purchase": {
       "configuration": "Konfigurasi",
       "select_variant": "Memilih",

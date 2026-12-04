@@ -1,38 +1,35 @@
-<section class="pq pq-section pq-electric-dirt-bike-guide" lang="en" aria-labelledby="ElectricDirtBikeGuide-{{ section.id }}">
+<section class="pq pq-section pq-electric-dirt-bike-guide" aria-labelledby="ElectricDirtBikeGuide-{{ section.id }}">
   <div class="pq-container">
     <h2 class="pq-section-title" id="ElectricDirtBikeGuide-{{ section.id }}">
-      Electric Dirt Bikes &amp; Panquire
+      {{ section.settings.guide_heading | escape }}
     </h2>
 
     <pq-electric-dirt-bike-guide class="pq-electric-dirt-bike-guide__cards">
       <article class="pq-electric-dirt-bike-guide__card">
-        <h3>What is an electric dirt bike?</h3>
-        <p>An electric dirt bike is an off-road motorcycle powered by a battery and an electric motor. It’s built for riding on dirt trails, climbing hills, and handling uneven terrain.</p>
+        <h3>{{ section.settings.definition_heading | escape }}</h3>
+        {{ section.settings.definition }}
       </article>
 
       <article class="pq-electric-dirt-bike-guide__card pq-electric-dirt-bike-guide__card--dark">
-        <h3>What’s the difference between an electric dirt bike, an E-Bike, and an electric motorcycle?</h3>
-        <ul>
-          <li><strong>Electric dirt bikes</strong> are a type of electric motorcycle built for off-road riding. They typically have knobby tires, sturdy frames, and long-travel suspension to handle rough terrain.</li>
-          <li><strong>E-Bikes</strong> are bicycles with pedals and an electric motor. Common types include commuter eBikes and electric mountain bikes.</li>
-          <li><strong>Electric motorcycles</strong> are the broader category. It includes off-road dirt bikes and street models designed for paved roads.</li>
-        </ul>
+        <h3>{{ section.settings.categories_heading | escape }}</h3>
+        {{ section.settings.categories }}
       </article>
 
       <article class="pq-electric-dirt-bike-guide__card pq-electric-dirt-bike-guide__card--dark">
-        <h3>How to choose an electric dirt bike</h3>
-        <p>Start with where you ride and how long you plan to be out. For steep climbs and rough trails, look for enough motor power to climb at a pace you can control, suspension that can absorb bumps, and a durable frame. For longer rides, compare battery range under conditions similar to your own. Steep terrain and faster riding can reduce how far you get on a charge.</p>
+        <h3>{{ section.settings.selection_heading | escape }}</h3>
+        {{ section.settings.selection }}
       </article>
 
       <article class="pq-electric-dirt-bike-guide__card">
-        <h3>Are electric dirt bikes suitable for teenagers?</h3>
-        <p>Yes, some electric dirt bikes are suitable for teenagers. The right model depends on the rider’s size and experience. Look for a bike they can comfortably balance and maneuver, with manageable power, predictable throttle response, and brakes they can operate easily.</p>
+        <h3>{{ section.settings.teen_heading | escape }}</h3>
+        {{ section.settings.teen }}
       </article>
 
       <article class="pq-electric-dirt-bike-guide__card">
-        <h3>Panquire Electric Dirt Bikes over Alternatives</h3>
-        <p>Every brand’s electric motorcycles have their own strengths and weaknesses. There is no such thing as the perfect model. So what model should you choose if there is no such thing as the best? You go for the most balanced option. From price to performance, from battery to reliability, that electric vehicle should be the perfect middle ground that leaves you with no regrets. And that’s exactly what Panquire is aiming to achieve. Panquire is more than an alternative to Surron, Stark Future, and Qronge. We are the upgrade.</p>
+        <h3>{{ section.settings.comparison_heading | escape }}</h3>
+        {{ section.settings.comparison }}
       </article>
+
     </pq-electric-dirt-bike-guide>
   </div>
 </section>
@@ -204,6 +201,74 @@
   "name": "Electric dirt bike guide",
   "limit": 1,
   "enabled_on": { "templates": ["index"] },
+  "settings": [
+    {
+      "type": "text",
+      "id": "guide_heading",
+      "label": "Heading",
+      "default": "Electric Dirt Bikes & Panquire"
+    },
+    {
+      "type": "text",
+      "id": "definition_heading",
+      "label": "Definition heading",
+      "default": "What is an electric dirt bike?"
+    },
+    {
+      "type": "richtext",
+      "id": "definition",
+      "label": "Definition",
+      "default": "<p>An electric dirt bike is an off-road motorcycle powered by a battery and an electric motor. It’s built for riding on dirt trails, climbing hills, and handling uneven terrain.</p>"
+    },
+    {
+      "type": "text",
+      "id": "categories_heading",
+      "label": "Categories heading",
+      "default": "What’s the difference between an electric dirt bike, an E-Bike, and an electric motorcycle?"
+    },
+    {
+      "type": "richtext",
+      "id": "categories",
+      "label": "Categories",
+      "default": "<ul><li><strong>Electric dirt bikes</strong> are a type of electric motorcycle built for off-road riding. They typically have knobby tires, sturdy frames, and long-travel suspension to handle rough terrain.</li><li><strong>E-Bikes</strong> are bicycles with pedals and an electric motor. Common types include commuter eBikes and electric mountain bikes.</li><li><strong>Electric motorcycles</strong> are the broader category. It includes off-road dirt bikes and street models designed for paved roads.</li></ul>"
+    },
+    {
+      "type": "text",
+      "id": "selection_heading",
+      "label": "Choosing a bike heading",
+      "default": "How to choose an electric dirt bike"
+    },
+    {
+      "type": "richtext",
+      "id": "selection",
+      "label": "Choosing a bike",
+      "default": "<p>Start with where you ride and how long you plan to be out. For steep climbs and rough trails, look for enough motor power to climb at a pace you can control, suspension that can absorb bumps, and a durable frame. For longer rides, compare battery range under conditions similar to your own. Steep terrain and faster riding can reduce how far you get on a charge.</p>"
+    },
+    {
+      "type": "text",
+      "id": "teen_heading",
+      "label": "Teen riders heading",
+      "default": "Are electric dirt bikes suitable for teenagers?"
+    },
+    {
+      "type": "richtext",
+      "id": "teen",
+      "label": "Teen riders",
+      "default": "<p>Yes, some electric dirt bikes are suitable for teenagers. The right model depends on the rider’s size and experience. Look for a bike they can comfortably balance and maneuver, with manageable power, predictable throttle response, and brakes they can operate easily.</p>"
+    },
+    {
+      "type": "text",
+      "id": "comparison_heading",
+      "label": "Alternatives heading",
+      "default": "Panquire Electric Dirt Bikes over Alternatives"
+    },
+    {
+      "type": "richtext",
+      "id": "comparison",
+      "label": "Alternatives",
+      "default": "<p>Every brand’s electric motorcycles have their own strengths and weaknesses. There is no such thing as the perfect model. So what model should you choose if there is no such thing as the best? You go for the most balanced option. From price to performance, from battery to reliability, that electric vehicle should be the perfect middle ground that leaves you with no regrets. And that’s exactly what Panquire is aiming to achieve. Panquire is more than an alternative to Surron, Stark Future, and Qronge. We are the upgrade.</p>"
+    }
+  ],
   "presets": [{ "name": "Electric dirt bike guide" }]
 }
 {% endschema %}

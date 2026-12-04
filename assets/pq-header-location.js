@@ -21,7 +21,7 @@ function setupLocation(details) {
   const languagePicker = form.querySelector('[data-location-language]');
   const published = new Set(languageInput.dataset.publishedLanguages.toLowerCase().split(','));
   const confirmed = form.querySelector('[aria-current="true"]');
-  if (languagePicker && confirmed) {
+  if (languagePicker) {
     languagePicker.closest('label').hidden = false;
     languagePicker.addEventListener('change', () => {
       if (details.hasAttribute('data-location-pending')) return;
@@ -43,8 +43,11 @@ function setupLocation(details) {
     if (event.defaultPrevented || selected?.name !== 'country_code') return;
 
     const available = selected.dataset.languages.split(',').filter((code) => published.has(code.toLowerCase()));
-    const language = languageForCountry(selected.value, available, languagePreference);
-    const changesLanguage = language && language.toLowerCase() !== document.documentElement.lang.toLowerCase();
+    const activeLanguage = document.documentElement.lang.toLowerCase();
+    const language = languageForCountry(
+      selected.value, available, activeLanguage, languagePreference, ...(navigator.languages ?? []),
+    );
+    const changesLanguage = language && language.toLowerCase() !== activeLanguage;
     if (details.hasAttribute('data-location-pending') || (selected === confirmed && !changesLanguage)) {
       event.preventDefault();
     } else {
@@ -190,6 +193,7 @@ window.addEventListener('pageshow', (event) => {
     if (confirmed) updateTrigger(details, confirmed);
     const form = details.querySelector('form');
     form.querySelector('[data-location-manual-country]').disabled = true;
+    form.elements.namedItem('language_code').disabled = true;
     const languagePicker = form.querySelector('[data-location-language]');
     if (languagePicker) languagePicker.value = document.documentElement.lang;
   }

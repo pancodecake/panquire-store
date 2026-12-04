@@ -12,7 +12,7 @@
           continue
         endif
         assign details_handle = handle
-        assign model_type = 'Electric Dirt Bike'
+        assign model_type = 'panquire.model.electric_dirt_bike' | t
         case handle
           when 't-02'
             assign image = 'pq-holiday-t02-shadow2.png'
@@ -24,7 +24,7 @@
             assign cutout = 'pq-holiday-t03-shadow.png'
             assign image_width = 1254
             assign image_height = 1254
-            assign model_type = 'Mini Electric Motorcycle'
+            assign model_type = 'panquire.holiday.mini_electric_motorcycle' | t
           when 't-01'
             assign image = 'pq-holiday-t01-shadow2.png'
             assign cutout = 'pq-holiday-t01-shadow.png'
@@ -75,21 +75,21 @@
             -%}
             <dl class="pq-holiday__specs">
               <div>
-                <dt>Peak power</dt>
+                <dt>{{ 'panquire.product_page.power' | t }}</dt>
                 <dd>
                   {% if peak_power contains power_unit %}{{ power_value }} <span>{{ power_unit }}</span>{% else %}{{ peak_power }}{% endif %}
                 </dd>
               </div>
               <div>
                 <dt class="pq-holiday__battery">
-                  {% if battery_capacity != blank %}<span>{{ battery_capacity | replace: 'Ah', ' Ah' | replace: '  ', ' ' }}</span> {% endif %}Battery
+                  {% if battery_capacity != blank %}<span>{{ battery_capacity | replace: 'Ah', ' Ah' | replace: '  ', ' ' }}</span> {% endif %}{{ 'panquire.product_page.battery' | t }}
                 </dt>
                 <dd>
                   {% if battery_voltage contains 'V' %}{{ voltage_value }} <span>V</span>{% else %}{{ battery_voltage }}{% endif %}
                 </dd>
               </div>
               <div>
-                <dt>Top speed</dt>
+                <dt>{{ 'panquire.product_page.speed' | t }}</dt>
                 <dd>
                   {% if top_speed contains 'km/h' %}{{ speed_value }} <span>km/h</span>{% else %}{{ top_speed }}{% endif %}
                 </dd>
@@ -142,11 +142,11 @@
       <div class="pq-holiday__scene">
         <header class="pq-holiday__heading">
           <p class="pq-holiday__wordmark">{{ settings.pq_store_name | default: 'Panquire' | escape }}</p>
-          <h2 id="HolidayShowcase-{{ section.id }}">Holiday Sale</h2>
+          <h2 id="HolidayShowcase-{{ section.id }}">{{ 'panquire.holiday.title' | t }}</h2>
         </header>
         <div class="pq-holiday__lineup">
           {% if matching_offers == model_handles.size %}
-            <p class="pq-holiday__offer"><span>All items</span><strong>−32%</strong></p>
+            <p class="pq-holiday__offer"><span>{{ 'panquire.holiday.all_items' | t }}</span><strong>−32%</strong></p>
           {% endif %}
           {{ model_lineup }}
         </div>
