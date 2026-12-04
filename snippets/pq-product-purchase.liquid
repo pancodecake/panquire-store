@@ -6,6 +6,15 @@
 {% enddoc %}
 
 {{ 'pq-product-purchase.css' | asset_url | stylesheet_tag }}
+{% style %}
+  @font-face {
+    font-family: "Jost";
+    src: url('{{ 'jost-bold.woff2' | asset_url }}') format('woff2');
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+  }
+{% endstyle %}
 <script src="{{ 'pq-purchase-panel.js' | asset_url }}" defer></script>
 {% render 'add-to-cart-button-styles' %}
 {% render 'fly-to-cart-styles' %}
