@@ -295,9 +295,14 @@
     min-inline-size: 0;
   }
 
-  .pq-holiday .pq-holiday__model > .pq-holiday__bike { order: -1; }
+  .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike {
+    order: -1;
+    inline-size: min(66%, 300px);
+  }
 
-  .pq-holiday .pq-holiday__model--t-03 .pq-holiday__bike { inline-size: min(66%, 300px); }
+  @media (width < 990px) {
+    .pq-holiday .pq-holiday__model > .pq-holiday__bike { order: -1; }
+  }
 
   .pq-holiday__model-copy {
     inline-size: 100%;
