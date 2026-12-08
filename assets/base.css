@@ -76,6 +76,11 @@ html[scroll-lock] .page-wrapper {
 }
 
 @media (width < 990px) {
+  html:has(.page-wrapper) {
+    overflow-x: clip;
+    overscroll-behavior-inline: none;
+  }
+
   .page-wrapper {
     inline-size: 100%;
     min-inline-size: 0;
