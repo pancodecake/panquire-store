@@ -77,9 +77,11 @@ html[scroll-lock] .page-wrapper {
 
 @media (width < 990px) {
   html:has(.page-wrapper) {
-    overflow-x: clip;
+    overflow-x: hidden;
     overscroll-behavior-inline: none;
   }
+
+  body.pq-storefront { overflow-x: clip; }
 
   .page-wrapper {
     inline-size: 100%;
