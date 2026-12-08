@@ -140,6 +140,18 @@
     transform: translateX(0);
   }
 
+  @media (width < 990px) {
+    #cart-drawer > dialog {
+      width: min(100%, 100dvw);
+      overflow-x: hidden;
+    }
+
+    .cart-drawer__content, .cart-drawer__items {
+      min-inline-size: 0;
+      overflow-x: hidden;
+    }
+  }
+
   #cart-drawer > dialog::backdrop {
     background: rgb(0 0 0 / 60%);
     opacity: 0;

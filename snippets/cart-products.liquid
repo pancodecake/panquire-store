@@ -1072,7 +1072,7 @@
       'media media' auto
       'details details' auto
       'quantity price' auto
-      'error error' auto / auto minmax(max-content, 1fr);
+      'error error' auto / auto minmax(0, 1fr);
     align-items: end;
     gap: 10px;
     min-inline-size: 0;
@@ -1238,6 +1238,7 @@
   .pq-cart-item-card .cart-items__price {
     justify-self: end;
     inline-size: max-content;
+    max-inline-size: 100%;
     min-inline-size: 0;
     color: var(--color-accent-solid);
     font: italic 700 30px/1.2 var(--pq-heading-font);
@@ -1251,6 +1252,15 @@
 
   .pq-cart-item-card .cart-items__price .pq-black-friday-sale-price {
     font-size: 0.7em;
+  }
+
+  @media (width < 990px) {
+    .pq-cart-item-card .cart-items__price,
+    .pq-cart-item-card .cart-items__price .pq-black-friday-sale-price {
+      max-inline-size: 100%;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
   }
 
   .pq-cart-item-card .cart-items__unit-price-wrapper {
