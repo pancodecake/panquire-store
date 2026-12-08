@@ -118,6 +118,29 @@
   .pq-stock-counter__notice-slot { min-height: calc(1lh + var(--pq-stock-notice-rise)); }
 }
 .pq-stock-counter__notice { opacity: 0; text-wrap: pretty; }
+@media (max-width: 749px) {
+  .pq-purchase__price-row { container-type: inline-size; }
+  .pq-purchase__price-row > strong {
+    max-inline-size: 100%;
+    font-size: min(32px, 7cqi);
+  }
+  .pq-purchase__price-row .pq-black-friday-sale-price {
+    max-inline-size: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .pq-stock-counter__heading, .pq-stock-counter__label {
+    font-size: clamp(14px, 6cqi, 20px);
+    letter-spacing: .1em;
+    overflow-wrap: anywhere;
+  }
+  .pq-stock-counter__notice-slot {
+    position: static;
+    min-block-size: calc(3lh + var(--pq-stock-notice-rise));
+    font-size: clamp(14px, 5.5cqi, 18px);
+    overflow-wrap: anywhere;
+  }
+}
 .pq-stock-counter[data-updating] .pq-stock-counter__notice { animation: pq-stock-notice var(--pq-stock-notice-duration) ease-out both; }
 @keyframes pq-stock-notice {
   from { opacity: 1; transform: translateY(0); }
