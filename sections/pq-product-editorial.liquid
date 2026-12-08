@@ -64,7 +64,8 @@
             {% assign label_token = cells[1] | prepend: "|" | append: "|" %}
             {% if cells[0] == category and cells[2] != blank %}
               {% unless shown_labels contains label_token %}
-                <div><dt>{% render 'pq-spec-label', label: cells[1] %}</dt><dd>{{ cells[2] | escape }}</dd></div>
+                {% capture display_value %}{% render 'pq-dutch-copy', group: 'values', text: cells[2] %}{% endcapture %}
+                <div><dt>{% render 'pq-spec-label', label: cells[1] %}</dt><dd>{{ display_value | escape_once }}</dd></div>
                 {% assign shown_labels = shown_labels | append: cells[1] | append: "|" %}
               {% endunless %}
             {% endif %}

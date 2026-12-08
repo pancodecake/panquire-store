@@ -1,3 +1,4 @@
+{%- capture description -%}
 {%- case model_handle -%}
   {%- when 't-01' -%}
     Lightweight, high-performance e-dirt bike with 9,500 W peak power, 270Nm Torque and a 60V, 31.2Ah battery, designed for off-road riding by teens, and adults.
@@ -6,3 +7,7 @@
   {%- when 't-03' -%}
     Lightweight mini electric motorcycle with 9,500 W peak power, 270Nm Torque and a 60V, 31.2Ah battery, designed for street riding by  teens, and adults.
 {%- endcase -%}
+{%- endcapture -%}
+{%- if description != blank -%}
+  {%- render 'pq-dutch-copy', group: 'description', key: model_handle, text: description -%}
+{%- endif -%}

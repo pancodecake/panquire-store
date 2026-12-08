@@ -17,5 +17,7 @@
   {%- when 'max load', 'maximum load' -%}{{ 'panquire.product_page.load' | t }}
   {%- when 'bike weight' -%}{{ 'panquire.product_page.weight' | t }}
   {%- when 'recommended rider height', 'rider height' -%}{{ 'panquire.model_comparison.rider_height' | t }}
-  {%- else -%}{{ label | escape }}
+  {%- else -%}
+    {%- capture display_label -%}{%- render 'pq-dutch-copy', group: 'labels', text: label -%}{%- endcapture -%}
+    {{- display_label | escape_once -}}
 {%- endcase -%}

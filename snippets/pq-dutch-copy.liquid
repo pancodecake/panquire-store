@@ -1,0 +1,14 @@
+{%- assign translated = text -%}
+{%- if request.locale.iso_code == 'nl' or request.locale.iso_code == 'nl-NL' -%}
+  {%- assign entry = key | default: text | handleize | replace: '-', '_' -%}
+  {%- assign locale_key = 'panquire.dutch_sections.' | append: group | append: '.' | append: entry -%}
+  {%- assign candidate = locale_key | t -%}
+  {%- assign lookup = candidate | downcase -%}
+  {%- unless lookup contains 'translation missing' or candidate == locale_key -%}
+    {%- assign translated = candidate -%}
+  {%- endunless -%}
+  {%- if group == 'values' and translated == text -%}
+    {%- assign translated = text | replace: ' Central Motor', ' middenmotor' | replace: ' (voltage × capacity)', ' (spanning × capaciteit)' | replace: ' inches', ' inch' | replace: ' hours', ' uur' | replace: 'Approx. ', 'Ca. ' | replace: ' pcs', ' stuks' | replace: 'Up to ', 'Tot ' -%}
+  {%- endif -%}
+{%- endif -%}
+{{- translated -}}
