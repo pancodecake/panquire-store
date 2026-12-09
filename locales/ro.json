@@ -333,7 +333,7 @@
       "faq_t02_1_question": "Ce este o bicicletă electrică și unde poți merge cu una?",
       "faq_t02_1_answer_html": "O bicicletă electrică de murdărie este o motocicletă alimentată cu baterie, concepută pentru utilizare off-road. Mergeți pe T-02 în parcuri și pe traseele motorizate desemnate care permit motociclete electrice sau pe teren privat cu permisiunea. Verificați regulile locale înainte de a utiliza drumurile publice, pistele pentru biciclete sau căile comune.",
       "faq_t02_2_question": "De ce să alegeți alternativele Panquire T-02?",
-      "faq_t02_2_answer_html": "T-02 combină 13 kW puterea maximă a motorului, o baterie detașabilă 72V și un amortizor spate reglabil la prețul vehiculului listat. Dacă luați în considerare Sur-Ron Ultra Bee, 79bike Falcon Pro sau Qronge X7 Spark, comparați configurațiile exacte, capacitățile bateriei și prețurile de achiziție în ",
+      "faq_t02_2_answer_html": "T-02 combină 13 kW puterea maximă a motorului, o baterie detașabilă 72V și un amortizor spate reglabil la prețul vehiculului listat. Dacă luați în considerare Sur-Ron Ultra Bee, 79bike Falcon Pro sau Qronge X7 Spark, comparați configurațiile exacte, capacitățile bateriei și prețurile de achiziție în <a href=\"{{ compare_url }}\">Panquire vs concurenți</a>.",
       "faq_t02_3_question": "Este T-02 potrivit pentru adulți?",
       "faq_t02_3_answer_html": "În timp ce T-02 este potrivit pentru adolescenții cu experiență anterioară de mers pe motocicletă, este conceput în primul rând pentru cicliști de dimensiuni adulte datorită vitezei maxime de 100 km/h ( 62 mph ) și puterii de vârf de 13,000 W. Testarea a confirmat că T-02 poate sprijini cicliștii care cântăresc până la 150 kg (331 lb) și este ideal pentru călăreții mai înalți de 160 cm ( 5' 3 \"). Prin urmare, putem spune cu încredere că călăreții cu experiență în vârstă de 16 și peste care îndeplinesc aceste cerințe pot conduce T-02 confortabil și cu încredere, cu măsurile de siguranță adecvate.",
       "faq_t02_4_question": "Care este intervalul la o singură încărcare?",
@@ -341,9 +341,9 @@
       "faq_t02_5_question": "Ce garantie primesc?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Garanție limitată de un an</a> Acoperă motorul, bateria și controlerul de la data livrării. Se aplică și drepturile dumneavoastră statutare ale consumatorilor.",
       "faq_t02_6_question": "Cât de repede va fi expediat?",
-      "faq_t02_6_answer_html": "Ne propunem să expediem comenzile în stoc în termen de trei zile lucrătoare de la confirmarea plății și orice cecuri necesare. Dacă precomandați, veți vedea programul aplicabil înainte de a plăti. Livrarea durează până la 30 zile calendaristice de la confirmarea comenzii în Statele Unite, Canada, Mexic și Europa și până la 35 zile calendaristice în altă parte. vezi ",
+      "faq_t02_6_answer_html": "Ne propunem să expediem comenzile în stoc în termen de trei zile lucrătoare de la confirmarea plății și orice cecuri necesare. Dacă precomandați, veți vedea programul aplicabil înainte de a plăti. Livrarea durează până la 30 zile calendaristice de la confirmarea comenzii în Statele Unite, Canada, Mexic și Europa și până la 35 zile calendaristice în altă parte. vezi <a href=\"{{ shipping_url }}\">Politica de expediere</a>.",
       "faq_t02_7_question": "Ce se întâmplă dacă am nevoie de ajutor sau serviciu?",
-      "faq_t02_7_answer_html": "Posta electronica <a href=\"mailto:support@panquire.com\">support@panquire.com</a> sau "
+      "faq_t02_7_answer_html": "Posta electronica <a href=\"mailto:support@panquire.com\">support@panquire.com</a> sau folosiți <a href=\"{{ contact_url }}\">Contacteaza-ne</a> Pagina. Dacă ați comandat deja, includeți numărul comenzii și o scurtă descriere a problemei. Pentru o cerere de garanție, includeți dovada achiziției, astfel încât să vă putem examina cererea și să explicăm pașii următori."
     }
   },
   "blocks": {

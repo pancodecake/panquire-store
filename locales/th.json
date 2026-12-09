@@ -304,7 +304,7 @@
       "faq_t02_1_question": "รถจักรยานยนต์วิบากไฟฟ้าคืออะไร และคุณสามารถขี่ได้ที่ไหน?",
       "faq_t02_1_answer_html": "รถจักรยานยนต์วิบากไฟฟ้าเป็นรถจักรยานยนต์ที่ใช้พลังงานแบตเตอรี่ซึ่งออกแบบมาเพื่อการใช้งานแบบออฟโรด ขี่ T-02 ในสวนสาธารณะและบนเส้นทางมอเตอร์ไฟฟ้าที่กำหนดซึ่งอนุญาตให้ใช้รถจักรยานยนต์ไฟฟ้าได้ หรือบนที่ดินส่วนตัวที่ได้รับอนุญาต ตรวจสอบกฎท้องถิ่นก่อนใช้ถนนสาธารณะ เลนจักรยาน หรือเส้นทางที่ใช้ร่วมกัน",
       "faq_t02_2_question": "เหตุใดจึงเลือก Panquire T-02 แทนที่จะเป็นรุ่นอื่น?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
       "faq_t02_3_question": "T-02 เหมาะสำหรับผู้ใหญ่หรือไม่?",
       "faq_t02_3_answer_html": "แม้ว่า T-02 จะเหมาะสำหรับวัยรุ่นที่มีประสบการณ์ขี่มอเตอร์ไซค์มาก่อน แต่ก็ได้รับการออกแบบมาสำหรับผู้ใหญ่เป็นหลัก เนื่องจากมีความเร็วสูงสุด 100 km/h (62 mph) และกำลังสูงสุดของ 13,000 W การทดสอบของเรายืนยันว่า T-02 สามารถรองรับผู้ขับขี่ที่มีน้ำหนักได้ถึง 150 kg (331 lb) และเหมาะสำหรับผู้ขับขี่ที่สูงกว่า 160 cm (5'3\") ดังนั้นเราจึงสามารถพูดได้อย่างมั่นใจว่าผู้ขับขี่ที่มีประสบการณ์อายุ 16 ขึ้นไปที่มีคุณสมบัติตรงตามข้อกำหนดเหล่านี้สามารถขี่ T-02 ได้ ได้อย่างสะดวกสบายและมั่นใจ โดยมีมาตรการป้องกันความปลอดภัยที่เหมาะสม",
       "faq_t02_4_question": "การชาร์จหนึ่งครั้งมีระยะเท่าใด?",
@@ -312,9 +312,9 @@
       "faq_t02_5_question": "ฉันจะได้รับการรับประกันอะไรบ้าง?",
       "faq_t02_5_answer_html": "Panquire การรับประกัน <a href=\"{{ terms_url }}\"> หนึ่งปีแบบจำกัด</a> ครอบคลุมมอเตอร์ แบตเตอรี่ และตัวควบคุมนับจากวันที่จัดส่ง สิทธิ์ผู้บริโภคตามกฎหมายของคุณยังนำไปใช้ด้วย",
       "faq_t02_6_question": "มันจะจัดส่งเร็วแค่ไหน?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">นโยบายการจัดส่งสินค้า</a> for eligibility and timing.",
       "faq_t02_7_question": "จะทำอย่างไรถ้าฉันต้องการความช่วยเหลือหรือบริการ?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
+      "faq_t02_7_answer_html": "ส่งอีเมลถึง <a href=\"mailto:support@panquire.com\">support@panquire.com</a> หรือใช้หน้า <a href=\"{{ contact_url }}\">ติดต่อเรา</a> ของเรา หากคุณได้สั่งซื้อไปแล้ว ให้ระบุหมายเลขคำสั่งซื้อและคำอธิบายปัญหาโดยย่อ สำหรับการเรียกร้องการรับประกัน ให้รวมหลักฐานการซื้อของคุณเพื่อให้เราตรวจสอบการเรียกร้องของคุณและอธิบายขั้นตอนถัดไป"
     }
   },
   "blocks": {

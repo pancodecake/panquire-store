@@ -304,7 +304,7 @@
       "faq_t02_1_question": "Što je električni terenski motocikl i gdje ga možete voziti?",
       "faq_t02_1_answer_html": "Električni terenski motocikl je motocikl na baterije dizajniran za terensku upotrebu. Vozite T-02 u parkovima i na određenim motoriziranim stazama koje dopuštaju električne motocikle ili na privatnom zemljištu uz dopuštenje. Provjerite lokalna pravila prije korištenja javnih cesta, biciklističkih staza ili zajedničkih staza.",
       "faq_t02_2_question": "Zašto odabrati Panquire T-02 umjesto alternativa?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
       "faq_t02_3_question": "Je li T-02 prikladan za odrasle?",
       "faq_t02_3_answer_html": "Iako je T-02 prikladan za tinejdžere s prethodnim iskustvom vožnje motocikla, prvenstveno je dizajniran za odrasle vozače zbog svoje najveće brzine 100 km/h (62 mph) i najveće snage 13,000 W. Naše testiranje je potvrdilo da T-02 može podržati vozače težine do 150 kg (331 lb) i idealan je za vozače više od 160 cm (5'3\"). Stoga možemo pouzdano reći da iskusni vozači u dobi 16 i više koji ispunjavaju ove zahtjeve mogu voziti T-02 udobno i pouzdano, uz odgovarajuće sigurnosne mjere.",
       "faq_t02_4_question": "Koliki je domet s jednim punjenjem?",
@@ -312,9 +312,9 @@
       "faq_t02_5_question": "Koje jamstvo dobivam?",
       "faq_t02_5_answer_html": "Panquire <a href=\"{{ terms_url }}\">onsko jednogodišnje ograničeno jamstvo </a> pokriva motor, bateriju i kontroler od datuma isporuke. Vaša zakonska potrošačka prava također se primjenjuju.",
       "faq_t02_6_question": "Koliko brzo će biti isporučeno?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Politika dostave</a> for eligibility and timing.",
       "faq_t02_7_question": "Što ako trebam pomoć ili uslugu?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
+      "faq_t02_7_answer_html": "Pošaljite e-poruku <a href=\"mailto:support@panquire.com\">support@panquire.com</a> ili upotrijebite našu stranicu <a href=\"{{ contact_url }}\">Kontaktirajte nas</a>. Ako ste već naručili, navedite broj svoje narudžbe i kratak opis problema. Za jamstveni zahtjev priložite svoj dokaz o kupnji kako bismo mogli pregledati vaš zahtjev i objasniti sljedeće korake."
     }
   },
   "blocks": {

@@ -333,7 +333,7 @@
       "faq_t02_1_question": "Elektrikli kir bisiklet nedir ve nereye binebilirsiniz?",
       "faq_t02_1_answer_html": "Elektrikli kir bisikleti, arazi kullanımı için tasarlanmış pille çalışan bir motosiklettir. T-02 parklarda ve elektrikli motosikletlere izin veren belirlenmiş motorlu parkurlarda veya izinli özel arazide sürün. Halka açık yolları, bisiklet yollarını veya ortak yolları kullanmadan önce yerel kuralları kontrol edin.",
       "faq_t02_2_question": "Alternatifler yerine neden Panquire T-02'yi seçmelisiniz?",
-      "faq_t02_2_answer_html": "T-02, listelenen araç fiyatında 13 kW tepe motor gücünü, çıkarılabilir 72V pili ve ayarlanabilir bir arka şoku birleştirir. Sur-Ron Ultra Bee, 79bike Falcon Pro veya Qronge X7 Spark'ı düşünüyorsanız, tam konfigürasyonları, pil kapasitelerini ve satın alma fiyatlarını karşılaştırın. ",
+      "faq_t02_2_answer_html": "T-02, listelenen araç fiyatında 13 kW tepe motor gücünü, çıkarılabilir 72V pili ve ayarlanabilir bir arka şoku birleştirir. Sur-Ron Ultra Bee, 79bike Falcon Pro veya Qronge X7 Spark'ı düşünüyorsanız, tam konfigürasyonları, pil kapasitelerini ve satın alma fiyatlarını karşılaştırın. <a href=\"{{ compare_url }}\">Panquire rakiplere karşı</a>.",
       "faq_t02_3_question": "T-02 yetişkinler için uygun mu?",
       "faq_t02_3_answer_html": "iken T-02 Daha önce motosiklet sürme deneyimi olan gençler için uygundur, en yüksek hızı nedeniyle öncelikle yetişkin boyutunda biniciler için tasarlanmıştır. 100 km/h (62 mph) ve en yüksek gücü 13,000 W. Testimiz, T-02 ağırlığa kadar binenleri destekleyebilir 150 kg (331 lb) ve daha uzun biniciler için idealdir. 160 cm (5'3\") Bu nedenle, deneyimli binicilerin yaşlandığını güvenle söyleyebiliriz. 16 ve bu gereksinimleri karşılayanların üzerinde T-02 Uygun güvenlik önlemleri ile rahat ve güvenle.",
       "faq_t02_4_question": "Tek bir şarjda menzil nedir?",
@@ -341,9 +341,9 @@
       "faq_t02_5_question": "Hangi garantiyi alırım?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Bir yıllık sınırlı garanti</a> Teslimat tarihinden itibaren motoru, pili ve kontrol cihazını kapsar. Yasal tüketici haklarınız da geçerlidir.",
       "faq_t02_6_question": "Ne kadar hızlı gönderilecek?",
-      "faq_t02_6_answer_html": "Ödeme onayından ve gerekli çeklerden sonra stok siparişlerini üç iş günü içinde göndermeyi amaçlıyoruz. Ön sipariş verirseniz, ödeme yapmadan önce geçerli programı göreceksiniz. Teslimat, Amerika Birleşik Devletleri, Kanada, Meksika ve Avrupa'da sipariş onayından sonra 30 takvim gününe kadar ve başka yerlerde 35 takvim gününe kadar sürer. görmek ",
+      "faq_t02_6_answer_html": "Ödeme onayından ve gerekli çeklerden sonra stok siparişlerini üç iş günü içinde göndermeyi amaçlıyoruz. Ön sipariş verirseniz, ödeme yapmadan önce geçerli programı göreceksiniz. Teslimat, Amerika Birleşik Devletleri, Kanada, Meksika ve Avrupa'da sipariş onayından sonra 30 takvim gününe kadar ve başka yerlerde 35 takvim gününe kadar sürer. görmek <a href=\"{{ shipping_url }}\">nakliye politikası</a>.",
       "faq_t02_7_question": "Yardıma veya hizmete ihtiyacım olursa ne olur?",
-      "faq_t02_7_answer_html": "emanet <a href=\"mailto:support@panquire.com\">support@panquire.com</a> veya "
+      "faq_t02_7_answer_html": "emanet <a href=\"mailto:support@panquire.com\">support@panquire.com</a> veya bizimkileri kullan <a href=\"{{ contact_url }}\">Bizimle iletişime geçin</a> sayfa. Daha önce sipariş verdiyseniz, sipariş numaranızı ve sorunun kısa bir açıklamasını ekleyin. Bir garanti talebi için, talebinizi gözden geçirip sonraki adımları açıklayabilmemiz için satın alma belgenizi ekleyin."
     }
   },
   "blocks": {

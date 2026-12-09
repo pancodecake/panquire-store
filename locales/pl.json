@@ -333,7 +333,7 @@
       "faq_t02_1_question": "Co to jest elektryczny rower terenowy i gdzie można na nim jeździć?",
       "faq_t02_1_answer_html": "Electric Dirt Bike to motocykl napędzany bateryjnie przeznaczony do użytku w terenie. Jedź T-02 w parkach i na wyznaczonych zmotoryzowanych szlakach, które umożliwiają motocykle elektryczne lub na prywatnej ziemi za pozwoleniem. Sprawdź lokalne zasady przed skorzystaniem z dróg publicznych, ścieżek rowerowych lub wspólnych ścieżek.",
       "faq_t02_2_question": "Dlaczego warto wybrać Panquire T-02 zamiast alternatyw?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
       "faq_t02_3_question": "Czy T-02 nadaje się dla dorosłych?",
       "faq_t02_3_answer_html": "podczas gdy T-02 Nadaje się dla nastolatków z wcześniejszym doświadczeniem w jeździe na motocyklu, jest przeznaczony przede wszystkim dla dorosłych rowerzystów ze względu na prędkość maksymalną 100 km/h (62 mph) i moc szczytowa 13,000 W. Nasze testy potwierdziły, że T-02 może wspierać jeźdźców ważących do 150 kg (331 lb) i jest idealny dla jeźdźców wyższych niż 160 cm (5'3”). Dlatego możemy śmiało powiedzieć, że doświadczeni jeźdźcy w wieku 16 i powyżej, którzy spełniają te wymagania, mogą jeździć na T-02 Wygodnie i pewnie, z odpowiednimi środkami ostrożności.",
       "faq_t02_4_question": "Jaki jest zakres na jednym ładowaniu?",
@@ -341,9 +341,9 @@
       "faq_t02_5_question": "Jaką gwarancję otrzymam?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Roczna ograniczona gwarancja</a> Obejmuje silnik, akumulator i kontroler od daty dostawy. Obowiązują również Twoje ustawowe prawa konsumenckie.",
       "faq_t02_6_question": "Jak szybko będzie wysyłać?",
-      "faq_t02_6_answer_html": "Naszym celem jest wysłanie zamówień w magazynie w ciągu trzech dni roboczych po potwierdzeniu płatności i wszelkich wymaganych czekach. Jeśli zamówisz w przedsprzedaży, zobaczysz odpowiedni harmonogram przed zapłatą. Dostawa trwa do 30 dni kalendarzowych od potwierdzenia zamówienia w Stanach Zjednoczonych, Kanadzie, Meksyku i Europie oraz do 35 dni kalendarzowych w innym miejscu. Zobacz ",
+      "faq_t02_6_answer_html": "Naszym celem jest wysłanie zamówień w magazynie w ciągu trzech dni roboczych po potwierdzeniu płatności i wszelkich wymaganych czekach. Jeśli zamówisz w przedsprzedaży, zobaczysz odpowiedni harmonogram przed zapłatą. Dostawa trwa do 30 dni kalendarzowych od potwierdzenia zamówienia w Stanach Zjednoczonych, Kanadzie, Meksyku i Europie oraz do 35 dni kalendarzowych w innym miejscu. Zobacz <a href=\"{{ shipping_url }}\">Polityka wysyłki</a> for eligibility and timing.",
       "faq_t02_7_question": "Co jeśli potrzebuję pomocy lub serwisu?",
-      "faq_t02_7_answer_html": "e-mail <a href=\"mailto:support@panquire.com\">support@panquire.com</a> lub "
+      "faq_t02_7_answer_html": "e-mail <a href=\"mailto:support@panquire.com\">support@panquire.com</a> lub skorzystaj z naszego <a href=\"{{ contact_url }}\">Skontaktuj się z nami</a> strona. Jeśli już zamówiłeś, podaj numer zamówienia i krótki opis problemu. W przypadku roszczenia gwarancyjnego podaj dowód zakupu, abyśmy mogli przejrzeć Twoje roszczenie i wyjaśnić kolejne kroki."
     }
   },
   "blocks": {

@@ -333,7 +333,7 @@
       "faq_t02_1_question": "Xe đạp điện là gì, và bạn có thể đi xe ở đâu?",
       "faq_t02_1_answer_html": "Xe đạp điện là một chiếc xe máy chạy bằng pin được thiết kế để sử dụng cho địa hình. Đi xe T-02 tại các công viên và trên những con đường mòn có động cơ được chỉ định cho phép xe máy điện, hoặc trên đất tư nhân được phép. Kiểm tra các quy tắc địa phương trước khi sử dụng đường công cộng, làn đường dành cho xe đạp hoặc đường đi chung.",
       "faq_t02_2_question": "Tại sao chọn Panquire T-02 thay vì các lựa chọn thay thế?",
-      "faq_t02_2_answer_html": "T-02 kết hợp công suất động cơ cao nhất 13 kW, pin 72V có thể tháo rời và giảm xóc sau có thể điều chỉnh theo giá xe niêm yết của nó. Nếu bạn đang xem xét Sur-Ron Ultra Bee, 79Bike Falcon Pro hoặc Qronge X7 Spark, hãy so sánh cấu hình chính xác, dung lượng pin và giá mua trong ",
+      "faq_t02_2_answer_html": "T-02 kết hợp công suất động cơ cao nhất 13 kW, pin 72V có thể tháo rời và giảm xóc sau có thể điều chỉnh theo giá xe niêm yết của nó. Nếu bạn đang xem xét Sur-Ron Ultra Bee, 79Bike Falcon Pro hoặc Qronge X7 Spark, hãy so sánh cấu hình chính xác, dung lượng pin và giá mua trong <a href=\"{{ compare_url }}\">Panquire vs đối thủ cạnh tranh</a>.",
       "faq_t02_3_question": "T-02 có phù hợp với người lớn không?",
       "faq_t02_3_answer_html": "Trong khi T-02 thích hợp cho thanh thiếu niên có kinh nghiệm lái xe máy, nó chủ yếu được thiết kế cho những người lái xe cỡ lớn do tốc độ tối đa của nó 100 km/h (62 mph) và công suất đỉnh của 13,000 W. Thử nghiệm của chúng tôi đã xác nhận rằng T-02 có thể hỗ trợ các tay đua cân nặng lên đến 150 kg (331 lb) và lý tưởng cho những người đi xe cao hơn 160 cm (5'3\"). Do đó, chúng tôi có thể tự tin nói rằng những tay đua có kinh nghiệm 16 và ở trên, những người đáp ứng các yêu cầu này có thể đi T-02 thoải mái và tự tin, với các biện pháp phòng ngừa an toàn thích hợp.",
       "faq_t02_4_question": "Phạm vi trên một lần sạc là bao nhiêu?",
@@ -341,9 +341,9 @@
       "faq_t02_5_question": "Tôi được bảo hành gì?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Bảo hành giới hạn một năm</a> Bao gồm động cơ, pin và bộ điều khiển kể từ ngày giao hàng. Quyền của người tiêu dùng theo luật định của bạn cũng được áp dụng.",
       "faq_t02_6_question": "Nó sẽ vận chuyển nhanh như thế nào?",
-      "faq_t02_6_answer_html": "Chúng tôi mong muốn gửi đơn đặt hàng trong vòng ba ngày làm việc sau khi xác nhận thanh toán và bất kỳ séc bắt buộc nào. Nếu bạn đặt hàng trước, bạn sẽ thấy lịch trình áp dụng trước khi thanh toán. Giao hàng mất tối đa 30 ngày theo lịch kể từ khi xác nhận đơn hàng ở Hoa Kỳ, Canada, Mexico và Châu Âu, và tối đa 35 ngày theo lịch ở nơi khác. xem ",
+      "faq_t02_6_answer_html": "Chúng tôi mong muốn gửi đơn đặt hàng trong vòng ba ngày làm việc sau khi xác nhận thanh toán và bất kỳ séc bắt buộc nào. Nếu bạn đặt hàng trước, bạn sẽ thấy lịch trình áp dụng trước khi thanh toán. Giao hàng mất tối đa 30 ngày theo lịch kể từ khi xác nhận đơn hàng ở Hoa Kỳ, Canada, Mexico và Châu Âu, và tối đa 35 ngày theo lịch ở nơi khác. xem <a href=\"{{ shipping_url }}\">Chính sách vận chuyển</a>.",
       "faq_t02_7_question": "Nếu tôi cần trợ giúp hoặc dịch vụ thì sao?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> hoặc là "
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> hoặc sử dụng của chúng tôi <a href=\"{{ contact_url }}\">Liên hệ với chúng tôi</a> trang. Nếu bạn đã đặt hàng, hãy bao gồm số đơn đặt hàng của bạn và mô tả ngắn về vấn đề. Đối với yêu cầu bảo hành, hãy bao gồm bằng chứng mua hàng của bạn để chúng tôi có thể xem xét yêu cầu của bạn và giải thích các bước tiếp theo."
     }
   },
   "blocks": {

@@ -333,7 +333,7 @@
       "faq_t02_1_question": "Qu'est-ce qu'un vélo tout-terrain électrique, et où pouvez-vous en monter un ?",
       "faq_t02_1_answer_html": "Un vélo tout-terrain électrique est une moto à piles conçue pour une utilisation hors route. Montez le T-02 dans les parcs et sur les sentiers motorisés qui permettent des motos électriques ou sur un terrain privé avec permission. Vérifiez les règles locales avant d'utiliser les voies publiques, les pistes cyclables ou les pistes partagées.",
       "faq_t02_2_question": "Pourquoi choisir le Panquire T-02 plutôt que les alternatives ?",
-      "faq_t02_2_answer_html": "Le T-02 combine 13 kW de puissance de pointe, une batterie amovible 72V et un amortisseur arrière réglable au prix de son véhicule. Si vous envisagez le Sur-Ron Ultra Bee, le 79Bike Falcon Pro ou le Qronge x7, comparez les configurations exactes, les capacités des batteries et les prix d’achat dans ",
+      "faq_t02_2_answer_html": "Le T-02 combine 13 kW de puissance de pointe, une batterie amovible 72V et un amortisseur arrière réglable au prix de son véhicule. Si vous envisagez le Sur-Ron Ultra Bee, le 79Bike Falcon Pro ou le Qronge x7, comparez les configurations exactes, les capacités des batteries et les prix d’achat dans <a href=\"{{ compare_url }}\">Panquire vs concurrents</a>.",
       "faq_t02_3_question": "Le T-02 convient-il aux adultes ?",
       "faq_t02_3_answer_html": "Alors que le T-02 Convient aux adolescents ayant une expérience de conduite à moto, il est principalement conçu pour les cyclistes adultes en raison de sa vitesse maximale. 100 km/h (62 mph) et la puissance de crête de 13,000 W. Nos tests ont confirmé que le T-02 Peut soutenir les cyclistes pesant jusqu'à 150 kg (331 lb) et est idéal pour les cyclistes plus grands que 160 cm (5'3\"). Par conséquent, nous pouvons dire avec confiance que les coureurs expérimentés âgés de 16 et au-dessus, qui répondent à ces exigences peuvent surfer sur le T-02 Confortablement et en toute confiance, avec des précautions de sécurité appropriées.",
       "faq_t02_4_question": "Quelle est la gamme sur une seule charge ?",
@@ -341,9 +341,9 @@
       "faq_t02_5_question": "Quelle garantie ai-je ?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Garantie limitée d'un an</a> Couvre le moteur, la batterie et le contrôleur à partir de la date de livraison. Vos droits de consommation statutaires s'appliquent également.",
       "faq_t02_6_question": "À quelle vitesse sera-t-il expédié ?",
-      "faq_t02_6_answer_html": "Nous visons à envoyer les commandes en stock dans les trois jours ouvrables suivant la confirmation du paiement et tous les chèques requis. Si vous précommandez, vous verrez le calendrier applicable avant de payer. La livraison prend jusqu'à 30 jours civils à compter de la confirmation de commande aux États-Unis, au Canada, au Mexique et en Europe, et jusqu'à 35 jours civils ailleurs. voir le ",
+      "faq_t02_6_answer_html": "Nous visons à envoyer les commandes en stock dans les trois jours ouvrables suivant la confirmation du paiement et tous les chèques requis. Si vous précommandez, vous verrez le calendrier applicable avant de payer. La livraison prend jusqu'à 30 jours civils à compter de la confirmation de commande aux États-Unis, au Canada, au Mexique et en Europe, et jusqu'à 35 jours civils ailleurs. voir le <a href=\"{{ shipping_url }}\">Politique d'expédition</a>.",
       "faq_t02_7_question": "Que faire si j'ai besoin d'aide ou de service ?",
-      "faq_t02_7_answer_html": "email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> ou alors "
+      "faq_t02_7_answer_html": "email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> ou utilisez notre <a href=\"{{ contact_url }}\">Contactez nous</a> Page. Si vous avez déjà commandé, indiquez votre numéro de commande et une brève description du problème. Pour une réclamation de garantie, incluez votre preuve d'achat afin que nous puissions revoir votre réclamation et expliquer les prochaines étapes."
     }
   },
   "blocks": {

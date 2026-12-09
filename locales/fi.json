@@ -304,7 +304,7 @@
       "faq_t02_1_question": "Mikä on sähkökäyttöinen maastomoottoripyörä ja missä sillä voi ajaa?",
       "faq_t02_1_answer_html": "Sähkökäyttöinen maastomoottoripyörä on akkukäyttöinen moottoripyörä, joka on suunniteltu maastokäyttöön. Aja T-02:llä puistoissa ja merkityillä moottoroiduilla poluilla, jotka sallivat sähkömoottoripyörien, tai yksityisellä maalla luvalla. Tarkista paikalliset säännöt ennen kuin käytät yleisiä teitä, pyöräteitä tai yhteisiä polkuja.",
       "faq_t02_2_question": "Miksi valita Panquire T-02 vaihtoehtojen sijaan?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
       "faq_t02_3_question": "Sopiiko T-02 aikuisille?",
       "faq_t02_3_answer_html": "T-02 sopii teini-ikäisille, joilla on aiempaa kokemusta moottoripyörällä ajamisesta. Huippunopeutensa 100 km/h (62 mph) ja huipputehonsa 13,000 W vuoksi se on kuitenkin suunniteltu ensisijaisesti aikuisen kokoisille kuljettajille. Testiemme mukaan T-02 kantaa enintään 150 kg (331 lb) painavan kuljettajan ja sopii parhaiten yli 160 cm (5'3\") pitkille kuljettajille. Vähintään 16-vuotiaat kokeneet kuljettajat, jotka täyttävät nämä ehdot, voivat ajaa mukavasti ja luottavaisin mielin, kun he noudattavat asianmukaisia turvallisuusohjeita.",
       "faq_t02_4_question": "Mikä on kantama yhdellä latauksella?",
@@ -312,9 +312,9 @@
       "faq_t02_5_question": "Minkä takuun saan?",
       "faq_t02_5_answer_html": "Panquire:n <a href=\"{{ terms_url }}\">Yhden vuoden rajoitettu takuu</a> kattaa moottorin, akun ja ohjaimen toimituspäivästä alkaen. Myös lakisääteiset kuluttajaoikeutesi ovat voimassa.",
       "faq_t02_6_question": "Kuinka nopeasti se lähetetään?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Toimituspolitiikka</a> for eligibility and timing.",
       "faq_t02_7_question": "Entä jos tarvitsen apua tai palvelua?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
+      "faq_t02_7_answer_html": "Lähetä sähköpostia <a href=\"mailto:support@panquire.com\">support@panquire.com</a> tai käytä <a href=\"{{ contact_url }}\">Ota yhteyttä</a> -sivuamme. Jos olet jo tilannut, liitä mukaan tilausnumerosi ja lyhyt kuvaus ongelmasta. Takuuvaatimuksen yhteydessä liitä mukaan ostokuitti, jotta voimme tarkistaa vaatimuksesi ja selittää seuraavat vaiheet."
     }
   },
   "blocks": {

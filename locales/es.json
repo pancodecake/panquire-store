@@ -333,7 +333,7 @@
       "faq_t02_1_question": "¿Qué es una moto de cross eléctrica y dónde puedes montar una?",
       "faq_t02_1_answer_html": "Una moto de cross eléctrica es una motocicleta que funciona con baterías diseñada para uso todoterreno. Viaje el T-02 en los parques y en senderos motorizados designados que permitan motocicletas eléctricas o en terrenos privados con permiso. Verifique las reglas locales antes de usar vías públicas, carriles para bicicletas o caminos compartidos.",
       "faq_t02_2_question": "¿Por qué elegir el Panquire T-02 sobre las alternativas?",
-      "faq_t02_2_answer_html": "El T-02 combina 13 kW de potencia máxima del motor, una batería extraíble 72V y un amortiguador trasero ajustable al precio de su vehículo. Si está considerando el Sur-Ron Ultra Bee, 79Bike Falcon Pro o Qronge X7 Spark, compare las configuraciones exactas, las capacidades de la batería y los precios de compra en ",
+      "faq_t02_2_answer_html": "El T-02 combina 13 kW de potencia máxima del motor, una batería extraíble 72V y un amortiguador trasero ajustable al precio de su vehículo. Si está considerando el Sur-Ron Ultra Bee, 79Bike Falcon Pro o Qronge X7 Spark, compare las configuraciones exactas, las capacidades de la batería y los precios de compra en <a href=\"{{ compare_url }}\">Panquire vs competidores</a>.",
       "faq_t02_3_question": "¿El T-02 es adecuado para adultos?",
       "faq_t02_3_answer_html": "Si bien el T-02 es adecuado para adolescentes con experiencia previa en motocicleta, está diseñado principalmente para conductores de tamaño adulto debido a su velocidad máxima de 100 km/h ( 62 mph ) y potencia máxima de 13,000 W. Nuestras pruebas han confirmado que el T-02 puede soportar a los ciclistas que pesan hasta 150 kg ( 331 lb ) y es ideal para ciclistas más altos que 160 cm ( 5 ' 3 \"). Por lo tanto, podemos decir con confianza que los ciclistas experimentados de 16 y superiores que cumplan estos requisitos pueden montar el T-02 de forma cómoda y con confianza, con las precauciones de seguridad adecuadas.",
       "faq_t02_4_question": "¿Cuál es el rango con una sola carga?",
@@ -341,9 +341,9 @@
       "faq_t02_5_question": "¿Qué garantía obtengo?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Garantía limitada de un año</a> Cubre el motor, la batería y el controlador desde la fecha de entrega. También se aplican sus derechos legales al consumidor.",
       "faq_t02_6_question": "¿Qué tan rápido se enviará?",
-      "faq_t02_6_answer_html": "Nuestro objetivo es enviar pedidos en stock dentro de los tres días hábiles posteriores a la confirmación del pago y los cheques requeridos. Si realiza un pedido anticipado, verá el cronograma aplicable antes de pagar. La entrega tarda hasta 30 días calendario desde la confirmación del pedido en los Estados Unidos, Canadá, México y Europa, y hasta 35 días calendario en otros lugares. ver el ",
+      "faq_t02_6_answer_html": "Nuestro objetivo es enviar pedidos en stock dentro de los tres días hábiles posteriores a la confirmación del pago y los cheques requeridos. Si realiza un pedido anticipado, verá el cronograma aplicable antes de pagar. La entrega tarda hasta 30 días calendario desde la confirmación del pedido en los Estados Unidos, Canadá, México y Europa, y hasta 35 días calendario en otros lugares. ver el <a href=\"{{ shipping_url }}\">Política de envío</a>.",
       "faq_t02_7_question": "¿Qué pasa si necesito ayuda o servicio?",
-      "faq_t02_7_answer_html": "Correo electrónico <a href=\"mailto:support@panquire.com\">support@panquire.com</a> o "
+      "faq_t02_7_answer_html": "Correo electrónico <a href=\"mailto:support@panquire.com\">support@panquire.com</a> o use nuestro <a href=\"{{ contact_url }}\">Contáctenos</a> página Si ya ha pedido, incluya su número de pedido y una breve descripción del problema. Para un reclamo de garantía, incluya su comprobante de compra para que podamos revisar su reclamo y explicar los siguientes pasos."
     }
   },
   "blocks": {

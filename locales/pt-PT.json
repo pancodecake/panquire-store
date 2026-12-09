@@ -304,7 +304,7 @@
       "faq_t02_1_question": "O que é uma moto elétrica todo-o-terreno e onde se pode andar nela?",
       "faq_t02_1_answer_html": "Uma moto elétrica todo-o-terreno é uma moto movida a bateria concebida para utilização fora de estrada. Ande no T-02 em parques e trilhos motorizados designados que permitem motos elétricas ou em terrenos privados com permissão. Verifique as regras locais antes de utilizar vias públicas, ciclovias ou caminhos partilhados.",
       "faq_t02_2_question": "Porquê escolher o Panquire T-02 em vez de alternativas?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
       "faq_t02_3_question": "O T-02 é adequado para adultos?",
       "faq_t02_3_answer_html": "Embora o T-02 seja adequado para adolescentes com experiência anterior na condução de motos, foi concebido principalmente para condutores adultos devido à sua velocidade máxima de 100 km/h (62 mph) e potência máxima de 13,000 W. Os nossos testes confirmaram que o T-02 pode suportar ciclistas com peso até 150 kg (331 lb) e é ideal para ciclistas mais altos que o 160 cm (5'3\"). Assim, podemos dizer com segurança que os ciclistas experientes com idade igual ou superior a 16 que cumpram estes requisitos podem conduzir o T-02 com conforto e confiança, com as devidas precauções de segurança.",
       "faq_t02_4_question": "Qual é o alcance com uma única carga?",
@@ -312,9 +312,9 @@
       "faq_t02_5_question": "Que garantia recebo?",
       "faq_t02_5_answer_html": "A <a href=\"{{ terms_url }}\">garantia limitada de um ano</a> da Panquire abrange o motor, a bateria e o controlador a partir da data de entrega. Aplicam-se também os seus direitos legais enquanto consumidor.",
       "faq_t02_6_question": "Quão rápido será enviado?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Política de Envio</a> for eligibility and timing.",
       "faq_t02_7_question": "E se precisar de ajuda ou de serviço?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
+      "faq_t02_7_answer_html": "Envie um e-mail para <a href=\"mailto:support@panquire.com\">support@panquire.com</a> ou utilize a nossa página <a href=\"{{ contact_url }}\">Contacte-nos</a>. Se já fez o pedido, inclua o número do seu pedido e uma breve descrição do problema. Para uma reclamação ao abrigo da garantia, inclua o seu comprovativo de compra para que possamos analisar a sua reclamação e explicar os próximos passos."
     }
   },
   "blocks": {

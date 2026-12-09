@@ -333,7 +333,7 @@
       "faq_t02_1_question": "Vad är en elektrisk smutscykel, och var kan man köra en?",
       "faq_t02_1_answer_html": "En elektrisk smutscykel är en batteridriven motorcykel designad för terrängbruk. Åk T-02 vid parker och på utsedda motoriserade stigar som tillåter elektriska motorcyklar, eller på privat mark med tillstånd. Kontrollera lokala regler innan du använder allmänna vägar, cykelbanor eller delade stigar.",
       "faq_t02_2_question": "Varför välja Panquire T-02 framför alternativ?",
-      "faq_t02_2_answer_html": "T-02 kombinerar 13 kW toppmotorkraft, ett avtagbart 72V-batteri och en justerbar bakre stötdämpare till det angivna fordonspriset. Om du överväger Sur-Ron Ultra Bee, 79Bike Falcon Pro eller Qronge X7 Spark, jämför de exakta konfigurationerna, batterikapaciteten och inköpspriserna i ",
+      "faq_t02_2_answer_html": "T-02 kombinerar 13 kW toppmotorkraft, ett avtagbart 72V-batteri och en justerbar bakre stötdämpare till det angivna fordonspriset. Om du överväger Sur-Ron Ultra Bee, 79Bike Falcon Pro eller Qronge X7 Spark, jämför de exakta konfigurationerna, batterikapaciteten och inköpspriserna i <a href=\"{{ compare_url }}\">Panquire vs konkurrenter</a>.",
       "faq_t02_3_question": "Är T-02 lämplig för vuxna?",
       "faq_t02_3_answer_html": "Även om T-02 är lämplig för tonåringar med tidigare erfarenhet av motorcykelkörning, är den främst designad för ryttare i vuxenstorlek på grund av dess topphastighet på 100 km/h (62 mph) och toppeffekt på 13,000 W. Testning har bekräftat att T-02 kan stödja ryttare som väger upp till 150 kg ( 331 lb ) och är idealisk för ryttare längre än 160 cm ( 5 ' 3 \"). Därför kan vi med säkerhet säga att erfarna ryttare i åldern 16 och högre som uppfyller dessa krav kan åka T-02 bekvämt och säkert, med lämpliga säkerhetsåtgärder.",
       "faq_t02_4_question": "Vad är intervallet på en enda laddning?",
@@ -341,9 +341,9 @@
       "faq_t02_5_question": "Vilken garanti får jag?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Ett års begränsad garanti</a> Täcker motor, batteri och styrenhet från leveransdatum. Dina lagstadgade konsumenträttigheter gäller också.",
       "faq_t02_6_question": "Hur snabbt kommer den att skickas?",
-      "faq_t02_6_answer_html": "Vi strävar efter att skicka beställningar i lager inom tre arbetsdagar efter betalningsbekräftelse och eventuella nödvändiga kontroller. Om du förbeställer ser du det tillämpliga schemat innan du betalar. Leverans tar upp till 30 kalenderdagar från orderbekräftelse i USA, Kanada, Mexiko och Europa, och upp till 35 kalenderdagar någon annanstans. Se ",
+      "faq_t02_6_answer_html": "Vi strävar efter att skicka beställningar i lager inom tre arbetsdagar efter betalningsbekräftelse och eventuella nödvändiga kontroller. Om du förbeställer ser du det tillämpliga schemat innan du betalar. Leverans tar upp till 30 kalenderdagar från orderbekräftelse i USA, Kanada, Mexiko och Europa, och upp till 35 kalenderdagar någon annanstans. Se <a href=\"{{ shipping_url }}\">sjöfartspolicy</a>.",
       "faq_t02_7_question": "Vad händer om jag behöver hjälp eller service?",
-      "faq_t02_7_answer_html": "e-post <a href=\"mailto:support@panquire.com\">support@panquire.com</a> eller "
+      "faq_t02_7_answer_html": "e-post <a href=\"mailto:support@panquire.com\">support@panquire.com</a> eller använd vår <a href=\"{{ contact_url }}\">Kontakta oss</a> Sida. Om du redan har beställt, inkludera ditt ordernummer och en kort beskrivning av problemet. För ett garantianspråk, inkludera ditt köpbevis så att vi kan granska ditt anspråk och förklara nästa steg."
     }
   },
   "blocks": {

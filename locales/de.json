@@ -333,7 +333,7 @@
       "faq_t02_1_question": "Was ist ein elektrisches Dirtbike und wo kann man eines fahren?",
       "faq_t02_1_answer_html": "Ein elektrisches Dirtbike ist ein batteriebetriebenes Motorrad, das für den Geländeeinsatz konzipiert ist. Fahren Sie mit der T-02 in Parks und auf ausgewiesenen motorisierten Wegen, die elektrische Motorräder zulassen, oder auf privatem Land mit Erlaubnis. Überprüfen Sie die lokalen Regeln, bevor Sie öffentliche Straßen, Radwege oder gemeinsame Wege nutzen.",
       "faq_t02_2_question": "Warum wählen Sie die Panquire T-02 über Alternativen?",
-      "faq_t02_2_answer_html": "Der T-02 kombiniert 13 kW Spitzenleistung des Motors, eine abnehmbare 72V-Batterie und einen einstellbaren hinteren Stoßdämpfer zum aufgeführten Fahrzeugpreis. Wenn Sie den Sur-Ron Ultra Bee, 79Bike Falcon Pro oder Qronge X7 Spark in Betracht ziehen, vergleichen Sie die genauen Konfigurationen, Akkukapazitäten und Kaufpreise in ",
+      "faq_t02_2_answer_html": "Der T-02 kombiniert 13 kW Spitzenleistung des Motors, eine abnehmbare 72V-Batterie und einen einstellbaren hinteren Stoßdämpfer zum aufgeführten Fahrzeugpreis. Wenn Sie den Sur-Ron Ultra Bee, 79Bike Falcon Pro oder Qronge X7 Spark in Betracht ziehen, vergleichen Sie die genauen Konfigurationen, Akkukapazitäten und Kaufpreise in <a href=\"{{ compare_url }}\">Panquire gegen Konkurrenten</a>.",
       "faq_t02_3_question": "Ist das T-02 für Erwachsene geeignet?",
       "faq_t02_3_answer_html": "Während die T-02 ist für Jugendliche mit vorheriger Motorraderfahrung geeignet, es ist in erster Linie für Fahrer in Erwachsenengröße aufgrund seiner Höchstgeschwindigkeit geeignet 100 km/h (62 mph) und Spitzenleistung von 13,000 W. Unsere Tests haben bestätigt, dass die T-02 kann Fahrer unterstützen, die bis 150 kg (331 lb) und ist ideal für Reiter größer als 160 cm (5'3\"). Deshalb können wir zuversichtlich sagen, dass erfahrene Fahrer im Alter sind 16 und darüber, wer diese Anforderungen erfüllt, kann die T-02 Bequem und sicher mit entsprechenden Sicherheitsvorkehrungen.",
       "faq_t02_4_question": "Was ist der Bereich mit einer einzigen Ladung?",
@@ -341,9 +341,9 @@
       "faq_t02_5_question": "Welche Garantie bekomme ich?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Einjährige beschränkte Garantie</a> Deckt den Motor, die Batterie und den Controller ab dem Datum der Lieferung ab. Es gelten auch Ihre gesetzlichen Verbraucherrechte.",
       "faq_t02_6_question": "Wie schnell wird es versandt?",
-      "faq_t02_6_answer_html": "Wir möchten Lagerbestellungen innerhalb von drei Werktagen nach Zahlungsbestätigung und erforderlichen Schecks versenden. Wenn Sie vorbestellen, sehen Sie den entsprechenden Zeitplan, bevor Sie bezahlen. Die Lieferung dauert bis zu 30 Kalendertage ab Auftragsbestätigung in den USA, Kanada, Mexiko und Europa und bis zu 35 Kalendertage an anderer Stelle. siehe die ",
+      "faq_t02_6_answer_html": "Wir möchten Lagerbestellungen innerhalb von drei Werktagen nach Zahlungsbestätigung und erforderlichen Schecks versenden. Wenn Sie vorbestellen, sehen Sie den entsprechenden Zeitplan, bevor Sie bezahlen. Die Lieferung dauert bis zu 30 Kalendertage ab Auftragsbestätigung in den USA, Kanada, Mexiko und Europa und bis zu 35 Kalendertage an anderer Stelle. siehe die <a href=\"{{ shipping_url }}\">Versandpolitik</a>.",
       "faq_t02_7_question": "Was ist, wenn ich Hilfe oder Service brauche?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> oder "
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> oder benutze unsere <a href=\"{{ contact_url }}\">Kontaktiere uns</a> Seite Wenn Sie bereits bestellt haben, geben Sie Ihre Bestellnummer und eine kurze Beschreibung des Problems an. Fügen Sie für einen Garantieanspruch Ihren Kaufnachweis bei, damit wir Ihren Anspruch überprüfen und die nächsten Schritte erläutern können."
     }
   },
   "blocks": {

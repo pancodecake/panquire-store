@@ -304,7 +304,7 @@
       "faq_t02_1_question": "什麼是電動越野摩托車？在哪裡可以騎它？",
       "faq_t02_1_answer_html": "電動越野摩托車是一種專為越野使用而設計的電池供電摩托車。在公園和允許電動摩托車通行的指定機動步道上或在獲得許可的私人土地上騎乘 T-02。在使用公共道路、自行車道或共享路徑之前，請先查看當地規則。",
       "faq_t02_2_question": "為什麼選擇 Panquire T-02 而不是替代品？",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
       "faq_t02_3_question": "T-02適合成人嗎？",
       "faq_t02_3_answer_html": "T-02 適合曾騎乘摩托車的青少年。由於最高時速為 100 km/h (62 mph)，峰值功率為 13,000 W，因此主要為成人體型的騎士設計。經測試，T-02 可承載體重最高 150 kg (331 lb) 的騎士，最適合身高超過 160 cm (5'3\") 的騎士。符合上述條件且年滿 16 歲的經驗騎士，在採取適當安全措施後，可以舒適且安心地騎乘 T-02。",
       "faq_t02_4_question": "一次充電的續航里程是多少？",
@@ -312,9 +312,9 @@
       "faq_t02_5_question": "我可以獲得什麼保固？",
       "faq_t02_5_answer_html": "Panquire 的<a href=\"{{ terms_url }}\">一年有限保固</a>自交貨日起涵蓋馬達、電池及控制器。您依法享有的消費者權利同樣適用。",
       "faq_t02_6_question": "出貨速度有多快？",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">運輸政策</a> for eligibility and timing.",
       "faq_t02_7_question": "如果我需要幫助或服務怎麼辦？",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
+      "faq_t02_7_answer_html": "發送電子郵件至 <a href=\"mailto:support@panquire.com\">support@panquire.com</a> 或使用我們的 <a href=\"{{ contact_url }}\">聯絡我們</a> 頁面。如果您已經訂購，請附上您的訂單號碼和問題的簡短描述。對於保固索賠，請附上您的購買證明，以便我們審查您的索賠並解釋後續步驟。"
     }
   },
   "blocks": {

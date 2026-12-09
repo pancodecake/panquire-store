@@ -333,7 +333,7 @@
       "faq_t02_1_question": "O que é uma bicicleta elétrica e onde você pode andar de bicicleta?",
       "faq_t02_1_answer_html": "Uma bicicleta elétrica suja é uma moto a bateria projetada para uso off-road. Passeie pelo T-02 em parques e em trilhas motorizadas designadas que permitem motocicletas elétricas ou em terrenos privados com permissão. Verifique as regras locais antes de usar vias públicas, ciclovias ou caminhos compartilhados.",
       "faq_t02_2_question": "Por que escolher o Panquire T-02 em vez de alternativas?",
-      "faq_t02_2_answer_html": "O T-02 combina 13 kW de potência máxima do motor, uma bateria removível de 72V e um choque traseiro ajustável ao preço de seu veículo listado. Se você está considerando o Sur-Ron Ultra Bee, o Falcon Pro ou Qronge X7 Spark, compare as configurações exatas, capacidades da bateria e preços de compra em ",
+      "faq_t02_2_answer_html": "O T-02 combina 13 kW de potência máxima do motor, uma bateria removível de 72V e um choque traseiro ajustável ao preço de seu veículo listado. Se você está considerando o Sur-Ron Ultra Bee, o Falcon Pro ou Qronge X7 Spark, compare as configurações exatas, capacidades da bateria e preços de compra em <a href=\"{{ compare_url }}\">Panquire vs concorrentes</a>.",
       "faq_t02_3_question": "O T-02 é adequado para adultos?",
       "faq_t02_3_answer_html": "Embora o T-02 seja adequado para adolescentes com experiência anterior em motocicleta, ele foi projetado principalmente para pilotos de tamanho adulto devido à sua velocidade máxima de 100 km/h ( 62 mph ) e potência máxima de 13,000 W. Os testes confirmaram que o T-02 pode suportar pilotos com peso até 150 kg ( 331 lb ) e é ideal para pilotos maiores que 160 cm ( 5 ' 3 \"). Portanto, podemos dizer com confiança que pilotos experientes com idade 16 e acima que atendem a esses requisitos podem montar o T-02 com conforto e confiança, com as devidas precauções de segurança.",
       "faq_t02_4_question": "Qual é o alcance de uma única carga?",
@@ -341,9 +341,9 @@
       "faq_t02_5_question": "qual garantia eu recebo?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Garantia limitada de um ano</a> Abrange o motor, a bateria e o controlador a partir da data de entrega. Seus direitos legais ao consumidor também se aplicam.",
       "faq_t02_6_question": "Com que rapidez ele será enviado?",
-      "faq_t02_6_answer_html": "Nosso objetivo é despachar pedidos em estoque dentro de três dias úteis após a confirmação do pagamento e quaisquer verificações exigidas. Se você fizer a pré-encomenda, verá a programação aplicável antes de pagar. A entrega demora até 30 dias a partir da confirmação do pedido nos Estados Unidos, Canadá, México e Europa, e até 35 dias de calendário em outros lugares. veja o ",
+      "faq_t02_6_answer_html": "Nosso objetivo é despachar pedidos em estoque dentro de três dias úteis após a confirmação do pagamento e quaisquer verificações exigidas. Se você fizer a pré-encomenda, verá a programação aplicável antes de pagar. A entrega demora até 30 dias a partir da confirmação do pedido nos Estados Unidos, Canadá, México e Europa, e até 35 dias de calendário em outros lugares. veja o <a href=\"{{ shipping_url }}\">Política de envio</a>.",
       "faq_t02_7_question": "E se eu precisar de ajuda ou serviço?",
-      "faq_t02_7_answer_html": "O email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> ou "
+      "faq_t02_7_answer_html": "O email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> Ou use nosso <a href=\"{{ contact_url }}\">Nos contate</a> página. Se você já fez o pedido, inclua o número do seu pedido e uma breve descrição do problema. Para uma reivindicação de garantia, inclua seu comprovante de compra para que possamos revisar sua reivindicação e explicar as próximas etapas."
     }
   },
   "blocks": {

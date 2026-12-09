@@ -304,7 +304,7 @@
       "faq_t02_1_question": "Hva er en elektrisk terrengmotorsykkel, og hvor kan du sykle på en?",
       "faq_t02_1_answer_html": "En elektrisk terrengmotorsykkel er en batteridrevet motorsykkel designet for terrengbruk. Kjør T-02 i parker og på utpekte motoriserte stier som tillater elektriske motorsykler, eller på privat land med tillatelse. Sjekk lokale regler før du bruker offentlige veier, sykkelfelt eller felles stier.",
       "faq_t02_2_question": "Hvorfor velge Panquire T-02 fremfor alternativer?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
       "faq_t02_3_question": "Er T-02 egnet for voksne?",
       "faq_t02_3_answer_html": "T-02 passer for tenåringer som har erfaring med å kjøre motorsykkel. Med en toppfart på 100 km/h (62 mph) og en toppeffekt på 13,000 W er den likevel først og fremst laget for førere på størrelse med en voksen. Testene våre bekrefter at T-02 tåler førere på opptil 150 kg (331 lb) og passer best for førere over 160 cm (5'3\"). Erfarne førere fra 16 år som oppfyller disse kravene, kan derfor kjøre komfortabelt og med god kontroll når de tar egnede sikkerhetsforholdsregler.",
       "faq_t02_4_question": "Hva er rekkevidden på en enkelt lading?",
@@ -312,9 +312,9 @@
       "faq_t02_5_question": "Hvilken garanti får jeg?",
       "faq_t02_5_answer_html": "Panquires <a href=\"{{ terms_url }}\">one-års begrensede garanti</a> dekker motoren, batteriet og kontrolleren fra leveringsdatoen. Dine lovfestede forbrukerrettigheter gjelder også.",
       "faq_t02_6_question": "Hvor raskt vil den sendes?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Fraktpolicy</a> for eligibility and timing.",
       "faq_t02_7_question": "Hva om jeg trenger hjelp eller service?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
+      "faq_t02_7_answer_html": "Send e-post til <a href=\"mailto:support@panquire.com\">support@panquire.com</a> eller bruk siden vår <a href=\"{{ contact_url }}\">Kontakt oss</a>. Hvis du allerede har bestilt, ta med bestillingsnummeret ditt og en kort beskrivelse av problemet. For et garantikrav, ta med kjøpsbeviset ditt, slik at vi kan vurdere kravet ditt og forklare de neste trinnene."
     }
   },
   "blocks": {

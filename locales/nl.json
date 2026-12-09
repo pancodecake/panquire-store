@@ -444,7 +444,7 @@
       "faq_t02_1_question": "Wat is een elektrische crossmotor en waar kun je er op rijden?",
       "faq_t02_1_answer_html": "Een elektrische crossmotor is een op batterijen werkende motorfiets die is ontworpen voor off-road gebruik. Berijd de T-02 in parken en op aangewezen gemotoriseerde paden die elektrische motorfietsen toestaan, of op privéland met toestemming. Controleer de lokale regels voordat u openbare wegen, fietspaden of gedeelde paden gebruikt.",
       "faq_t02_2_question": "Waarom kiezen voor de Panquire T-02 boven alternatieven?",
-      "faq_t02_2_answer_html": "De T-02 combineert 13 kW piekmotorvermogen, een verwijderbare 72V batterij en een instelbare achterschok tegen de vermelde prijs van het voertuig. Als u de Sur-Ron Ultra Bee, 79Bike Falcon Pro of Qronge X7 Spark overweegt, vergelijk dan de exacte configuraties, batterijcapaciteiten en aankoopprijzen in ",
+      "faq_t02_2_answer_html": "De T-02 combineert 13 kW piekmotorvermogen, een verwijderbare 72V batterij en een instelbare achterschok tegen de vermelde prijs van het voertuig. Als u de Sur-Ron Ultra Bee, 79Bike Falcon Pro of Qronge X7 Spark overweegt, vergelijk dan de exacte configuraties, batterijcapaciteiten en aankoopprijzen in <a href=\"{{ compare_url }}\">Panquire VS concurrenten</a>.",
       "faq_t02_3_question": "Is de T-02 geschikt voor volwassenen?",
       "faq_t02_3_answer_html": "terwijl de T-02 is geschikt voor tieners met eerdere motorrijervaring, het is voornamelijk ontworpen voor rijders ter grootte van een volwassene vanwege de topsnelheid van 100 km/h (62 mph) en piekvermogen van 13,000 W. Onze tests hebben bevestigd dat de T-02 kan ruiters ondersteunen die tot 150 kg (331 lb) en is ideaal voor rijders groter dan 160 cm (5'3\") Daarom kunnen we vol vertrouwen zeggen dat ervaren ruiters ouder worden 16 en hoger die aan deze vereisten voldoen, kunnen op de T-02 Comfortabel en zelfverzekerd, met passende veiligheidsmaatregelen.",
       "faq_t02_4_question": "Wat is het bereik op een enkele lading?",
@@ -452,9 +452,9 @@
       "faq_t02_5_question": "Welke garantie krijg ik?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Een jaar beperkte garantie</a> Dekt de motor, batterij en controller vanaf de datum van levering. Uw wettelijke consumentenrechten zijn ook van toepassing.",
       "faq_t02_6_question": "Hoe snel wordt het verzonden?",
-      "faq_t02_6_answer_html": "We streven ernaar om bestellingen op voorraad binnen drie werkdagen na betalingsbevestiging en eventuele vereiste cheques te verzenden. Als u pre-ordert, ziet u het toepasselijke schema voordat u betaalt. Levering duurt tot 30 Kalenderdagen vanaf de orderbevestiging in de Verenigde Staten, Canada, Mexico en Europa, en tot 35 kalenderdagen elders. zie de ",
+      "faq_t02_6_answer_html": "We streven ernaar om bestellingen op voorraad binnen drie werkdagen na betalingsbevestiging en eventuele vereiste cheques te verzenden. Als u pre-ordert, ziet u het toepasselijke schema voordat u betaalt. Levering duurt tot 30 Kalenderdagen vanaf de orderbevestiging in de Verenigde Staten, Canada, Mexico en Europa, en tot 35 kalenderdagen elders. zie de <a href=\"{{ shipping_url }}\">Verzendbeleid</a>.",
       "faq_t02_7_question": "Wat als ik hulp of service nodig heb?",
-      "faq_t02_7_answer_html": "email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> of "
+      "faq_t02_7_answer_html": "email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> of gebruik onze <a href=\"{{ contact_url }}\">Neem contact op</a> pagina. Als je al hebt besteld, voeg dan je bestelnummer en een korte beschrijving van het probleem toe. Voeg voor een garantieclaim uw aankoopbewijs toe, zodat we uw claim kunnen bekijken en de volgende stappen kunnen uitleggen."
     }
   },
   "blocks": {

@@ -304,7 +304,7 @@
       "faq_t02_1_question": "Co je to elektrický terénní motocykl a kde na něm můžete jezdit?",
       "faq_t02_1_answer_html": "Elektrický dirt bike je bateriový motocykl určený pro použití v terénu. Jezděte na T-02 v parcích a na vyhrazených motorizovaných stezkách, které umožňují používání elektrických motocyklů, nebo na soukromém pozemku s povolením. Před použitím veřejných komunikací, cyklostezek nebo sdílených cest si ověřte místní pravidla.",
       "faq_t02_2_question": "Proč zvolit Panquire T-02 před alternativami?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
       "faq_t02_3_question": "Je T-02 vhodný pro dospělé?",
       "faq_t02_3_answer_html": "Model T-02 mohou používat i dospívající s předchozí zkušeností s jízdou na motocyklu. Vzhledem k maximální rychlosti 100 km/h (62 mph) a špičkovému výkonu 13,000 W je však určen především pro jezdce dospělé postavy. Naše testy potvrdily, že T-02 unese jezdce do 150 kg (331 lb) a je ideální pro jezdce vyšší než 160 cm (5'3\"). Zkušení jezdci od 16 let, kteří tyto podmínky splňují, tak mohou jezdit pohodlně a s jistotou, pokud dodržují odpovídající bezpečnostní opatření.",
       "faq_t02_4_question": "Jaký je dojezd na jedno nabití?",
@@ -312,9 +312,9 @@
       "faq_t02_5_question": "Jakou dostanu záruku?",
       "faq_t02_5_answer_html": "<a href=\"{{ terms_url }}\">Omezená jednoletá záruka</a> Panquire se vztahuje na motor, baterii a řídicí jednotku a platí od data dodání. Nadále platí i vaše zákonná práva spotřebitele.",
       "faq_t02_6_question": "Jak rychle to bude odesláno?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Zásady dopravy</a> for eligibility and timing.",
       "faq_t02_7_question": "Co když potřebuji pomoc nebo servis?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
+      "faq_t02_7_answer_html": "E-mail <a href=\"mailto:support@panquire.com\">support@panquire.com</a> nebo použijte naši stránku <a href=\"{{ contact_url }}\">Kontaktujte nás</a>. Pokud jste si již objednali, uveďte číslo objednávky a krátký popis problému. Pro uplatnění záruky přiložte doklad o nákupu, abychom mohli vaši reklamaci zkontrolovat a vysvětlit vám další kroky."
     }
   },
   "blocks": {

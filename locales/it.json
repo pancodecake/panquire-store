@@ -333,7 +333,7 @@
       "faq_t02_1_question": "Cos'è una bici da cross elettrica e dove puoi guidarne una?",
       "faq_t02_1_answer_html": "Una Dirt Bike elettrica è una moto a batteria progettata per l'uso fuoristrada. Percorri il T-02 nei parchi e su percorsi motorizzati designati che consentono motociclette elettriche o su terreno privato con il permesso. Controlla le regole locali prima di utilizzare strade pubbliche, piste ciclabili o percorsi condivisi.",
       "faq_t02_2_question": "Perché scegliere le alternative Panquire T-02?",
-      "faq_t02_2_answer_html": "Il T-02 combina 13 kW di picco del motore, una batteria rimovibile 72V e un ammortizzatore posteriore regolabile al prezzo del veicolo indicato. Se stai considerando Sur-Ron Ultra Bee, 79Bike Falcon Pro o Qronge X7 Spark, confronta le configurazioni esatte, le capacità della batteria e i prezzi di acquisto in ",
+      "faq_t02_2_answer_html": "Il T-02 combina 13 kW di picco del motore, una batteria rimovibile 72V e un ammortizzatore posteriore regolabile al prezzo del veicolo indicato. Se stai considerando Sur-Ron Ultra Bee, 79Bike Falcon Pro o Qronge X7 Spark, confronta le configurazioni esatte, le capacità della batteria e i prezzi di acquisto in <a href=\"{{ compare_url }}\">Panquire vs concorrenti</a>.",
       "faq_t02_3_question": "Il T-02 è adatto per gli adulti?",
       "faq_t02_3_answer_html": "Sebbene il T-02 sia adatto per adolescenti con una precedente esperienza di guida in moto, è progettato principalmente per i ciclisti di dimensioni adulti grazie alla sua velocità massima di 100 km/h (62 mph) e potenza di picco di 13,000 W. Il nostro test ha confermato che il T-02 può supportare i motociclisti che pesano fino a 150 kg (331 lb) ed è ideale per i ciclisti più alti di 160 cm (5 ' 3 \"). Pertanto, possiamo affermare con sicurezza che i motociclisti esperti di età 16 e oltre che soddisfano questi requisiti possono cavalcare il T-02 in modo confortevole e sicuro, con adeguate precauzioni di sicurezza.",
       "faq_t02_4_question": "Qual è l'intervallo con una singola carica?",
@@ -341,9 +341,9 @@
       "faq_t02_5_question": "Che garanzia ricevo?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Garanzia limitata di un anno</a> Copre il motore, la batteria e il controller dalla data di consegna. Si applicano anche i tuoi diritti legali per i consumatori.",
       "faq_t02_6_question": "Quanto velocemente spedirà?",
-      "faq_t02_6_answer_html": "Miriamo a inviare ordini in stock entro tre giorni lavorativi dalla conferma del pagamento e da eventuali assegni richiesti. Se prenoti, vedrai la pianificazione applicabile prima di pagare. La consegna richiede fino a 30 giorni di calendario dalla conferma dell'ordine negli Stati Uniti, Canada, Messico ed Europa e fino a 35 giorni di calendario altrove. Vedi il ",
+      "faq_t02_6_answer_html": "Miriamo a inviare ordini in stock entro tre giorni lavorativi dalla conferma del pagamento e da eventuali assegni richiesti. Se prenoti, vedrai la pianificazione applicabile prima di pagare. La consegna richiede fino a 30 giorni di calendario dalla conferma dell'ordine negli Stati Uniti, Canada, Messico ed Europa e fino a 35 giorni di calendario altrove. Vedi il <a href=\"{{ shipping_url }}\">Politica di spedizione</a>.",
       "faq_t02_7_question": "E se ho bisogno di aiuto o servizio?",
-      "faq_t02_7_answer_html": "Posta elettronica <a href=\"mailto:support@panquire.com\">support@panquire.com</a> o "
+      "faq_t02_7_answer_html": "Posta elettronica <a href=\"mailto:support@panquire.com\">support@panquire.com</a> o usa il nostro <a href=\"{{ contact_url }}\">Contattaci</a> pagina. Se hai già ordinato, includi il numero dell'ordine e una breve descrizione del problema. Per un reclamo in garanzia, includi la tua prova di acquisto in modo che possiamo rivedere la tua richiesta e spiegare i passaggi successivi."
     }
   },
   "blocks": {
