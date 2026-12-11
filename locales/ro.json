@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "Model",
+    "type": "Tip",
+    "color": "Culoare",
+    "frame_material": "Materialul cadrului",
+    "warranty": "Garanție",
+    "after_sales_service": "Servicii post-vânzare",
+    "packaging": "Ambalare",
+    "package_contents": "Conținutul pachetului",
+    "container_loading": "Încărcarea containerului",
+    "motor": "Motor",
+    "range_eco_mode": "Autonomie în modul Eco",
+    "climbing_ability": "Capacitate de urcare",
+    "drivetrain": "Transmisie",
+    "chain": "Lanț",
+    "power_levels": "Niveluri de putere",
+    "operation": "Comenzi",
+    "configuration": "Configurație",
+    "battery_voltage": "Tensiunea bateriei",
+    "nominal_battery_energy": "Energia nominală a bateriei",
+    "charger": "Încărcător",
+    "charging_time": "Timp de încărcare",
+    "front_rear_suspension": "Suspensie față și spate",
+    "rear_shock": "Amortizor spate",
+    "suspension_rider_weight_range": "Intervalul de greutate al conducătorului pentru suspensie",
+    "brakes": "Frâne",
+    "brake_disc_thickness": "Grosimea discului de frână",
+    "brake_lever": "Manetă de frână",
+    "front_tire": "Anvelopă față",
+    "rear_tire": "Anvelopă spate",
+    "tire_type": "Tipul anvelopei",
+    "brake_pads": "Plăcuțe de frână",
+    "vehicle_dimensions": "Dimensiunile vehiculului",
+    "net_weight": "Greutate netă",
+    "gross_weight": "Greutate brută",
+    "packing_dimensions": "Dimensiunile ambalajului",
+    "overall_length": "Lungime totală",
+    "overall_width": "Lățime totală",
+    "overall_height": "Înălțime totală",
+    "battery_cell_supplier": "Furnizorul celulelor bateriei",
+    "battery_pack_weight": "Greutatea bateriei"
+  },
+  "values": {
+    "electric_dirt_bike": "Motocicletă electrică de teren",
+    "electric_street_bike": "Motocicletă electrică de șosea",
+    "black": "Negru",
+    "aluminum_alloy": "Aliaj de aluminiu",
+    "high_strength_aluminum_alloy": "Aliaj de aluminiu de înaltă rezistență",
+    "1_year_limited_warranty_motor_battery_and_controller": "Garanție limitată de un an pentru motor, baterie și controler",
+    "double_carton": "Cutie dublă de carton",
+    "chain_drive": "Transmisie prin lanț",
+    "less_than_30": "Mai puțin de 30°",
+    "3_level_electronic_adjustment_low_medium_high": "Reglare electronică pe trei niveluri: redus, mediu și ridicat",
+    "3_electronic_power_levels": "Trei niveluri electronice de putere",
+    "removable_lithium_battery_21700_cells": "Baterie cu litiu detașabilă, cu celule 21700",
+    "hydraulic_suspension": "Suspensie hidraulică",
+    "adjustable_compression_rebound_and_preload": "Compresie, revenire și preîncărcare reglabile",
+    "dual_piston_hydraulic_disc_brakes": "Frâne hidraulice pe disc cu două pistoane",
+    "reach_adjustable": "Distanță reglabilă a manetei",
+    "tubed": "Cu cameră",
+    "hydraulic_brake_pads": "Plăcuțe pentru frâne hidraulice",
+    "removable_lithium_ion_battery": "Baterie litiu-ion detașabilă",
+    "hydraulic_disc_brakes": "Frâne hidraulice pe disc",
+    "1_year": "1 an",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motocicletă, baterie detașabilă și încărcător specifice modelului, manual de utilizare",
+    "handlebar_buttons_no_clutch": "Butoane pe ghidon, fără ambreiaj",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Amortizor oleohidraulic cu azot, cu reglarea compresiei, revenirii și preîncărcării"
+  },
+  "recommendations": "S-ar putea să îți placă și",
+  "description": {
+    "t_01": "Motocicletă electrică de teren, ușoară și puternică, cu putere maximă de 9.500 W, cuplu de 270 Nm și baterie de 60 V și 31,2 Ah. Concepută pentru adolescenți și adulți care merg pe trasee off-road.",
+    "t_02": "Motocicletă electrică de teren, ușoară și puternică, cu putere maximă de 13.000 W, cuplu de 270 Nm și baterie de 72 V și 41 Ah. Concepută pentru adolescenți și adulți care merg pe trasee off-road.",
+    "t_03": "Mini motocicletă electrică ușoară, cu putere maximă de 9.500 W, cuplu de 270 Nm și baterie de 60 V și 31,2 Ah. Concepută pentru adolescenți și adulți care circulă pe șosea."
+  },
+  "features": {
+    "battery": {
+      "label": "Baterie",
+      "heading": "Cât de departe poate merge T-02 în modul Eco?",
+      "text": "Un traseu cu o urcare lungă solicită bateria mai mult decât aceeași distanță pe teren plat. În cadrul din aluminiu al T-02, bateria de 72 V și 41 Ah stochează 2.952 Wh de energie. Panquire indică o autonomie de până la 90 km în modul Eco. La planificarea întoarcerii, ține cont de teren, viteză, greutatea conducătorului și condiții. O încărcare completă durează aproximativ patru ore.",
+      "image_alt": "Bateria din cadrul unei Panquire T-02."
+    },
+    "suspension": {
+      "label": "Suspensie spate",
+      "heading": "Cum urmărește amortizorul spate al T-02 terenul",
+      "text": "Când roata din spate trece peste o rădăcină, se ridică și comprimă arcul. Amortizorul controlează viteza de mișcare a suspensiei, ajutând roata să atingă din nou solul înaintea următorului obstacol. Suspensia spate a modelului T-02 poate fi reglată în funcție de greutatea conducătorului și de teren.",
+      "detail": "Amortizor spate reglabil",
+      "image_alt": "Amortizorul și suspensia spate ale unei Panquire T-02."
+    },
+    "controls": {
+      "label": "Comenzi",
+      "heading": "Alegerea nivelului de putere pe T-01 și T-02",
+      "text": "Pentru o porțiune îngustă a traseului, selectează un nivel redus de putere de la ghidon. Ambele motociclete electrice au trei niveluri electronice: redus, mediu și ridicat. Comutatorul stabilește puterea motorului disponibilă prin accelerație. Alege nivelul potrivit terenului și experienței tale. Nu este nevoie să acționezi un ambreiaj.",
+      "detail": "3 niveluri electronice de putere | Comenzi pe ghidon | Fără ambreiaj",
+      "image_alt": "Comenzile de pe ghidon și maneta de frână ale unei Panquire T-02."
+    },
+    "motor": {
+      "label": "Motor",
+      "heading": "Cum antrenează T-01 roata din spate",
+      "text": "Când accelerezi la ieșirea dintr-un viraj, motorul electric al T-01 acționează un pinion. Lanțul transmite mișcarea către roata din spate. Panquire indică o putere maximă de 9,5 kW, disponibilă pentru perioade scurte. Greutatea netă declarată este de 55 kg.",
+      "detail": "Putere maximă de 9,5 kW",
+      "image_alt": "Capacul motorului și transmisia prin lanț ale unei Panquire T-01."
+    },
+    "cockpit": {
+      "label": "Panou de bord",
+      "heading": "Citirea panoului T-01 la punctul de întoarcere",
+      "text": "Când te oprești la o intersecție de trasee, verifică contorul de călătorie și nivelul bateriei pentru a decide când să te întorci. Viteza apare în centrul panoului digital al T-01. Același ecran arată modul de conducere selectat.",
+      "image_alt": "Panoul digital T-01 afișând viteza, nivelul bateriei și distanța parcursă."
+    }
+  }
+},
     "localization": {
       "home_title": "Panquire — Motociclete electrice de teren și de stradă",
       "home_description": "Descoperă motocicletele electrice de teren și mini-motocicletele Panquire. Compară T-01, T-02 și T-03 pentru trasee off-road și drumuri asfaltate.",
