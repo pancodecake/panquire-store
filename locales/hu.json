@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "Modell",
+    "type": "Típus",
+    "color": "Szín",
+    "frame_material": "Váz anyaga",
+    "warranty": "Garancia",
+    "after_sales_service": "Értékesítés utáni szolgáltatás",
+    "packaging": "Csomagolás",
+    "package_contents": "A csomag tartalma",
+    "container_loading": "Konténer rakodása",
+    "motor": "Motor",
+    "range_eco_mode": "Hatótáv Eco módban",
+    "climbing_ability": "Emelkedőmászó képesség",
+    "drivetrain": "Hajtás",
+    "chain": "Lánc",
+    "power_levels": "Teljesítményszintek",
+    "operation": "Kezelés",
+    "configuration": "Konfiguráció",
+    "battery_voltage": "Akkumulátor feszültsége",
+    "nominal_battery_energy": "Akkumulátor névleges energiatartalma",
+    "charger": "Töltő",
+    "charging_time": "Töltési idő",
+    "front_rear_suspension": "Első és hátsó felfüggesztés",
+    "rear_shock": "Hátsó lengéscsillapító",
+    "suspension_rider_weight_range": "A felfüggesztéshez ajánlott vezetői súlytartomány",
+    "brakes": "Fékek",
+    "brake_disc_thickness": "Féktárcsa vastagsága",
+    "brake_lever": "Fékkar",
+    "front_tire": "Első gumiabroncs",
+    "rear_tire": "Hátsó gumiabroncs",
+    "tire_type": "Gumiabroncs típusa",
+    "brake_pads": "Fékbetétek",
+    "vehicle_dimensions": "Jármű méretei",
+    "net_weight": "Nettó tömeg",
+    "gross_weight": "Bruttó tömeg",
+    "packing_dimensions": "Csomagolás méretei",
+    "overall_length": "Teljes hossz",
+    "overall_width": "Teljes szélesség",
+    "overall_height": "Teljes magasság",
+    "battery_cell_supplier": "Akkumulátorcellák beszállítója",
+    "battery_pack_weight": "Akkumulátorcsomag tömege"
+  },
+  "values": {
+    "electric_dirt_bike": "Elektromos terepmotorkerékpár",
+    "electric_street_bike": "Elektromos közúti motorkerékpár",
+    "black": "Fekete",
+    "aluminum_alloy": "Alumíniumötvözet",
+    "high_strength_aluminum_alloy": "Nagy szilárdságú alumíniumötvözet",
+    "1_year_limited_warranty_motor_battery_and_controller": "Egyéves korlátozott garancia a motorra, az akkumulátorra és a vezérlőre",
+    "double_carton": "Dupla kartondoboz",
+    "chain_drive": "Lánchajtás",
+    "less_than_30": "30° alatt",
+    "3_level_electronic_adjustment_low_medium_high": "Három elektronikus beállítási szint: alacsony, közepes és magas",
+    "3_electronic_power_levels": "Három elektronikus teljesítményszint",
+    "removable_lithium_battery_21700_cells": "Kivehető lítiumakkumulátor 21700-as cellákkal",
+    "hydraulic_suspension": "Hidraulikus felfüggesztés",
+    "adjustable_compression_rebound_and_preload": "Állítható összenyomódás, visszaút és előfeszítés",
+    "dual_piston_hydraulic_disc_brakes": "Kétdugattyús hidraulikus tárcsafékek",
+    "reach_adjustable": "Állítható kartávolság",
+    "tubed": "Belső tömlős",
+    "hydraulic_brake_pads": "Hidraulikus fékbetétek",
+    "removable_lithium_ion_battery": "Kivehető lítiumion-akkumulátor",
+    "hydraulic_disc_brakes": "Hidraulikus tárcsafékek",
+    "1_year": "1 év",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motorkerékpár, modellspecifikus kivehető akkumulátor és töltő, valamint használati útmutató",
+    "handlebar_buttons_no_clutch": "Kormányon lévő gombok, kuplung nélkül",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Állítható olaj-hidraulikus nitrogénes lengéscsillapító állítható összenyomódással, visszaúttal és előfeszítéssel"
+  },
+  "recommendations": "Ezek is érdekelhetik",
+  "description": {
+    "t_01": "Könnyű, erős elektromos terepmotorkerékpár 9 500 W csúcsteljesítménnyel, 270 Nm nyomatékkal és 60 V-os, 31,2 Ah-s akkumulátorral. Tizenévesek és felnőttek terepezéséhez tervezték.",
+    "t_02": "Könnyű, erős elektromos terepmotorkerékpár 13 000 W csúcsteljesítménnyel, 270 Nm nyomatékkal és 72 V-os, 41 Ah-s akkumulátorral. Tizenévesek és felnőttek terepezéséhez tervezték.",
+    "t_03": "Könnyű elektromos minimotorkerékpár 9 500 W csúcsteljesítménnyel, 270 Nm nyomatékkal és 60 V-os, 31,2 Ah-s akkumulátorral. Tizenévesek és felnőttek közúti használatához tervezték."
+  },
+  "features": {
+    "battery": {
+      "label": "Akkumulátor",
+      "heading": "Meddig jut el a T-02 Eco módban?",
+      "text": "Egy hosszú emelkedőt tartalmazó út jobban igénybe veszi az akkumulátort, mint ugyanakkora távolság sík terepen. A T-02 alumíniumvázában lévő 72 V-os, 41 Ah-s akkumulátor 2 952 Wh energiát tárol. A Panquire Eco módban legfeljebb 90 km hatótávot ad meg. A visszaút tervezésekor vegye figyelembe a terepet, a sebességet, a vezető súlyát és a körülményeket. A teljes feltöltés körülbelül négy órát vesz igénybe.",
+      "image_alt": "A Panquire T-02 vázában található akkumulátor."
+    },
+    "suspension": {
+      "label": "Hátsó felfüggesztés",
+      "heading": "Hogyan követi a T-02 hátsó lengéscsillapítója a terepet?",
+      "text": "Amikor a hátsó kerék áthalad egy gyökéren, felemelkedik és összenyomja a rugót. A lengéscsillapító szabályozza a felfüggesztés mozgásának sebességét, hogy a kerék a következő akadály előtt ismét talajt érhessen. A T-02 hátsó felfüggesztése a vezető súlyához és a terephez állítható.",
+      "detail": "Állítható hátsó lengéscsillapító",
+      "image_alt": "A Panquire T-02 hátsó lengéscsillapítója és felfüggesztése."
+    },
+    "controls": {
+      "label": "Kezelőszervek",
+      "heading": "Teljesítményszint választása a T-01 és T-02 modelleken",
+      "text": "A pálya szűk szakaszához válasszon alacsony teljesítményszintet a kormányon. Mindkét elektromos terepmotor három elektronikus szintet kínál: alacsony, közepes és magas. A kapcsoló határozza meg a gázkarral elérhető motorteljesítményt. A terephez és tapasztalatához illő szintet válasszon. Kuplungot nem kell kezelni.",
+      "detail": "3 elektronikus teljesítményszint | Kormányon lévő kezelőszervek | Kuplung nélkül",
+      "image_alt": "A Panquire T-02 kormányon lévő kezelőszervei és fékkarja."
+    },
+    "motor": {
+      "label": "Motor",
+      "heading": "Hogyan hajtja a T-01 a hátsó kereket?",
+      "text": "Kanyarból kigyorsítva a T-01 elektromotorja egy lánckereket hajt meg. A lánc továbbítja a mozgást a hátsó kerékre. A Panquire 9,5 kW csúcsteljesítményt ad meg, amelyet a motor rövid ideig képes leadni. A megadott nettó tömeg 55 kg.",
+      "detail": "9,5 kW csúcsteljesítmény",
+      "image_alt": "A Panquire T-01 motorburkolata és lánchajtása."
+    },
+    "cockpit": {
+      "label": "Műszerfal",
+      "heading": "A T-01 műszerfalának leolvasása a visszafordulási ponton",
+      "text": "Amikor egy útelágazásnál megáll, ellenőrizze az útszámlálót és az akkumulátor töltöttségét, hogy eldönthesse, mikor indul vissza. A sebesség a T-01 digitális műszerfalának közepén látható. Ugyanazon a kijelzőn a kiválasztott menetmód is megjelenik.",
+      "image_alt": "A T-01 digitális műszerfala sebességgel, töltöttséggel és megtett távolsággal."
+    }
+  }
+},
     "purchase": {
       "configuration": "Konfiguráció",
       "select_variant": "Válassza ki",
