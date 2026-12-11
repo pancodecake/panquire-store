@@ -1,5 +1,5 @@
 {%- assign translated = text -%}
-{%- if request.locale.iso_code == 'nl' or request.locale.iso_code == 'nl-NL' or request.locale.iso_code == 'zh-CN' or request.locale.iso_code == 'zh-Hans' -%}
+{%- if request.locale.iso_code == 'nl' or request.locale.iso_code == 'nl-NL' or request.locale.iso_code == 'zh-CN' or request.locale.iso_code == 'zh-Hans' or request.locale.iso_code == 'fr' or request.locale.iso_code == 'fr-FR' -%}
   {%- assign entry = key | default: text | handleize | replace: '-', '_' -%}
   {%- assign locale_key = 'panquire.dutch_sections.' | append: group | append: '.' | append: entry -%}
   {%- assign candidate = locale_key | t -%}
