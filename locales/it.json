@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "Modello",
+    "type": "Tipo",
+    "color": "Colore",
+    "frame_material": "Materiale del telaio",
+    "warranty": "Garanzia",
+    "after_sales_service": "Assistenza post-vendita",
+    "packaging": "Imballaggio",
+    "package_contents": "Contenuto della confezione",
+    "container_loading": "Carico del container",
+    "motor": "Motore",
+    "range_eco_mode": "Autonomia in modalità Eco",
+    "climbing_ability": "Capacità di salita",
+    "drivetrain": "Trasmissione",
+    "chain": "Catena",
+    "power_levels": "Livelli di potenza",
+    "operation": "Comandi",
+    "configuration": "Configurazione",
+    "battery_voltage": "Tensione della batteria",
+    "nominal_battery_energy": "Energia nominale della batteria",
+    "charger": "Caricabatterie",
+    "charging_time": "Tempo di ricarica",
+    "front_rear_suspension": "Sospensioni anteriori e posteriori",
+    "rear_shock": "Ammortizzatore posteriore",
+    "suspension_rider_weight_range": "Intervallo di peso del pilota per la sospensione",
+    "brakes": "Freni",
+    "brake_disc_thickness": "Spessore del disco freno",
+    "brake_lever": "Leva del freno",
+    "front_tire": "Pneumatico anteriore",
+    "rear_tire": "Pneumatico posteriore",
+    "tire_type": "Tipo di pneumatico",
+    "brake_pads": "Pastiglie freno",
+    "vehicle_dimensions": "Dimensioni del veicolo",
+    "net_weight": "Peso netto",
+    "gross_weight": "Peso lordo",
+    "packing_dimensions": "Dimensioni dell’imballaggio",
+    "overall_length": "Lunghezza complessiva",
+    "overall_width": "Larghezza complessiva",
+    "overall_height": "Altezza complessiva",
+    "battery_cell_supplier": "Fornitore delle celle",
+    "battery_pack_weight": "Peso del pacco batteria"
+  },
+  "values": {
+    "electric_dirt_bike": "Moto elettrica da cross",
+    "electric_street_bike": "Moto elettrica stradale",
+    "black": "Nero",
+    "aluminum_alloy": "Lega di alluminio",
+    "high_strength_aluminum_alloy": "Lega di alluminio ad alta resistenza",
+    "1_year_limited_warranty_motor_battery_and_controller": "Garanzia limitata di un anno su motore, batteria e centralina",
+    "double_carton": "Doppio cartone",
+    "chain_drive": "Trasmissione a catena",
+    "less_than_30": "Meno di 30°",
+    "3_level_electronic_adjustment_low_medium_high": "Regolazione elettronica a tre livelli: basso, medio e alto",
+    "3_electronic_power_levels": "Tre livelli di potenza elettronici",
+    "removable_lithium_battery_21700_cells": "Batteria al litio rimovibile con celle 21700",
+    "hydraulic_suspension": "Sospensione idraulica",
+    "adjustable_compression_rebound_and_preload": "Compressione, ritorno e precarico regolabili",
+    "dual_piston_hydraulic_disc_brakes": "Freni a disco idraulici a due pistoncini",
+    "reach_adjustable": "Distanza della leva regolabile",
+    "tubed": "Con camera d’aria",
+    "hydraulic_brake_pads": "Pastiglie per freni idraulici",
+    "removable_lithium_ion_battery": "Batteria agli ioni di litio rimovibile",
+    "hydraulic_disc_brakes": "Freni a disco idraulici",
+    "1_year": "1 anno",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Moto, batteria rimovibile e caricabatterie specifici per il modello, manuale d’uso",
+    "handlebar_buttons_no_clutch": "Pulsanti sul manubrio, senza frizione",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Ammortizzatore oleoidraulico ad azoto regolabile, con compressione, ritorno e precarico regolabili"
+  },
+  "recommendations": "Potrebbe piacerti anche",
+  "description": {
+    "t_01": "Moto elettrica da cross leggera e potente con 9.500 W di potenza di picco, 270 Nm di coppia e batteria da 60 V e 31,2 Ah, progettata per adolescenti e adulti in fuoristrada.",
+    "t_02": "Moto elettrica da cross leggera e potente con 13.000 W di potenza di picco, 270 Nm di coppia e batteria da 72 V e 41 Ah, progettata per adolescenti e adulti in fuoristrada.",
+    "t_03": "Mini moto elettrica leggera con 9.500 W di potenza di picco, 270 Nm di coppia e batteria da 60 V e 31,2 Ah, progettata per adolescenti e adulti su strada."
+  },
+  "features": {
+    "battery": {
+      "label": "Batteria",
+      "heading": "Quanta strada percorre la T-02 in modalità Eco?",
+      "text": "Un percorso con una lunga salita richiede più energia rispetto alla stessa distanza in piano. Nel telaio in alluminio della T-02, la batteria da 72 V e 41 Ah immagazzina 2.952 Wh. Panquire indica fino a 90 km in modalità Eco. Per il ritorno considera terreno, velocità, peso del pilota e condizioni. Una ricarica completa richiede circa quattro ore.",
+      "image_alt": "Batteria nel telaio della Panquire T-02."
+    },
+    "suspension": {
+      "label": "Sospensione posteriore",
+      "heading": "Come l’ammortizzatore posteriore della T-02 segue il terreno",
+      "text": "Quando la ruota posteriore supera una radice, sale e comprime la molla. L’ammortizzatore controlla la velocità del movimento, aiutando la ruota a ritrovare il contatto con il terreno. La sospensione posteriore della T-02 si regola in base al peso del pilota e al terreno.",
+      "detail": "Ammortizzatore posteriore regolabile",
+      "image_alt": "Ammortizzatore e sospensione posteriore della Panquire T-02."
+    },
+    "controls": {
+      "label": "Comandi",
+      "heading": "Scegliere un livello di potenza su T-01 e T-02",
+      "text": "Per un tratto stretto seleziona una potenza bassa dal manubrio. Entrambe le moto offrono tre livelli elettronici: basso, medio e alto. Il selettore determina la potenza disponibile tramite l’acceleratore. Scegli il livello in base al terreno e alla tua esperienza. Non occorre azionare una frizione.",
+      "detail": "3 livelli elettronici | Comandi al manubrio | Senza frizione",
+      "image_alt": "Comandi al manubrio e leva del freno della Panquire T-02."
+    },
+    "motor": {
+      "label": "Motore",
+      "heading": "Come la T-01 aziona la ruota posteriore",
+      "text": "Accelerando all’uscita di una curva, il motore elettrico della T-01 aziona un pignone. La catena trasmette il movimento alla ruota posteriore. Panquire indica una potenza di picco di 9,5 kW, disponibile per brevi periodi. Il peso netto dichiarato è di 55 kg.",
+      "detail": "Potenza di picco di 9,5 kW",
+      "image_alt": "Coperchio del motore e trasmissione a catena della Panquire T-01."
+    },
+    "cockpit": {
+      "label": "Cruscotto",
+      "heading": "Leggere il cruscotto della T-01 al punto di ritorno",
+      "text": "Fermandoti a un bivio, controlla il contachilometri parziale e il livello della batteria per decidere quando tornare. La velocità appare al centro del cruscotto digitale della T-01. Lo stesso schermo mostra la modalità di guida selezionata.",
+      "image_alt": "Cruscotto digitale della T-01 con velocità, batteria e distanza percorsa."
+    }
+  }
+},
     "localization": {
       "home_title": "Panquire — Moto elettriche da cross e da strada",
       "home_description": "Scopri le moto elettriche da cross e le mini moto elettriche Panquire. Confronta T-01, T-02 e T-03 per il fuoristrada e i percorsi asfaltati.",

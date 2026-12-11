@@ -71,11 +71,13 @@
   >
     <div class="section-resource-list__content">
       {% capture recommendation_heading %}{% content_for 'blocks' %}{% endcapture %}
-      {% if request.locale.iso_code == 'nl' or request.locale.iso_code == 'nl-NL' or request.locale.iso_code == 'zh-CN' or request.locale.iso_code == 'zh-Hans' or request.locale.iso_code == 'fr' or request.locale.iso_code == 'fr-FR' or request.locale.iso_code == 'de' or request.locale.iso_code == 'de-DE' or request.locale.iso_code == 'es' or request.locale.iso_code == 'es-ES' or request.locale.iso_code == 'pt-BR' or request.locale.iso_code == 'pt-PT' or request.locale.iso_code == 'pt' %}
-        {% assign translated_heading = 'panquire.dutch_sections.recommendations' | t | escape_once %}
-        {{ recommendation_heading | replace: 'You may also like', translated_heading }}
-      {% else %}
+      {% assign translated_heading = 'panquire.dutch_sections.recommendations' | t %}
+      {% assign heading_lookup = translated_heading | downcase %}
+      {% if heading_lookup contains 'translation missing' or translated_heading == 'panquire.dutch_sections.recommendations' %}
         {{ recommendation_heading }}
+      {% else %}
+        {% assign translated_heading = translated_heading | escape_once %}
+        {{ recommendation_heading | replace: 'You may also like', translated_heading }}
       {% endif %}
     </div>
 
