@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "Modell",
+    "type": "Typ",
+    "color": "Farbe",
+    "frame_material": "Rahmenmaterial",
+    "warranty": "Garantie",
+    "after_sales_service": "Kundendienst",
+    "packaging": "Verpackung",
+    "package_contents": "Lieferumfang",
+    "container_loading": "Containerbeladung",
+    "motor": "Motor",
+    "range_eco_mode": "Reichweite im Eco-Modus",
+    "climbing_ability": "Steigfähigkeit",
+    "drivetrain": "Antrieb",
+    "chain": "Kette",
+    "power_levels": "Leistungsstufen",
+    "operation": "Bedienung",
+    "configuration": "Konfiguration",
+    "battery_voltage": "Batteriespannung",
+    "nominal_battery_energy": "Nennenergie der Batterie",
+    "charger": "Ladegerät",
+    "charging_time": "Ladezeit",
+    "front_rear_suspension": "Federung vorne und hinten",
+    "rear_shock": "Hinterer Stoßdämpfer",
+    "suspension_rider_weight_range": "Fahrergewichtsbereich der Federung",
+    "brakes": "Bremsen",
+    "brake_disc_thickness": "Bremsscheibendicke",
+    "brake_lever": "Bremshebel",
+    "front_tire": "Vorderreifen",
+    "rear_tire": "Hinterreifen",
+    "tire_type": "Reifentyp",
+    "brake_pads": "Bremsbeläge",
+    "vehicle_dimensions": "Fahrzeugabmessungen",
+    "net_weight": "Nettogewicht",
+    "gross_weight": "Bruttogewicht",
+    "packing_dimensions": "Verpackungsabmessungen",
+    "overall_length": "Gesamtlänge",
+    "overall_width": "Gesamtbreite",
+    "overall_height": "Gesamthöhe",
+    "battery_cell_supplier": "Batteriezellenhersteller",
+    "battery_pack_weight": "Gewicht des Akkupacks"
+  },
+  "values": {
+    "electric_dirt_bike": "Elektro-Dirtbike",
+    "electric_street_bike": "Elektro-Straßenmotorrad",
+    "black": "Schwarz",
+    "aluminum_alloy": "Aluminiumlegierung",
+    "high_strength_aluminum_alloy": "Hochfeste Aluminiumlegierung",
+    "1_year_limited_warranty_motor_battery_and_controller": "Ein Jahr eingeschränkte Garantie auf Motor, Batterie und Steuergerät",
+    "double_carton": "Doppelkarton",
+    "chain_drive": "Kettenantrieb",
+    "less_than_30": "Weniger als 30°",
+    "3_level_electronic_adjustment_low_medium_high": "Drei elektronische Leistungsstufen: niedrig, mittel und hoch",
+    "3_electronic_power_levels": "Drei elektronische Leistungsstufen",
+    "removable_lithium_battery_21700_cells": "Herausnehmbare Lithiumbatterie mit 21700-Zellen",
+    "hydraulic_suspension": "Hydraulische Federung",
+    "adjustable_compression_rebound_and_preload": "Druckstufe, Zugstufe und Vorspannung einstellbar",
+    "dual_piston_hydraulic_disc_brakes": "Hydraulische Zweikolben-Scheibenbremsen",
+    "reach_adjustable": "Griffweite einstellbar",
+    "tubed": "Mit Schlauch",
+    "hydraulic_brake_pads": "Hydraulikbremsbeläge",
+    "removable_lithium_ion_battery": "Herausnehmbare Lithium-Ionen-Batterie",
+    "hydraulic_disc_brakes": "Hydraulische Scheibenbremsen",
+    "1_year": "1 Jahr",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motorrad, modellspezifische herausnehmbare Batterie und Ladegerät sowie Bedienungsanleitung",
+    "handlebar_buttons_no_clutch": "Lenkertasten, keine Kupplung",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Einstellbarer öl-hydraulischer Stickstoffstoßdämpfer mit einstellbarer Druckstufe, Zugstufe und Vorspannung"
+  },
+  "recommendations": "Das könnte dir auch gefallen",
+  "description": {
+    "t_01": "Leichtes, leistungsstarkes Elektro-Dirtbike mit 9.500 W Spitzenleistung, 270 Nm Drehmoment und einer 60-V-Batterie mit 31,2 Ah, für Jugendliche und Erwachsene im Gelände.",
+    "t_02": "Leichtes, leistungsstarkes Elektro-Dirtbike mit 13.000 W Spitzenleistung, 270 Nm Drehmoment und einer 72-V-Batterie mit 41 Ah, für Jugendliche und Erwachsene im Gelände.",
+    "t_03": "Leichtes Mini-Elektromotorrad mit 9.500 W Spitzenleistung, 270 Nm Drehmoment und einer 60-V-Batterie mit 31,2 Ah, für Jugendliche und Erwachsene auf der Straße."
+  },
+  "features": {
+    "battery": {
+      "label": "Batterie",
+      "heading": "Wie weit fährt das T-02 im Eco-Modus?",
+      "text": "Eine Strecke mit langer Steigung beansprucht die Batterie stärker als dieselbe Entfernung auf ebenem Boden. Im Aluminiumrahmen des T-02 speichert die 72-V-Batterie mit 41 Ah 2.952 Wh. Panquire gibt im Eco-Modus bis zu 90 km an. Berücksichtige für die Rückfahrt Gelände, Geschwindigkeit, Fahrergewicht und Bedingungen. Eine volle Ladung dauert etwa vier Stunden.",
+      "image_alt": "Batterie im Rahmen des Panquire T-02."
+    },
+    "suspension": {
+      "label": "Hinterradfederung",
+      "heading": "Wie der hintere Stoßdämpfer des T-02 dem Gelände folgt",
+      "text": "Fährt das Hinterrad über eine Wurzel, bewegt es sich nach oben und die Feder wird zusammengedrückt. Der Stoßdämpfer steuert die Bewegung, damit das Rad wieder Bodenkontakt findet. Die Hinterradfederung des T-02 lässt sich auf dein Gewicht und das Gelände einstellen.",
+      "detail": "Einstellbarer hinterer Stoßdämpfer",
+      "image_alt": "Hinterer Stoßdämpfer und Federung des Panquire T-02."
+    },
+    "controls": {
+      "label": "Bedienung",
+      "heading": "Eine Leistungsstufe am T-01 und T-02 wählen",
+      "text": "Für einen engen Streckenabschnitt wählst du am Lenker eine niedrige Leistungsstufe. Beide Elektro-Dirtbikes besitzen drei elektronische Stufen: niedrig, mittel und hoch. Der Schalter bestimmt die am Gasgriff verfügbare Motorleistung. Wähle passend zu Gelände und Erfahrung. Eine Kupplung musst du nicht bedienen.",
+      "detail": "3 elektronische Leistungsstufen | Lenkerschalter | Keine Kupplung",
+      "image_alt": "Lenkerbedienung und Bremshebel des Panquire T-02."
+    },
+    "motor": {
+      "label": "Motor",
+      "heading": "Wie das T-01 das Hinterrad antreibt",
+      "text": "Beim Beschleunigen aus einer Kurve treibt der Elektromotor des T-01 ein Ritzel an. Die Kette überträgt die Bewegung auf das Hinterrad. Panquire gibt eine Spitzenleistung von 9,5 kW an, die kurzzeitig verfügbare Höchstleistung des Motors. Das angegebene Nettogewicht beträgt 55 kg.",
+      "detail": "9,5 kW Spitzenleistung",
+      "image_alt": "Motorabdeckung und Kettenantrieb des Panquire T-01."
+    },
+    "cockpit": {
+      "label": "Cockpit",
+      "heading": "Das Display des T-01 am Wendepunkt ablesen",
+      "text": "An einer Weggabelung zeigt der Tageskilometerzähler, wie weit du gefahren bist. Prüfe auch den Batteriestand für die Rückfahrt. Die Geschwindigkeit steht mittig auf dem digitalen Display des T-01. Dort wird auch der gewählte Fahrmodus angezeigt.",
+      "image_alt": "Digitales Display des T-01 mit Geschwindigkeit, Batteriestand und Fahrstrecke."
+    }
+  }
+},
     "localization": {
       "home_title": "Panquire Elektro-Dirtbikes & Elektromotorräder",
       "home_description": "Entdecke die Elektro-Dirtbikes und elektrischen Mini-Motorräder von Panquire. Vergleiche T-01, T-02 und T-03 für Gelände und befestigte Wege.",
