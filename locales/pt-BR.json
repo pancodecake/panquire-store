@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "Modelo",
+    "type": "Tipo",
+    "color": "Cor",
+    "frame_material": "Material do quadro",
+    "warranty": "Garantia",
+    "after_sales_service": "Assistência pós-venda",
+    "packaging": "Embalagem",
+    "package_contents": "Conteúdo da embalagem",
+    "container_loading": "Capacidade do contêiner",
+    "motor": "Motor",
+    "range_eco_mode": "Autonomia no modo Eco",
+    "climbing_ability": "Capacidade de subida",
+    "drivetrain": "Transmissão",
+    "chain": "Corrente",
+    "power_levels": "Níveis de potência",
+    "operation": "Comandos",
+    "configuration": "Configuração",
+    "battery_voltage": "Tensão da bateria",
+    "nominal_battery_energy": "Energia nominal da bateria",
+    "charger": "Carregador",
+    "charging_time": "Tempo de carregamento",
+    "front_rear_suspension": "Suspensão dianteira e traseira",
+    "rear_shock": "Amortecedor traseiro",
+    "suspension_rider_weight_range": "Faixa de peso do condutor para a suspensão",
+    "brakes": "Freios",
+    "brake_disc_thickness": "Espessura do disco de freio",
+    "brake_lever": "Manete de freio",
+    "front_tire": "Pneu dianteiro",
+    "rear_tire": "Pneu traseiro",
+    "tire_type": "Tipo de pneu",
+    "brake_pads": "Pastilhas de freio",
+    "vehicle_dimensions": "Dimensões do veículo",
+    "net_weight": "Peso líquido",
+    "gross_weight": "Peso bruto",
+    "packing_dimensions": "Dimensões da embalagem",
+    "overall_length": "Comprimento total",
+    "overall_width": "Largura total",
+    "overall_height": "Altura total",
+    "battery_cell_supplier": "Fornecedor das células da bateria",
+    "battery_pack_weight": "Peso do conjunto de bateria"
+  },
+  "values": {
+    "electric_dirt_bike": "Moto elétrica off-road",
+    "electric_street_bike": "Moto elétrica de estrada",
+    "black": "Preto",
+    "aluminum_alloy": "Liga de alumínio",
+    "high_strength_aluminum_alloy": "Liga de alumínio de alta resistência",
+    "1_year_limited_warranty_motor_battery_and_controller": "Garantia limitada de um ano para motor, bateria e controlador",
+    "double_carton": "Caixa de papelão dupla",
+    "chain_drive": "Transmissão por corrente",
+    "less_than_30": "Menos de 30°",
+    "3_level_electronic_adjustment_low_medium_high": "Ajuste eletrônico em três níveis: baixo, médio e alto",
+    "3_electronic_power_levels": "Três níveis eletrônicos de potência",
+    "removable_lithium_battery_21700_cells": "Bateria de lítio removível com células 21700",
+    "hydraulic_suspension": "Suspensão hidráulica",
+    "adjustable_compression_rebound_and_preload": "Compressão, retorno e pré-carga ajustáveis",
+    "dual_piston_hydraulic_disc_brakes": "Freios a disco hidráulicos de dois pistões",
+    "reach_adjustable": "Alcance ajustável",
+    "tubed": "Com câmara",
+    "hydraulic_brake_pads": "Pastilhas de freio hidráulico",
+    "removable_lithium_ion_battery": "Bateria de íons de lítio removível",
+    "hydraulic_disc_brakes": "Freios a disco hidráulicos",
+    "1_year": "1 ano",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Moto, bateria removível e carregador específicos do modelo e manual do proprietário",
+    "handlebar_buttons_no_clutch": "Botões no guidão, sem embreagem",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Amortecedor oleohidráulico a nitrogênio ajustável, com compressão, retorno e pré-carga reguláveis"
+  },
+  "recommendations": "Você também pode gostar",
+  "description": {
+    "t_01": "Moto elétrica off-road leve e potente, com potência máxima de 9.500 W, torque de 270 Nm e bateria de 60 V e 31,2 Ah, projetada para adolescentes e adultos em trilhas.",
+    "t_02": "Moto elétrica off-road leve e potente, com potência máxima de 13.000 W, torque de 270 Nm e bateria de 72 V e 41 Ah, projetada para adolescentes e adultos em trilhas.",
+    "t_03": "Mini moto elétrica leve, com potência máxima de 9.500 W, torque de 270 Nm e bateria de 60 V e 31,2 Ah, projetada para adolescentes e adultos em vias pavimentadas."
+  },
+  "features": {
+    "battery": {
+      "label": "Bateria",
+      "heading": "Qual é a autonomia da T-02 no modo Eco?",
+      "text": "Uma trilha com subida longa exige mais da bateria que a mesma distância em terreno plano. No quadro de alumínio da T-02, a bateria de 72 V e 41 Ah armazena 2.952 Wh. A Panquire informa até 90 km no modo Eco. Ao planejar a volta, considere terreno, velocidade, peso do condutor e condições. Uma carga completa leva cerca de quatro horas.",
+      "image_alt": "Bateria no quadro da Panquire T-02."
+    },
+    "suspension": {
+      "label": "Suspensão traseira",
+      "heading": "Como o amortecedor traseiro da T-02 acompanha o terreno",
+      "text": "Quando a roda traseira passa por uma raiz, ela sobe e comprime a mola. O amortecedor controla a velocidade do movimento para ajudar a roda a voltar ao contato com o solo. A suspensão traseira da T-02 pode ser ajustada ao peso do condutor e ao terreno.",
+      "detail": "Amortecedor traseiro ajustável",
+      "image_alt": "Amortecedor e suspensão traseira da Panquire T-02."
+    },
+    "controls": {
+      "label": "Comandos",
+      "heading": "Escolher um nível de potência na T-01 e na T-02",
+      "text": "Em um trecho estreito, selecione uma potência baixa no guidão. As duas motos oferecem três níveis eletrônicos: baixo, médio e alto. O seletor determina a potência disponível no acelerador. Escolha o nível de acordo com o terreno e sua experiência. Não é necessário acionar uma embreagem.",
+      "detail": "3 níveis eletrônicos | Comandos no guidão | Sem embreagem",
+      "image_alt": "Comandos do guidão e manete de freio da Panquire T-02."
+    },
+    "motor": {
+      "label": "Motor",
+      "heading": "Como a T-01 movimenta a roda traseira",
+      "text": "Ao acelerar na saída de uma curva, o motor elétrico da T-01 aciona um pinhão. A corrente transmite esse movimento à roda traseira. A Panquire informa potência máxima de 9,5 kW, disponível por períodos curtos. O peso líquido informado é de 55 kg.",
+      "detail": "Potência máxima de 9,5 kW",
+      "image_alt": "Capa do motor e transmissão por corrente da Panquire T-01."
+    },
+    "cockpit": {
+      "label": "Painel",
+      "heading": "Consultar o painel da T-01 no ponto de retorno",
+      "text": "Ao parar em uma bifurcação, consulte o hodômetro parcial e o nível da bateria para decidir quando voltar. A velocidade aparece no centro do painel digital da T-01. A mesma tela mostra o modo de condução selecionado.",
+      "image_alt": "Painel digital da T-01 mostrando velocidade, bateria e distância percorrida."
+    }
+  }
+},
     "localization": {
       "home_title": "Panquire — Motos elétricas off-road e urbanas",
       "home_description": "Conheça as motos elétricas off-road e as minimotos elétricas Panquire. Compare T-01, T-02 e T-03 para trilhas e vias pavimentadas.",
