@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "モデル",
+    "type": "種類",
+    "color": "色",
+    "frame_material": "フレーム素材",
+    "warranty": "保証",
+    "after_sales_service": "アフターサービス",
+    "packaging": "梱包",
+    "package_contents": "同梱品",
+    "container_loading": "コンテナ積載数",
+    "motor": "モーター",
+    "range_eco_mode": "航続距離（エコモード）",
+    "climbing_ability": "登坂能力",
+    "drivetrain": "駆動方式",
+    "chain": "チェーン",
+    "power_levels": "出力レベル",
+    "operation": "操作方法",
+    "configuration": "構成",
+    "battery_voltage": "バッテリー電圧",
+    "nominal_battery_energy": "バッテリー公称エネルギー",
+    "charger": "充電器",
+    "charging_time": "充電時間",
+    "front_rear_suspension": "前後サスペンション",
+    "rear_shock": "リアショック",
+    "suspension_rider_weight_range": "サスペンション対応体重",
+    "brakes": "ブレーキ",
+    "brake_disc_thickness": "ブレーキディスク厚",
+    "brake_lever": "ブレーキレバー",
+    "front_tire": "フロントタイヤ",
+    "rear_tire": "リアタイヤ",
+    "tire_type": "タイヤタイプ",
+    "brake_pads": "ブレーキパッド",
+    "vehicle_dimensions": "車体寸法",
+    "net_weight": "正味重量",
+    "gross_weight": "総重量",
+    "packing_dimensions": "梱包寸法",
+    "overall_length": "全長",
+    "overall_width": "全幅",
+    "overall_height": "全高",
+    "battery_cell_supplier": "バッテリーセル供給元",
+    "battery_pack_weight": "バッテリーパック重量"
+  },
+  "values": {
+    "electric_dirt_bike": "電動ダートバイク",
+    "electric_street_bike": "電動ストリートバイク",
+    "black": "ブラック",
+    "aluminum_alloy": "アルミニウム合金",
+    "high_strength_aluminum_alloy": "高強度アルミニウム合金",
+    "1_year_limited_warranty_motor_battery_and_controller": "モーター、バッテリー、コントローラーに1年間の限定保証",
+    "double_carton": "二重段ボール梱包",
+    "chain_drive": "チェーン駆動",
+    "less_than_30": "30°未満",
+    "3_level_electronic_adjustment_low_medium_high": "電子式3段階調整：低・中・高",
+    "3_electronic_power_levels": "電子式3段階出力",
+    "removable_lithium_battery_21700_cells": "21700セル採用の取り外し可能なリチウムバッテリー",
+    "hydraulic_suspension": "油圧式サスペンション",
+    "adjustable_compression_rebound_and_preload": "圧側減衰力・伸側減衰力・プリロードを調整可能",
+    "dual_piston_hydraulic_disc_brakes": "対向2ピストン油圧ディスクブレーキ",
+    "reach_adjustable": "レバー位置調整可能",
+    "tubed": "チューブ付き",
+    "hydraulic_brake_pads": "油圧ブレーキ用パッド",
+    "removable_lithium_ion_battery": "取り外し可能なリチウムイオンバッテリー",
+    "hydraulic_disc_brakes": "油圧ディスクブレーキ",
+    "1_year": "1年間",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "車体、モデル専用の取り外し可能なバッテリーと充電器、取扱説明書",
+    "handlebar_buttons_no_clutch": "ハンドルのボタン操作、クラッチ不要",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "圧側減衰力・伸側減衰力・プリロードを調整できる油圧式窒素ショックアブソーバー"
+  },
+  "recommendations": "こちらもおすすめ",
+  "description": {
+    "t_01": "軽量で高性能な電動ダートバイク。最大出力9,500 W、トルク270 Nm、60 V・31.2 Ahバッテリーを備え、ティーンから大人までのオフロード走行向けに設計されています。",
+    "t_02": "軽量で高性能な電動ダートバイク。最大出力13,000 W、トルク270 Nm、72 V・41 Ahバッテリーを備え、ティーンから大人までのオフロード走行向けに設計されています。",
+    "t_03": "軽量なミニ電動バイク。最大出力9,500 W、トルク270 Nm、60 V・31.2 Ahバッテリーを備え、ティーンから大人までの市街地走行向けに設計されています。"
+  },
+  "features": {
+    "battery": {
+      "label": "バッテリー",
+      "heading": "T-02のエコモードでの航続距離は？",
+      "text": "長い上り坂のあるコースでは、同じ距離の平坦路よりもバッテリーを多く消費します。T-02のアルミフレーム内にある72 V・41 Ahバッテリーの容量は2,952 Whです。Panquireの公称航続距離はエコモードで最大90 kmです。帰路を計画する際は、地形、速度、ライダーの体重、走行条件を考慮してください。満充電には約4時間かかります。",
+      "image_alt": "Panquire T-02のフレーム内にあるバッテリー。"
+    },
+    "suspension": {
+      "label": "リアサスペンション",
+      "heading": "T-02のリアショックが路面に追従する仕組み",
+      "text": "後輪が木の根を越えると、車輪が上がり、コイルスプリングが縮みます。ショックアブソーバーが動く速度を制御し、次の段差に備えて車輪が路面に接地するのを助けます。T-02のリアサスペンションはライダーの体重や地形に合わせて調整できます。",
+      "detail": "調整可能なリアショック",
+      "image_alt": "Panquire T-02のリアショックとリアサスペンション。"
+    },
+    "controls": {
+      "label": "操作系",
+      "heading": "T-01とT-02の出力レベルを選ぶ",
+      "text": "狭いコースでは、ハンドルで低い出力レベルを選択できます。両モデルには低・中・高の電子式3段階があり、スイッチでスロットルから使えるモーター出力を決めます。地形と経験に合ったレベルを選んでください。クラッチ操作は不要です。",
+      "detail": "電子式3段階出力 | ハンドル操作 | クラッチ不要",
+      "image_alt": "Panquire T-02のハンドル操作部とブレーキレバー。"
+    },
+    "motor": {
+      "label": "モーター",
+      "heading": "T-01が後輪を駆動する仕組み",
+      "text": "コーナー出口で加速すると、T-01の電動モーターがスプロケットを回し、チェーンがその動きを後輪に伝えます。Panquireの公称最大出力9.5 kWは、モーターが短時間発揮する最大出力です。公称正味重量は55 kgです。",
+      "detail": "最大出力9.5 kW",
+      "image_alt": "Panquire T-01のモーターカバーとチェーン駆動部。"
+    },
+    "cockpit": {
+      "label": "メーター",
+      "heading": "折り返し地点でT-01のメーターを確認",
+      "text": "分岐点で止まったら、トリップメーターで走行距離を確認し、バッテリー残量から帰るタイミングを判断します。T-01のデジタルメーター中央には速度が表示され、同じ画面で選択中の走行モードも確認できます。",
+      "image_alt": "速度、バッテリー残量、走行距離を表示するT-01のデジタルメーター。"
+    }
+  }
+},
     "localization": {
       "home_title": "Panquire 電動ダートバイク＆電動モーターサイクル",
       "home_description": "Panquireの電動ダートバイクと小型電動モーターサイクル。未舗装路から舗装路まで、T-01、T-02、T-03を比較できます。",
