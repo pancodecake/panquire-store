@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "Malli",
+    "type": "Tyyppi",
+    "color": "Väri",
+    "frame_material": "Rungon materiaali",
+    "warranty": "Takuu",
+    "after_sales_service": "Myynnin jälkeinen palvelu",
+    "packaging": "Pakkaus",
+    "package_contents": "Pakkauksen sisältö",
+    "container_loading": "Kontin kuormaus",
+    "motor": "Moottori",
+    "range_eco_mode": "Toimintamatka Eco-tilassa",
+    "climbing_ability": "Nousukyky",
+    "drivetrain": "Voimansiirto",
+    "chain": "Ketju",
+    "power_levels": "Tehotasot",
+    "operation": "Käyttö",
+    "configuration": "Kokoonpano",
+    "battery_voltage": "Akun jännite",
+    "nominal_battery_energy": "Akun nimellisenergia",
+    "charger": "Laturi",
+    "charging_time": "Latausaika",
+    "front_rear_suspension": "Etu- ja takajousitus",
+    "rear_shock": "Takaiskunvaimennin",
+    "suspension_rider_weight_range": "Jousituksen kuljettajan painoalue",
+    "brakes": "Jarrut",
+    "brake_disc_thickness": "Jarrulevyn paksuus",
+    "brake_lever": "Jarruvipu",
+    "front_tire": "Eturengas",
+    "rear_tire": "Takarengas",
+    "tire_type": "Rengastyyppi",
+    "brake_pads": "Jarrupalat",
+    "vehicle_dimensions": "Ajoneuvon mitat",
+    "net_weight": "Nettopaino",
+    "gross_weight": "Bruttopaino",
+    "packing_dimensions": "Pakkauksen mitat",
+    "overall_length": "Kokonaispituus",
+    "overall_width": "Kokonaisleveys",
+    "overall_height": "Kokonaiskorkeus",
+    "battery_cell_supplier": "Akkukennojen toimittaja",
+    "battery_pack_weight": "Akkupaketin paino"
+  },
+  "values": {
+    "electric_dirt_bike": "Sähköinen maastomoottoripyörä",
+    "electric_street_bike": "Sähköinen katumoottoripyörä",
+    "black": "Musta",
+    "aluminum_alloy": "Alumiiniseos",
+    "high_strength_aluminum_alloy": "Lujatekoinen alumiiniseos",
+    "1_year_limited_warranty_motor_battery_and_controller": "Yhden vuoden rajoitettu takuu moottorille, akulle ja ohjaimelle",
+    "double_carton": "Kaksinkertainen pahvilaatikko",
+    "chain_drive": "Ketjuveto",
+    "less_than_30": "Alle 30°",
+    "3_level_electronic_adjustment_low_medium_high": "Kolmiportainen elektroninen säätö: matala, keski ja korkea",
+    "3_electronic_power_levels": "Kolme elektronista tehotasoa",
+    "removable_lithium_battery_21700_cells": "Irrotettava litiumakku, jossa on 21700-kennot",
+    "hydraulic_suspension": "Hydraulinen jousitus",
+    "adjustable_compression_rebound_and_preload": "Säädettävä puristus, paluuvaimennus ja esijännitys",
+    "dual_piston_hydraulic_disc_brakes": "Kaksimäntäiset hydrauliset levyjarrut",
+    "reach_adjustable": "Säädettävä vivun etäisyys",
+    "tubed": "Sisärenkaallinen",
+    "hydraulic_brake_pads": "Hydraulisten jarrujen jarrupalat",
+    "removable_lithium_ion_battery": "Irrotettava litiumioniakku",
+    "hydraulic_disc_brakes": "Hydrauliset levyjarrut",
+    "1_year": "1 vuosi",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Moottoripyörä, mallikohtainen irrotettava akku ja laturi sekä käyttöohje",
+    "handlebar_buttons_no_clutch": "Ohjaustangon painikkeet, ei kytkintä",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Säädettävä öljyhydraulinen typpi-iskunvaimennin, jossa säädettävä puristus, paluuvaimennus ja esijännitys"
+  },
+  "recommendations": "Saatat pitää myös näistä",
+  "description": {
+    "t_01": "Kevyt ja tehokas sähköinen maastomoottoripyörä, jonka huipputeho on 9 500 W, vääntömomentti 270 Nm ja akku 60 V / 31,2 Ah. Suunniteltu nuorten ja aikuisten maastoajoon.",
+    "t_02": "Kevyt ja tehokas sähköinen maastomoottoripyörä, jonka huipputeho on 13 000 W, vääntömomentti 270 Nm ja akku 72 V / 41 Ah. Suunniteltu nuorten ja aikuisten maastoajoon.",
+    "t_03": "Kevyt sähköinen minimoottoripyörä, jonka huipputeho on 9 500 W, vääntömomentti 270 Nm ja akku 60 V / 31,2 Ah. Suunniteltu nuorten ja aikuisten katuajoon."
+  },
+  "features": {
+    "battery": {
+      "label": "Akku",
+      "heading": "Kuinka pitkälle T-02 kulkee Eco-tilassa?",
+      "text": "Pitkä nousu kuluttaa akkua enemmän kuin sama matka tasaisella maalla. T-02:n alumiinirungossa oleva 72 V:n ja 41 Ah:n akku varastoi 2 952 Wh energiaa. Panquire ilmoittaa Eco-tilan toimintamatkaksi jopa 90 km. Huomioi paluumatkaa suunnitellessa maasto, nopeus, kuljettajan paino ja olosuhteet. Täysi lataus kestää noin neljä tuntia.",
+      "image_alt": "Akku Panquire T-02:n rungossa."
+    },
+    "suspension": {
+      "label": "Takajousitus",
+      "heading": "Näin T-02:n takaiskunvaimennin seuraa maastoa",
+      "text": "Kun takarengas ylittää juuren, pyörä nousee ja kierrejousi painuu kokoon. Iskunvaimennin ohjaa jousituksen liikkeen nopeutta ja auttaa rengasta palaamaan maahan ennen seuraavaa estettä. T-02:n takajousitus on säädettävissä kuljettajan painon ja maaston mukaan.",
+      "detail": "Säädettävä takaiskunvaimennin",
+      "image_alt": "Panquire T-02:n takaiskunvaimennin ja takajousitus."
+    },
+    "controls": {
+      "label": "Hallintalaitteet",
+      "heading": "Tehotason valinta T-01- ja T-02-malleissa",
+      "text": "Valitse kapealle reittiosuudelle matala tehotaso ohjaustangosta. Molemmissa sähköisissä maastopyörissä on kolme elektronista tasoa: matala, keski ja korkea. Kytkin määrittää kaasukahvasta käytettävissä olevan moottoritehon. Valitse taso maaston ja kokemuksesi mukaan. Kytkintä ei tarvitse käyttää.",
+      "detail": "3 elektronista tehotasoa | Ohjaustangon hallintalaitteet | Ei kytkintä",
+      "image_alt": "Panquire T-02:n ohjaustangon hallintalaitteet ja jarruvipu."
+    },
+    "motor": {
+      "label": "Moottori",
+      "heading": "Näin T-01:n moottori pyörittää takarengasta",
+      "text": "Kun kiihdytät mutkasta, T-01:n sähkömoottori pyörittää hammaspyörää. Ketju siirtää liikkeen takarenkaalle. Panquire ilmoittaa huipputehoksi 9,5 kW, joka on moottorin lyhytaikainen enimmäisteho. Ilmoitettu nettopaino on 55 kg.",
+      "detail": "9,5 kW huipputeho",
+      "image_alt": "Panquire T-01:n moottorinsuojus ja ketjuveto."
+    },
+    "cockpit": {
+      "label": "Mittaristo",
+      "heading": "T-01:n mittariston lukeminen kääntöpaikalla",
+      "text": "Kun pysähdyt reittien risteykseen, tarkista matkamittarista kuljettu matka ja akun varaustaso, jotta voit päättää paluuajankohdan. Nopeus näkyy T-01:n digitaalisen mittariston keskellä. Samassa näytössä näkyy valittu ajotila.",
+      "image_alt": "T-01:n digitaalinen mittaristo, jossa näkyvät nopeus, akun varaustaso ja ajomatka."
+    }
+  }
+},
     "purchase": {
       "configuration": "Kokoonpano",
       "select_variant": "Valitse",
