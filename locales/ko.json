@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "모델",
+    "type": "종류",
+    "color": "색상",
+    "frame_material": "프레임 소재",
+    "warranty": "보증",
+    "after_sales_service": "애프터서비스",
+    "packaging": "포장",
+    "package_contents": "구성품",
+    "container_loading": "컨테이너 적재 수량",
+    "motor": "모터",
+    "range_eco_mode": "주행 거리 — 에코 모드",
+    "climbing_ability": "등판 능력",
+    "drivetrain": "구동 방식",
+    "chain": "체인",
+    "power_levels": "출력 단계",
+    "operation": "조작 방식",
+    "configuration": "구성",
+    "battery_voltage": "배터리 전압",
+    "nominal_battery_energy": "배터리 정격 에너지",
+    "charger": "충전기",
+    "charging_time": "충전 시간",
+    "front_rear_suspension": "전후 서스펜션",
+    "rear_shock": "리어 쇼크",
+    "suspension_rider_weight_range": "서스펜션 권장 라이더 체중",
+    "brakes": "브레이크",
+    "brake_disc_thickness": "브레이크 디스크 두께",
+    "brake_lever": "브레이크 레버",
+    "front_tire": "앞 타이어",
+    "rear_tire": "뒤 타이어",
+    "tire_type": "타이어 종류",
+    "brake_pads": "브레이크 패드",
+    "vehicle_dimensions": "차체 크기",
+    "net_weight": "순중량",
+    "gross_weight": "총중량",
+    "packing_dimensions": "포장 크기",
+    "overall_length": "전체 길이",
+    "overall_width": "전체 너비",
+    "overall_height": "전체 높이",
+    "battery_cell_supplier": "배터리 셀 공급업체",
+    "battery_pack_weight": "배터리 팩 무게"
+  },
+  "values": {
+    "electric_dirt_bike": "전기 더트바이크",
+    "electric_street_bike": "전기 스트리트 바이크",
+    "black": "검정",
+    "aluminum_alloy": "알루미늄 합금",
+    "high_strength_aluminum_alloy": "고강도 알루미늄 합금",
+    "1_year_limited_warranty_motor_battery_and_controller": "모터, 배터리 및 컨트롤러에 대한 1년 제한 보증",
+    "double_carton": "이중 골판지 상자",
+    "chain_drive": "체인 구동",
+    "less_than_30": "30° 미만",
+    "3_level_electronic_adjustment_low_medium_high": "전자식 3단 조절: 저·중·고",
+    "3_electronic_power_levels": "전자식 3단 출력",
+    "removable_lithium_battery_21700_cells": "21700 셀을 사용한 탈착식 리튬 배터리",
+    "hydraulic_suspension": "유압식 서스펜션",
+    "adjustable_compression_rebound_and_preload": "압축, 리바운드 및 프리로드 조절 가능",
+    "dual_piston_hydraulic_disc_brakes": "2피스톤 유압 디스크 브레이크",
+    "reach_adjustable": "레버 거리 조절 가능",
+    "tubed": "튜브형",
+    "hydraulic_brake_pads": "유압 브레이크 패드",
+    "removable_lithium_ion_battery": "탈착식 리튬이온 배터리",
+    "hydraulic_disc_brakes": "유압 디스크 브레이크",
+    "1_year": "1년",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "바이크, 모델 전용 탈착식 배터리와 충전기, 사용 설명서",
+    "handlebar_buttons_no_clutch": "핸들바 버튼, 클러치 없음",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "압축, 리바운드 및 프리로드를 조절할 수 있는 유압식 질소 쇼크 업소버"
+  },
+  "recommendations": "함께 살펴보세요",
+  "description": {
+    "t_01": "가볍고 강력한 전기 더트바이크로 최대 출력 9,500 W, 토크 270 Nm, 60 V·31.2 Ah 배터리를 갖췄습니다. 청소년과 성인의 오프로드 주행을 위해 설계되었습니다.",
+    "t_02": "가볍고 강력한 전기 더트바이크로 최대 출력 13,000 W, 토크 270 Nm, 72 V·41 Ah 배터리를 갖췄습니다. 청소년과 성인의 오프로드 주행을 위해 설계되었습니다.",
+    "t_03": "가벼운 미니 전기 모터사이클로 최대 출력 9,500 W, 토크 270 Nm, 60 V·31.2 Ah 배터리를 갖췄습니다. 청소년과 성인의 도로 주행을 위해 설계되었습니다."
+  },
+  "features": {
+    "battery": {
+      "label": "배터리",
+      "heading": "T-02는 에코 모드에서 얼마나 멀리 갈 수 있나요?",
+      "text": "긴 오르막이 있는 코스에서는 같은 거리의 평지보다 배터리가 더 많이 소모됩니다. T-02의 알루미늄 프레임 안에 있는 72 V·41 Ah 배터리는 2,952 Wh의 에너지를 저장합니다. Panquire가 밝힌 에코 모드 최대 주행 거리는 90 km입니다. 돌아오는 길을 계획할 때 지형, 속도, 라이더 체중과 주행 조건을 고려하세요. 완충에는 약 4시간이 걸립니다.",
+      "image_alt": "Panquire T-02 프레임 안의 배터리."
+    },
+    "suspension": {
+      "label": "리어 서스펜션",
+      "heading": "T-02 리어 쇼크가 지형을 따라 움직이는 방식",
+      "text": "뒷바퀴가 나무뿌리를 넘으면 바퀴가 올라가고 코일 스프링이 압축됩니다. 쇼크 업소버는 서스펜션의 움직임 속도를 제어하여 다음 장애물 전에 바퀴가 다시 지면에 닿도록 돕습니다. T-02의 리어 서스펜션은 라이더 체중과 지형에 맞게 조절할 수 있습니다.",
+      "detail": "조절식 리어 쇼크",
+      "image_alt": "Panquire T-02의 리어 쇼크와 서스펜션."
+    },
+    "controls": {
+      "label": "조작부",
+      "heading": "T-01과 T-02에서 출력 단계 선택하기",
+      "text": "좁은 구간에서는 핸들바에서 낮은 출력 단계를 선택하세요. 두 전기 더트바이크에는 저·중·고 세 가지 전자식 단계가 있습니다. 스위치는 스로틀로 사용할 수 있는 모터 출력을 정합니다. 지형과 경험에 맞게 선택하세요. 클러치를 조작할 필요는 없습니다.",
+      "detail": "전자식 출력 3단계 | 핸들바 조작 | 클러치 없음",
+      "image_alt": "Panquire T-02의 핸들바 조작부와 브레이크 레버."
+    },
+    "motor": {
+      "label": "모터",
+      "heading": "T-01이 뒷바퀴를 구동하는 방식",
+      "text": "코너를 빠져나오며 가속하면 T-01의 전기 모터가 스프로킷을 돌리고, 체인이 그 움직임을 뒷바퀴에 전달합니다. Panquire가 밝힌 최대 출력 9.5 kW는 모터가 짧은 시간 동안 내는 최고 출력입니다. 공시 순중량은 55 kg입니다.",
+      "detail": "최대 출력 9.5 kW",
+      "image_alt": "Panquire T-01의 모터 커버와 체인 구동부."
+    },
+    "cockpit": {
+      "label": "계기판",
+      "heading": "되돌아갈 지점에서 T-01 계기판 확인하기",
+      "text": "갈림길에 멈췄을 때 트립 미터로 이동 거리를 확인하고, 배터리 잔량을 살펴 돌아갈 시점을 정하세요. T-01 디지털 계기판 중앙에는 속도가 표시됩니다. 같은 화면에서 선택한 주행 모드도 확인할 수 있습니다.",
+      "image_alt": "속도, 배터리 잔량 및 주행 거리를 표시하는 T-01 디지털 계기판."
+    }
+  }
+},
     "localization": {
       "home_title": "Panquire 전기 더트 바이크 및 모터사이클",
       "home_description": "Panquire의 전기 더트 바이크와 미니 전기 모터사이클을 살펴보세요. 오프로드부터 포장도로까지 T-01, T-02, T-03을 비교하세요.",
