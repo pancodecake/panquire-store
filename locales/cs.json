@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "Model",
+    "type": "Typ",
+    "color": "Barva",
+    "frame_material": "Materiál rámu",
+    "warranty": "Záruka",
+    "after_sales_service": "Poprodejní servis",
+    "packaging": "Balení",
+    "package_contents": "Obsah balení",
+    "container_loading": "Kapacita kontejneru",
+    "motor": "Motor",
+    "range_eco_mode": "Dojezd v režimu Eco",
+    "climbing_ability": "Stoupavost",
+    "drivetrain": "Pohon",
+    "chain": "Řetěz",
+    "power_levels": "Úrovně výkonu",
+    "operation": "Ovládání",
+    "configuration": "Konfigurace",
+    "battery_voltage": "Napětí baterie",
+    "nominal_battery_energy": "Jmenovitá energie baterie",
+    "charger": "Nabíječka",
+    "charging_time": "Doba nabíjení",
+    "front_rear_suspension": "Přední a zadní odpružení",
+    "rear_shock": "Zadní tlumič",
+    "suspension_rider_weight_range": "Rozsah hmotnosti jezdce pro odpružení",
+    "brakes": "Brzdy",
+    "brake_disc_thickness": "Tloušťka brzdového kotouče",
+    "brake_lever": "Brzdová páčka",
+    "front_tire": "Přední pneumatika",
+    "rear_tire": "Zadní pneumatika",
+    "tire_type": "Typ pneumatik",
+    "brake_pads": "Brzdové destičky",
+    "vehicle_dimensions": "Rozměry vozidla",
+    "net_weight": "Čistá hmotnost",
+    "gross_weight": "Hrubá hmotnost",
+    "packing_dimensions": "Rozměry balení",
+    "overall_length": "Celková délka",
+    "overall_width": "Celková šířka",
+    "overall_height": "Celková výška",
+    "battery_cell_supplier": "Dodavatel bateriových článků",
+    "battery_pack_weight": "Hmotnost baterie"
+  },
+  "values": {
+    "electric_dirt_bike": "Elektrický terénní motocykl",
+    "electric_street_bike": "Elektrický silniční motocykl",
+    "black": "Černá",
+    "aluminum_alloy": "Hliníková slitina",
+    "high_strength_aluminum_alloy": "Vysoce pevná hliníková slitina",
+    "1_year_limited_warranty_motor_battery_and_controller": "Omezená záruka jeden rok na motor, baterii a řídicí jednotku",
+    "double_carton": "Dvojitá kartonová krabice",
+    "chain_drive": "Řetězový pohon",
+    "less_than_30": "Méně než 30°",
+    "3_level_electronic_adjustment_low_medium_high": "Tři elektronické úrovně nastavení: nízká, střední a vysoká",
+    "3_electronic_power_levels": "Tři elektronické úrovně výkonu",
+    "removable_lithium_battery_21700_cells": "Vyjímatelná lithiová baterie s články 21700",
+    "hydraulic_suspension": "Hydraulické odpružení",
+    "adjustable_compression_rebound_and_preload": "Nastavitelná komprese, odskok a předpětí",
+    "dual_piston_hydraulic_disc_brakes": "Dvoupístkové hydraulické kotoučové brzdy",
+    "reach_adjustable": "Nastavitelná vzdálenost páčky",
+    "tubed": "S duší",
+    "hydraulic_brake_pads": "Destičky pro hydraulické brzdy",
+    "removable_lithium_ion_battery": "Vyjímatelná lithium-iontová baterie",
+    "hydraulic_disc_brakes": "Hydraulické kotoučové brzdy",
+    "1_year": "1 rok",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motocykl, vyjímatelná baterie a nabíječka určené pro daný model a návod k použití",
+    "handlebar_buttons_no_clutch": "Tlačítka na řídítkách, bez spojky",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Nastavitelný olejohydraulický dusíkový tlumič s nastavením komprese, odskoku a předpětí"
+  },
+  "recommendations": "Mohlo by se vám také líbit",
+  "description": {
+    "t_01": "Lehký a výkonný elektrický terénní motocykl se špičkovým výkonem 9 500 W, točivým momentem 270 Nm a baterií 60 V / 31,2 Ah. Navržen pro jízdu v terénu pro dospívající a dospělé.",
+    "t_02": "Lehký a výkonný elektrický terénní motocykl se špičkovým výkonem 13 000 W, točivým momentem 270 Nm a baterií 72 V / 41 Ah. Navržen pro jízdu v terénu pro dospívající a dospělé.",
+    "t_03": "Lehký elektrický minimotocykl se špičkovým výkonem 9 500 W, točivým momentem 270 Nm a baterií 60 V / 31,2 Ah. Navržen pro jízdu po silnici pro dospívající a dospělé."
+  },
+  "features": {
+    "battery": {
+      "label": "Baterie",
+      "heading": "Jak daleko dojede T-02 v režimu Eco?",
+      "text": "Trasa s dlouhým stoupáním spotřebuje více energie než stejná vzdálenost po rovině. Baterie 72 V a 41 Ah v hliníkovém rámu T-02 uchovává 2 952 Wh energie. Panquire uvádí dojezd až 90 km v režimu Eco. Při plánování návratu zohledněte terén, rychlost, hmotnost jezdce a podmínky. Úplné nabití trvá přibližně čtyři hodiny.",
+      "image_alt": "Baterie v rámu motocyklu Panquire T-02."
+    },
+    "suspension": {
+      "label": "Zadní odpružení",
+      "heading": "Jak zadní tlumič T-02 kopíruje terén",
+      "text": "Když zadní kolo přejede přes kořen, zvedne se a stlačí pružinu. Tlumič řídí rychlost pohybu odpružení, aby se kolo před další překážkou znovu dotklo země. Zadní odpružení T-02 lze nastavit podle hmotnosti jezdce a terénu.",
+      "detail": "Nastavitelný zadní tlumič",
+      "image_alt": "Zadní tlumič a odpružení motocyklu Panquire T-02."
+    },
+    "controls": {
+      "label": "Ovládání",
+      "heading": "Volba úrovně výkonu na T-01 a T-02",
+      "text": "Pro úzký úsek trasy zvolte na řídítkách nízkou úroveň výkonu. Oba elektrické terénní motocykly mají tři elektronické úrovně: nízkou, střední a vysokou. Přepínač určuje výkon motoru dostupný pomocí plynové rukojeti. Úroveň zvolte podle terénu a svých zkušeností. Spojku není třeba ovládat.",
+      "detail": "3 elektronické úrovně výkonu | Ovládání na řídítkách | Bez spojky",
+      "image_alt": "Ovládací prvky na řídítkách a brzdová páčka motocyklu Panquire T-02."
+    },
+    "motor": {
+      "label": "Motor",
+      "heading": "Jak T-01 pohání zadní kolo",
+      "text": "Při zrychlování ze zatáčky elektromotor T-01 pohání řetězové kolo. Řetěz přenáší pohyb na zadní kolo. Panquire uvádí špičkový výkon 9,5 kW, který motor poskytuje krátkodobě. Uvedená čistá hmotnost je 55 kg.",
+      "detail": "Špičkový výkon 9,5 kW",
+      "image_alt": "Kryt motoru a řetězový pohon motocyklu Panquire T-01."
+    },
+    "cockpit": {
+      "label": "Přístrojový panel",
+      "heading": "Odečítání údajů z panelu T-01 v místě návratu",
+      "text": "Při zastavení na rozcestí zkontrolujte počítadlo cesty a stav baterie, abyste věděli, kdy se vrátit. Rychlost je zobrazena uprostřed digitálního panelu T-01. Na stejné obrazovce je také zvolený jízdní režim.",
+      "image_alt": "Digitální panel T-01 zobrazující rychlost, stav baterie a ujetou vzdálenost."
+    }
+  }
+},
     "purchase": {
       "configuration": "Konfigurace",
       "select_variant": "Vyberte",
