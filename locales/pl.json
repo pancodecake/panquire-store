@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "Model",
+    "type": "Typ",
+    "color": "Kolor",
+    "frame_material": "Materiał ramy",
+    "warranty": "Gwarancja",
+    "after_sales_service": "Obsługa posprzedażowa",
+    "packaging": "Opakowanie",
+    "package_contents": "Zawartość opakowania",
+    "container_loading": "Ładowność kontenera",
+    "motor": "Silnik",
+    "range_eco_mode": "Zasięg w trybie Eco",
+    "climbing_ability": "Zdolność pokonywania wzniesień",
+    "drivetrain": "Napęd",
+    "chain": "Łańcuch",
+    "power_levels": "Poziomy mocy",
+    "operation": "Sterowanie",
+    "configuration": "Konfiguracja",
+    "battery_voltage": "Napięcie akumulatora",
+    "nominal_battery_energy": "Energia nominalna akumulatora",
+    "charger": "Ładowarka",
+    "charging_time": "Czas ładowania",
+    "front_rear_suspension": "Zawieszenie przednie i tylne",
+    "rear_shock": "Tylny amortyzator",
+    "suspension_rider_weight_range": "Zakres masy kierowcy dla zawieszenia",
+    "brakes": "Hamulce",
+    "brake_disc_thickness": "Grubość tarczy hamulcowej",
+    "brake_lever": "Dźwignia hamulca",
+    "front_tire": "Opona przednia",
+    "rear_tire": "Opona tylna",
+    "tire_type": "Rodzaj opon",
+    "brake_pads": "Klocki hamulcowe",
+    "vehicle_dimensions": "Wymiary pojazdu",
+    "net_weight": "Masa netto",
+    "gross_weight": "Masa brutto",
+    "packing_dimensions": "Wymiary opakowania",
+    "overall_length": "Długość całkowita",
+    "overall_width": "Szerokość całkowita",
+    "overall_height": "Wysokość całkowita",
+    "battery_cell_supplier": "Dostawca ogniw",
+    "battery_pack_weight": "Masa akumulatora"
+  },
+  "values": {
+    "electric_dirt_bike": "Elektryczny motocykl terenowy",
+    "electric_street_bike": "Elektryczny motocykl drogowy",
+    "black": "Czarny",
+    "aluminum_alloy": "Stop aluminium",
+    "high_strength_aluminum_alloy": "Stop aluminium o wysokiej wytrzymałości",
+    "1_year_limited_warranty_motor_battery_and_controller": "Roczna ograniczona gwarancja na silnik, akumulator i sterownik",
+    "double_carton": "Podwójny karton",
+    "chain_drive": "Napęd łańcuchowy",
+    "less_than_30": "Mniej niż 30°",
+    "3_level_electronic_adjustment_low_medium_high": "Trzy elektroniczne poziomy regulacji: niski, średni i wysoki",
+    "3_electronic_power_levels": "Trzy elektroniczne poziomy mocy",
+    "removable_lithium_battery_21700_cells": "Wyjmowany akumulator litowy z ogniwami 21700",
+    "hydraulic_suspension": "Zawieszenie hydrauliczne",
+    "adjustable_compression_rebound_and_preload": "Regulacja tłumienia dobicia, odbicia i napięcia wstępnego",
+    "dual_piston_hydraulic_disc_brakes": "Hydrauliczne hamulce tarczowe z dwutłoczkowymi zaciskami",
+    "reach_adjustable": "Regulowany zasięg dźwigni",
+    "tubed": "Z dętką",
+    "hydraulic_brake_pads": "Klocki do hamulców hydraulicznych",
+    "removable_lithium_ion_battery": "Wyjmowany akumulator litowo-jonowy",
+    "hydraulic_disc_brakes": "Hydrauliczne hamulce tarczowe",
+    "1_year": "1 rok",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motocykl, wyjmowany akumulator i ładowarka właściwe dla modelu oraz instrukcja obsługi",
+    "handlebar_buttons_no_clutch": "Przyciski na kierownicy, bez sprzęgła",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Regulowany amortyzator olejowo-azotowy z regulacją dobicia, odbicia i napięcia wstępnego"
+  },
+  "recommendations": "Może Ci się również spodobać",
+  "description": {
+    "t_01": "Lekki, mocny elektryczny motocykl terenowy o mocy szczytowej 9 500 W i momencie 270 Nm, z akumulatorem 60 V i 31,2 Ah. Zaprojektowany do jazdy terenowej dla młodzieży i dorosłych.",
+    "t_02": "Lekki, mocny elektryczny motocykl terenowy o mocy szczytowej 13 000 W i momencie 270 Nm, z akumulatorem 72 V i 41 Ah. Zaprojektowany do jazdy terenowej dla młodzieży i dorosłych.",
+    "t_03": "Lekki mini motocykl elektryczny o mocy szczytowej 9 500 W i momencie 270 Nm, z akumulatorem 60 V i 31,2 Ah. Zaprojektowany do jazdy po drogach dla młodzieży i dorosłych."
+  },
+  "features": {
+    "battery": {
+      "label": "Akumulator",
+      "heading": "Jak daleko zajedzie T-02 w trybie Eco?",
+      "text": "Trasa z długim podjazdem zużyje więcej energii niż ten sam dystans po płaskim terenie. Akumulator 72 V i 41 Ah w aluminiowej ramie T-02 magazynuje 2 952 Wh energii. Panquire podaje zasięg do 90 km w trybie Eco. Planując powrót, uwzględnij teren, prędkość, masę kierowcy i warunki jazdy. Pełne ładowanie trwa około czterech godzin.",
+      "image_alt": "Akumulator w ramie motocykla Panquire T-02."
+    },
+    "suspension": {
+      "label": "Tylne zawieszenie",
+      "heading": "Jak tylny amortyzator T-02 dostosowuje się do terenu",
+      "text": "Gdy tylne koło przejeżdża przez korzeń, unosi się i ściska sprężynę. Amortyzator kontroluje prędkość ruchu zawieszenia, pomagając kołu ponownie zetknąć się z podłożem przed kolejną przeszkodą. Tylne zawieszenie T-02 można dostosować do masy kierowcy i terenu.",
+      "detail": "Regulowany tylny amortyzator",
+      "image_alt": "Tylny amortyzator i zawieszenie motocykla Panquire T-02."
+    },
+    "controls": {
+      "label": "Sterowanie",
+      "heading": "Wybór poziomu mocy w T-01 i T-02",
+      "text": "Na wąski odcinek trasy wybierz niski poziom mocy przyciskiem na kierownicy. Oba motocykle mają trzy elektroniczne poziomy: niski, średni i wysoki. Przełącznik określa moc dostępną za pomocą manetki gazu. Wybierz poziom odpowiedni do terenu i doświadczenia. Nie trzeba obsługiwać sprzęgła.",
+      "detail": "3 elektroniczne poziomy mocy | Sterowanie na kierownicy | Bez sprzęgła",
+      "image_alt": "Przyciski na kierownicy i dźwignia hamulca motocykla Panquire T-02."
+    },
+    "motor": {
+      "label": "Silnik",
+      "heading": "Jak T-01 napędza tylne koło",
+      "text": "Podczas przyspieszania po wyjściu z zakrętu silnik elektryczny T-01 obraca zębatkę. Łańcuch przenosi ten ruch na tylne koło. Panquire podaje moc szczytową 9,5 kW, czyli najwyższą moc dostępną przez krótki czas. Deklarowana masa netto motocykla to 55 kg.",
+      "detail": "Moc szczytowa 9,5 kW",
+      "image_alt": "Osłona silnika i napęd łańcuchowy motocykla Panquire T-01."
+    },
+    "cockpit": {
+      "label": "Wyświetlacz",
+      "heading": "Odczyt wyświetlacza T-01 w punkcie powrotu",
+      "text": "Po zatrzymaniu na rozwidleniu sprawdź licznik podróży i poziom akumulatora, aby zdecydować, kiedy wrócić. Prędkość jest wyświetlana na środku cyfrowego wyświetlacza T-01. Ten sam ekran pokazuje wybrany tryb jazdy.",
+      "image_alt": "Cyfrowy wyświetlacz T-01 pokazujący prędkość, poziom akumulatora i przebyty dystans."
+    }
+  }
+},
     "localization": {
       "home_title": "Panquire — Elektryczne motocykle terenowe i szosowe",
       "home_description": "Poznaj elektryczne motocykle terenowe i minimotocykle Panquire. Porównaj T-01, T-02 i T-03 do jazdy w terenie i po asfalcie.",
