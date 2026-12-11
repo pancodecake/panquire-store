@@ -9,6 +9,117 @@
  */
 {
   "panquire": {
+    "dutch_sections": {
+  "labels": {
+    "model": "Modell",
+    "type": "Type",
+    "color": "Farge",
+    "frame_material": "Rammemateriale",
+    "warranty": "Garanti",
+    "after_sales_service": "Ettersalgsservice",
+    "packaging": "Emballasje",
+    "package_contents": "Pakkens innhold",
+    "container_loading": "Containerlasting",
+    "motor": "Motor",
+    "range_eco_mode": "Rekkevidde i Eco-modus",
+    "climbing_ability": "Klatreevne",
+    "drivetrain": "Drivverk",
+    "chain": "Kjede",
+    "power_levels": "Effektnivåer",
+    "operation": "Betjening",
+    "configuration": "Konfigurasjon",
+    "battery_voltage": "Batterispenning",
+    "nominal_battery_energy": "Batteriets nominelle energi",
+    "charger": "Lader",
+    "charging_time": "Ladetid",
+    "front_rear_suspension": "Fjæring foran og bak",
+    "rear_shock": "Bakre støtdemper",
+    "suspension_rider_weight_range": "Førervekt for fjæringen",
+    "brakes": "Bremser",
+    "brake_disc_thickness": "Bremseskivens tykkelse",
+    "brake_lever": "Bremsehendel",
+    "front_tire": "Fordekk",
+    "rear_tire": "Bakdekk",
+    "tire_type": "Dekktype",
+    "brake_pads": "Bremseklosser",
+    "vehicle_dimensions": "Kjøretøyets mål",
+    "net_weight": "Nettovekt",
+    "gross_weight": "Bruttovekt",
+    "packing_dimensions": "Emballasjens mål",
+    "overall_length": "Total lengde",
+    "overall_width": "Total bredde",
+    "overall_height": "Total høyde",
+    "battery_cell_supplier": "Leverandør av battericeller",
+    "battery_pack_weight": "Batteripakkens vekt"
+  },
+  "values": {
+    "electric_dirt_bike": "Elektrisk terrengmotorsykkel",
+    "electric_street_bike": "Elektrisk gatemotorsykkel",
+    "black": "Svart",
+    "aluminum_alloy": "Aluminiumslegering",
+    "high_strength_aluminum_alloy": "Aluminiumslegering med høy styrke",
+    "1_year_limited_warranty_motor_battery_and_controller": "Ett års begrenset garanti på motor, batteri og kontroller",
+    "double_carton": "Dobbel pappeske",
+    "chain_drive": "Kjededrift",
+    "less_than_30": "Mindre enn 30°",
+    "3_level_electronic_adjustment_low_medium_high": "Tre elektroniske nivåer: lavt, middels og høyt",
+    "3_electronic_power_levels": "Tre elektroniske effektnivåer",
+    "removable_lithium_battery_21700_cells": "Avtakbart litiumbatteri med 21700-celler",
+    "hydraulic_suspension": "Hydraulisk fjæring",
+    "adjustable_compression_rebound_and_preload": "Justerbar kompresjon, retur og forspenning",
+    "dual_piston_hydraulic_disc_brakes": "Hydrauliske skivebremser med to stempler",
+    "reach_adjustable": "Justerbar hendelavstand",
+    "tubed": "Med slange",
+    "hydraulic_brake_pads": "Bremseklosser for hydrauliske bremser",
+    "removable_lithium_ion_battery": "Avtakbart litiumionbatteri",
+    "hydraulic_disc_brakes": "Hydrauliske skivebremser",
+    "1_year": "1 år",
+    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motorsykkel, modellspesifikt avtakbart batteri og lader samt brukerhåndbok",
+    "handlebar_buttons_no_clutch": "Knapper på styret, ingen clutch",
+    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Justerbar oljehydraulisk nitrogenstøtdemper med justerbar kompresjon, retur og forspenning"
+  },
+  "recommendations": "Du vil kanskje også like",
+  "description": {
+    "t_01": "Lett og kraftig elektrisk terrengmotorsykkel med 9 500 W toppeffekt, 270 Nm dreiemoment og batteri på 60 V og 31,2 Ah. Utviklet for ungdom og voksne som kjører i terrenget.",
+    "t_02": "Lett og kraftig elektrisk terrengmotorsykkel med 13 000 W toppeffekt, 270 Nm dreiemoment og batteri på 72 V og 41 Ah. Utviklet for ungdom og voksne som kjører i terrenget.",
+    "t_03": "Lett elektrisk minimotorsykkel med 9 500 W toppeffekt, 270 Nm dreiemoment og batteri på 60 V og 31,2 Ah. Utviklet for ungdom og voksne som kjører på vei."
+  },
+  "features": {
+    "battery": {
+      "label": "Batteri",
+      "heading": "Hvor langt kan T-02 kjøre i Eco-modus?",
+      "text": "En tur med en lang stigning krever mer av batteriet enn samme avstand på flat mark. I aluminiumsrammen til T-02 lagrer batteriet på 72 V og 41 Ah 2 952 Wh energi. Panquire oppgir opptil 90 km i Eco-modus. Ta hensyn til terreng, hastighet, førervekt og forhold når du planlegger returen. Full lading tar omtrent fire timer.",
+      "image_alt": "Batteriet i rammen på en Panquire T-02."
+    },
+    "suspension": {
+      "label": "Bakfjæring",
+      "heading": "Slik følger den bakre støtdemperen på T-02 terrenget",
+      "text": "Når bakhjulet kjører over en rot, beveger hjulet seg oppover og fjæren presses sammen. Støtdemperen styrer hastigheten på fjæringens bevegelse slik at hjulet kan få bakkekontakt igjen før neste hinder. Bakfjæringen på T-02 kan justeres etter førervekt og terreng.",
+      "detail": "Justerbar bakre støtdemper",
+      "image_alt": "Bakre støtdemper og fjæring på Panquire T-02."
+    },
+    "controls": {
+      "label": "Betjening",
+      "heading": "Velg effektnivå på T-01 og T-02",
+      "text": "Velg et lavt effektnivå på styret før en smal del av løypa. Begge motorsyklene har tre elektroniske nivåer: lavt, middels og høyt. Bryteren bestemmer hvor mye motoreffekt som er tilgjengelig via gasshåndtaket. Velg nivå etter terreng og erfaring. Du trenger ikke å betjene en clutch.",
+      "detail": "3 elektroniske effektnivåer | Betjening på styret | Ingen clutch",
+      "image_alt": "Styrekontroller og bremsehendel på Panquire T-02."
+    },
+    "motor": {
+      "label": "Motor",
+      "heading": "Slik driver T-01 bakhjulet",
+      "text": "Når du akselererer ut av en sving, driver elmotoren på T-01 et drev. Kjedet overfører bevegelsen til bakhjulet. Panquire oppgir 9,5 kW toppeffekt, den høyeste effekten motoren leverer i korte perioder. Oppgitt nettovekt er 55 kg.",
+      "detail": "9,5 kW toppeffekt",
+      "image_alt": "Motordeksel og kjededrift på Panquire T-01."
+    },
+    "cockpit": {
+      "label": "Instrumentpanel",
+      "heading": "Les av instrumentpanelet på T-01 ved vendepunktet",
+      "text": "Når du stopper ved et veiskille, kan du sjekke tripptelleren og batterinivået for å avgjøre når du skal snu. Hastigheten vises midt på det digitale instrumentpanelet på T-01. Den samme skjermen viser valgt kjøremodus.",
+      "image_alt": "Digitalt instrumentpanel på T-01 med hastighet, batterinivå og kjørt distanse."
+    }
+  }
+},
     "purchase": {
       "configuration": "Konfigurasjon",
       "select_variant": "Velg",
