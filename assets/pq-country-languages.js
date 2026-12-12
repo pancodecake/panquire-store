@@ -146,18 +146,22 @@ const recommended = new Map([
   ['RO', 'ro'], ['SE', 'sv'], ['TR', 'tr'], ['RU', 'ru'], ['CN', 'zh-cn'],
 ].flatMap(([countries, locale]) => countries.split(' ').map(code => [code, locale])));
 
-export function languageForCountry(country, available, preference = '', browserLanguages = []) {
+export function languageForCountry(country, available, ...preferences) {
   const codes = available.filter(Boolean);
   const normalized = new Map(codes.map(code => [code.toLowerCase(), code]));
-  const saved = normalized.get(preference.toLowerCase());
-  if (saved) return saved;
+  for (const preference of preferences.filter(Boolean)) {
+    const code = preference.toLowerCase();
+    const match = normalized.get(code) ?? normalized.get(code.split('-')[0]);
+    if (match) return match;
+  }
 
   const recommendation = recommended.get(country);
+  if (recommendation) {
+    return normalized.get(recommendation) ?? normalized.get('en') ?? codes[0] ?? '';
+  }
   const candidates = byCountry.get(country) ?? [];
-  const preferences = [recommendation, ...candidates, ...browserLanguages, 'en'].filter(Boolean);
 
-  for (const preference of preferences) {
-    const language = preference.toLowerCase();
+  for (const language of [...candidates, 'en']) {
     if (normalized.has(language)) return normalized.get(language);
     const base = language.split('-')[0];
     if (normalized.has(base)) return normalized.get(base);

@@ -9,117 +9,6 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "型號",
-    "type": "類型",
-    "color": "顏色",
-    "frame_material": "車架材質",
-    "warranty": "保修",
-    "after_sales_service": "售后服務",
-    "packaging": "包裝",
-    "package_contents": "包裝內容",
-    "container_loading": "集裝箱裝載量",
-    "motor": "電機",
-    "range_eco_mode": "續航里程（經濟模式）",
-    "climbing_ability": "爬坡能力",
-    "drivetrain": "傳動系統",
-    "chain": "鏈條",
-    "power_levels": "功率檔位",
-    "operation": "操作方式",
-    "configuration": "配置",
-    "battery_voltage": "電池電壓",
-    "nominal_battery_energy": "電池額定能量",
-    "charger": "充電器",
-    "charging_time": "充電時間",
-    "front_rear_suspension": "前后懸掛",
-    "rear_shock": "后減震器",
-    "suspension_rider_weight_range": "懸掛適用騎手體重",
-    "brakes": "制動系統",
-    "brake_disc_thickness": "剎車盤厚度",
-    "brake_lever": "剎車手柄",
-    "front_tire": "前輪胎",
-    "rear_tire": "后輪胎",
-    "tire_type": "輪胎類型",
-    "brake_pads": "剎車片",
-    "vehicle_dimensions": "車輛尺寸",
-    "net_weight": "凈重",
-    "gross_weight": "毛重",
-    "packing_dimensions": "包裝尺寸",
-    "overall_length": "總長度",
-    "overall_width": "總寬度",
-    "overall_height": "總高度",
-    "battery_cell_supplier": "電芯供應商",
-    "battery_pack_weight": "電池組重量"
-  },
-  "values": {
-    "electric_dirt_bike": "電動越野摩托車",
-    "electric_street_bike": "電動公路摩托車",
-    "black": "黑色",
-    "aluminum_alloy": "鋁合金",
-    "high_strength_aluminum_alloy": "高強度鋁合金",
-    "1_year_limited_warranty_motor_battery_and_controller": "電機、電池和控制器享有一年有限保修",
-    "double_carton": "雙層紙箱",
-    "chain_drive": "鏈條傳動",
-    "less_than_30": "小于30°",
-    "3_level_electronic_adjustment_low_medium_high": "三級電子調節：低、中、高",
-    "3_electronic_power_levels": "三個電子功率檔位",
-    "removable_lithium_battery_21700_cells": "可拆卸鋰電池，21700電芯",
-    "hydraulic_suspension": "液壓懸掛",
-    "adjustable_compression_rebound_and_preload": "壓縮、回彈和預載可調",
-    "dual_piston_hydraulic_disc_brakes": "雙活塞液壓碟剎",
-    "reach_adjustable": "手柄間距可調",
-    "tubed": "有內胎",
-    "hydraulic_brake_pads": "液壓剎車片",
-    "removable_lithium_ion_battery": "可拆卸鋰離子電池",
-    "hydraulic_disc_brakes": "液壓碟剎",
-    "1_year": "1年",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "摩托車、專用可拆卸電池、專用充電器及使用手冊",
-    "handlebar_buttons_no_clutch": "車把按鈕，無需離合器",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "可調式油液壓氮氣減震器，壓縮、回彈和預載可調"
-  },
-  "recommendations": "您可能也喜歡",
-  "description": {
-    "t_01": "輕巧強勁的電動越野摩托車，峰值功率9,500 W，扭矩270 Nm，配備60 V、31.2 Ah電池，適合青少年和成年人越野騎行。",
-    "t_02": "輕巧強勁的電動越野摩托車，峰值功率13,000 W，扭矩270 Nm，配備72 V、41 Ah電池，適合青少年和成年人越野騎行。",
-    "t_03": "輕巧的迷你電動摩托車，峰值功率9,500 W，扭矩270 Nm，配備60 V、31.2 Ah電池，適合青少年和成年人在城市道路騎行。"
-  },
-  "features": {
-    "battery": {
-      "label": "電池",
-      "heading": "T-02在經濟模式下能行駛多遠？",
-      "text": "長距離爬坡比平路行駛更耗電。T-02鋁合金車架內的72 V、41 Ah電池儲存2,952瓦時的能量。Panquire標稱經濟模式續航最長90公里。規劃返程時請考慮地形、速度、騎手體重和騎行條件。充滿電約需四小時。",
-      "image_alt": "Panquire T-02電動摩托車車架內的電池。"
-    },
-    "suspension": {
-      "label": "后懸掛",
-      "heading": "T-02后減震器如何適應路面",
-      "text": "后輪經過樹根時，車輪向上移動并壓縮彈簧。減震器控制懸掛的運動速度，幫助車輪重新接觸地面。T-02后懸掛可根據騎手體重和地形調節。",
-      "detail": "可調后減震器",
-      "image_alt": "Panquire T-02后減震器和后懸掛。"
-    },
-    "controls": {
-      "label": "操控",
-      "heading": "選擇T-01和T-02的功率檔位",
-      "text": "在狹窄路段，可通過車把選擇低功率檔位。兩款電動越野摩托車均有低、中、高三個電子檔位，開關控制油門可用的電機功率。根據地形和經驗選擇檔位，無需操作離合器。",
-      "detail": "三個電子功率檔位 | 車把控制 | 無離合器",
-      "image_alt": "Panquire T-02車把控制裝置和剎車手柄。"
-    },
-    "motor": {
-      "label": "電機",
-      "heading": "T-01如何驅動后輪",
-      "text": "出彎加速時，T-01電機驅動鏈輪，再由鏈條將動力傳遞至后輪。Panquire標稱峰值功率為9.5 kW，即電機短時輸出的最高功率。車輛標稱凈重為55公斤。",
-      "detail": "9.5 kW峰值功率",
-      "image_alt": "Panquire T-01電機蓋和鏈條傳動。"
-    },
-    "cockpit": {
-      "label": "儀表盤",
-      "heading": "在返程點查看T-01儀表盤",
-      "text": "在岔路口停車時，可以查看行程表和電池電量，判斷何時返程。T-01數字儀表盤中央顯示速度，同一屏幕還顯示所選騎行模式。",
-      "image_alt": "Panquire T-01數字儀表盤，顯示速度、電量和行程。"
-    }
-  }
-},
     "purchase": {
       "configuration": "配置",
       "select_variant": "選擇",
@@ -415,7 +304,7 @@
       "faq_t02_1_question": "什麼是電動越野摩托車？在哪裡可以騎它？",
       "faq_t02_1_answer_html": "電動越野摩托車是一種專為越野使用而設計的電池供電摩托車。在公園和允許電動摩托車通行的指定機動步道上或在獲得許可的私人土地上騎乘 T-02。在使用公共道路、自行車道或共享路徑之前，請先查看當地規則。",
       "faq_t02_2_question": "為什麼選擇 Panquire T-02 而不是替代品？",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
       "faq_t02_3_question": "T-02適合成人嗎？",
       "faq_t02_3_answer_html": "T-02 適合曾騎乘摩托車的青少年。由於最高時速為 100 km/h (62 mph)，峰值功率為 13,000 W，因此主要為成人體型的騎士設計。經測試，T-02 可承載體重最高 150 kg (331 lb) 的騎士，最適合身高超過 160 cm (5'3\") 的騎士。符合上述條件且年滿 16 歲的經驗騎士，在採取適當安全措施後，可以舒適且安心地騎乘 T-02。",
       "faq_t02_4_question": "一次充電的續航里程是多少？",
@@ -423,9 +312,9 @@
       "faq_t02_5_question": "我可以獲得什麼保固？",
       "faq_t02_5_answer_html": "Panquire 的<a href=\"{{ terms_url }}\">一年有限保固</a>自交貨日起涵蓋馬達、電池及控制器。您依法享有的消費者權利同樣適用。",
       "faq_t02_6_question": "出貨速度有多快？",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">運輸政策</a> for eligibility and timing.",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
       "faq_t02_7_question": "如果我需要幫助或服務怎麼辦？",
-      "faq_t02_7_answer_html": "發送電子郵件至 <a href=\"mailto:support@panquire.com\">support@panquire.com</a> 或使用我們的 <a href=\"{{ contact_url }}\">聯絡我們</a> 頁面。如果您已經訂購，請附上您的訂單號碼和問題的簡短描述。對於保固索賠，請附上您的購買證明，以便我們審查您的索賠並解釋後續步驟。"
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
     }
   },
   "blocks": {

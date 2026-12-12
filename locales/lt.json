@@ -304,7 +304,7 @@
       "faq_t02_1_question": "Kas yra elektrinis dviratis ir kur juo galima važiuoti?",
       "faq_t02_1_answer_html": "Elektrinis bekelės motociklas – tai akumuliatoriumi varomas motociklas, skirtas važiuoti bekelėje. Važiuokite T-02 parkuose ir tam skirtose motorizuotose trasose, kuriose leidžiama važiuoti elektriniais motociklais, arba privačioje žemėje su leidimu. Prieš važiuodami viešaisiais keliais, dviračių takais ar bendrais takais peržiūrėkite vietines taisykles.",
       "faq_t02_2_question": "Kodėl verta rinktis Panquire T-02, o ne alternatyvas?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
       "faq_t02_3_question": "Ar T-02 tinka suaugusiems?",
       "faq_t02_3_answer_html": "T-02 tinka ankstesnės važiavimo motociklu patirties turintiems paaugliams, tačiau dėl 100 km/h (62 mph) didžiausio greičio ir 13,000 W didžiausios galios jis pirmiausia skirtas suaugusiojo sudėjimo vairuotojams. Bandymai patvirtino, kad T-02 gali vežti iki 150 kg (331 lb) sveriančius vairuotojus ir geriausiai tinka aukštesniems nei 160 cm (5'3\"). Šias sąlygas atitinkantys patyrę vairuotojai nuo 16 metų gali važiuoti patogiai ir užtikrintai, laikydamiesi tinkamų saugos priemonių.",
       "faq_t02_4_question": "Koks yra atstumas vienu įkrovimu?",
@@ -312,9 +312,9 @@
       "faq_t02_5_question": "Kokią garantiją gaunu?",
       "faq_t02_5_answer_html": "Panquire <a href=\"{{ terms_url }}\">onų metų ribota garantija</a> taikoma varikliui, akumuliatoriui ir valdikliui nuo pristatymo datos. Taip pat galioja jūsų įstatymų nustatytos vartotojo teisės.",
       "faq_t02_6_question": "Kaip greitai jis bus išsiųstas?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Siuntimo politika</a> for eligibility and timing.",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
       "faq_t02_7_question": "Ką daryti, jei man reikia pagalbos ar paslaugų?",
-      "faq_t02_7_answer_html": "Siųskite el. laišką <a href=\"mailto:support@panquire.com\">support@panquire.com</a> arba naudokite mūsų <a href=\"{{ contact_url }}\">Susisiekite su mumis</a> puslapį. Jei jau užsisakėte, įtraukite savo užsakymo numerį ir trumpą problemos aprašymą. Jei norite pateikti pretenziją dėl garantijos, pridėkite pirkimo įrodymą, kad galėtume peržiūrėti pretenziją ir paaiškinti tolesnius veiksmus."
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
     }
   },
   "blocks": {

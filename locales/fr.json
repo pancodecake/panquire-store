@@ -9,129 +9,7 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "Modèle",
-    "type": "Type",
-    "color": "Couleur",
-    "frame_material": "Matériau du cadre",
-    "warranty": "Garantie",
-    "after_sales_service": "Service après-vente",
-    "packaging": "Emballage",
-    "package_contents": "Contenu de l’emballage",
-    "container_loading": "Chargement du conteneur",
-    "motor": "Moteur",
-    "range_eco_mode": "Autonomie en mode Eco",
-    "climbing_ability": "Capacité de montée",
-    "drivetrain": "Transmission",
-    "chain": "Chaîne",
-    "power_levels": "Niveaux de puissance",
-    "operation": "Commandes",
-    "configuration": "Configuration",
-    "battery_voltage": "Tension de la batterie",
-    "nominal_battery_energy": "Énergie nominale de la batterie",
-    "charger": "Chargeur",
-    "charging_time": "Temps de charge",
-    "front_rear_suspension": "Suspensions avant et arrière",
-    "rear_shock": "Amortisseur arrière",
-    "suspension_rider_weight_range": "Plage de poids du pilote",
-    "brakes": "Freins",
-    "brake_disc_thickness": "Épaisseur du disque de frein",
-    "brake_lever": "Levier de frein",
-    "front_tire": "Pneu avant",
-    "rear_tire": "Pneu arrière",
-    "tire_type": "Type de pneu",
-    "brake_pads": "Plaquettes de frein",
-    "vehicle_dimensions": "Dimensions du véhicule",
-    "net_weight": "Poids net",
-    "gross_weight": "Poids brut",
-    "packing_dimensions": "Dimensions de l’emballage",
-    "overall_length": "Longueur totale",
-    "overall_width": "Largeur totale",
-    "overall_height": "Hauteur totale",
-    "battery_cell_supplier": "Fournisseur des cellules",
-    "battery_pack_weight": "Poids de la batterie"
-  },
-  "values": {
-    "electric_dirt_bike": "Moto électrique tout-terrain",
-    "electric_street_bike": "Moto électrique de route",
-    "black": "Noir",
-    "aluminum_alloy": "Alliage d’aluminium",
-    "high_strength_aluminum_alloy": "Alliage d’aluminium haute résistance",
-    "1_year_limited_warranty_motor_battery_and_controller": "Garantie limitée d’un an sur le moteur, la batterie et le contrôleur",
-    "double_carton": "Double carton",
-    "chain_drive": "Transmission par chaîne",
-    "less_than_30": "Moins de 30°",
-    "3_level_electronic_adjustment_low_medium_high": "Réglage électronique à trois niveaux : faible, moyen et élevé",
-    "3_electronic_power_levels": "Trois niveaux de puissance électroniques",
-    "removable_lithium_battery_21700_cells": "Batterie au lithium amovible à cellules 21700",
-    "hydraulic_suspension": "Suspension hydraulique",
-    "adjustable_compression_rebound_and_preload": "Compression, détente et précharge réglables",
-    "dual_piston_hydraulic_disc_brakes": "Freins à disque hydrauliques à deux pistons",
-    "reach_adjustable": "Portée réglable",
-    "tubed": "Avec chambre à air",
-    "hydraulic_brake_pads": "Plaquettes de frein hydrauliques",
-    "removable_lithium_ion_battery": "Batterie lithium-ion amovible",
-    "hydraulic_disc_brakes": "Freins à disque hydrauliques",
-    "1_year": "1 an",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Moto, batterie amovible et chargeur adaptés au modèle, manuel d’utilisation",
-    "handlebar_buttons_no_clutch": "Boutons au guidon, sans embrayage",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Amortisseur oléopneumatique réglable, avec compression, détente et précharge réglables"
-  },
-  "recommendations": "Vous aimerez aussi",
-  "description": {
-    "t_01": "Moto électrique tout-terrain légère et puissante, avec 9 500 W de puissance maximale, 270 Nm de couple et une batterie de 60 V et 31,2 Ah, conçue pour les adolescents et les adultes.",
-    "t_02": "Moto électrique tout-terrain légère et puissante, avec 13 000 W de puissance maximale, 270 Nm de couple et une batterie de 72 V et 41 Ah, conçue pour les adolescents et les adultes.",
-    "t_03": "Mini moto électrique légère avec 9 500 W de puissance maximale, 270 Nm de couple et une batterie de 60 V et 31,2 Ah, conçue pour les adolescents et les adultes sur route."
-  },
-  "features": {
-    "battery": {
-      "label": "Batterie",
-      "heading": "Quelle distance le T-02 parcourt-il en mode Eco ?",
-      "text": "Une longue montée sollicite davantage la batterie qu’une distance équivalente sur terrain plat. Dans le cadre en aluminium du T-02, la batterie de 72 V et 41 Ah stocke 2 952 Wh. Panquire annonce jusqu’à 90 km en mode Eco. Pour le retour, tenez compte du terrain, de la vitesse, du poids du pilote et des conditions. Une charge complète prend environ quatre heures.",
-      "image_alt": "Batterie dans le cadre de la Panquire T-02."
-    },
-    "suspension": {
-      "label": "Suspension arrière",
-      "heading": "Comment l’amortisseur arrière du T-02 suit le terrain",
-      "text": "Lorsque la roue arrière franchit une racine, elle monte et comprime le ressort. L’amortisseur contrôle la vitesse du mouvement pour aider la roue à retrouver le contact avec le sol. La suspension arrière du T-02 se règle selon votre poids et le terrain.",
-      "detail": "Amortisseur arrière réglable",
-      "image_alt": "Amortisseur et suspension arrière de la Panquire T-02."
-    },
-    "controls": {
-      "label": "Commandes",
-      "heading": "Choisir un niveau de puissance sur les T-01 et T-02",
-      "text": "Sur un passage étroit, sélectionnez une puissance faible au guidon. Les deux motos proposent trois niveaux électroniques : faible, moyen et élevé. Le sélecteur détermine la puissance disponible à la poignée. Choisissez le niveau adapté au terrain et à votre expérience. Aucun embrayage à actionner.",
-      "detail": "3 niveaux électroniques | Commandes au guidon | Sans embrayage",
-      "image_alt": "Commandes au guidon et levier de frein de la Panquire T-02."
-    },
-    "motor": {
-      "label": "Moteur",
-      "heading": "Comment le T-01 entraîne sa roue arrière",
-      "text": "À l’accélération en sortie de virage, le moteur entraîne un pignon. La chaîne transmet le mouvement à la roue arrière. Panquire annonce une puissance maximale de 9,5 kW, disponible brièvement. Le poids net annoncé de la moto est de 55 kg.",
-      "detail": "Puissance maximale de 9,5 kW",
-      "image_alt": "Carter moteur et transmission par chaîne de la Panquire T-01."
-    },
-    "cockpit": {
-      "label": "Tableau de bord",
-      "heading": "Lire le tableau de bord du T-01 au point de retour",
-      "text": "À un croisement, consultez le compteur de trajet et le niveau de batterie pour décider du retour. La vitesse apparaît au centre du tableau de bord numérique du T-01. Le mode de conduite sélectionné figure sur le même écran.",
-      "image_alt": "Tableau de bord numérique du T-01 affichant la vitesse, la batterie et la distance."
-    }
-  }
-},
-    "localization": {
-      "home_title": "Panquire — Motos électriques tout-terrain et de route",
-      "home_description": "Découvrez les motos électriques tout-terrain et les mini-motos électriques Panquire. Comparez les T-01, T-02 et T-03 pour les chemins et les routes goudronnées.",
-      "overview": "Vue d’ensemble",
-      "performance": "Performances",
-      "charging": "Batterie et recharge",
-      "suspension": "Suspension et freins",
-      "dimensions": "Dimensions et poids"
-    },
     "shopping": {
-      "electric_dirt_bikes": "Motos électriques tout-terrain",
-      "electric_motorcycles": "Motos électriques",
       "shipping_included": "La livraison gratuite est comprise dans le prix du produit.",
       "taxes_may_apply": "Des taxes peuvent s’appliquer.",
       "conversion_fees": "Votre banque ou l’émetteur de votre carte peut facturer des frais de conversion.",
@@ -444,7 +322,7 @@
       "faq_t02_1_question": "Qu'est-ce qu'un vélo tout-terrain électrique, et où pouvez-vous en monter un ?",
       "faq_t02_1_answer_html": "Un vélo tout-terrain électrique est une moto à piles conçue pour une utilisation hors route. Montez le T-02 dans les parcs et sur les sentiers motorisés qui permettent des motos électriques ou sur un terrain privé avec permission. Vérifiez les règles locales avant d'utiliser les voies publiques, les pistes cyclables ou les pistes partagées.",
       "faq_t02_2_question": "Pourquoi choisir le Panquire T-02 plutôt que les alternatives ?",
-      "faq_t02_2_answer_html": "Le T-02 combine 13 kW de puissance de pointe, une batterie amovible 72V et un amortisseur arrière réglable au prix de son véhicule. Si vous envisagez le Sur-Ron Ultra Bee, le 79Bike Falcon Pro ou le Qronge x7, comparez les configurations exactes, les capacités des batteries et les prix d’achat dans <a href=\"{{ compare_url }}\">Panquire vs concurrents</a>.",
+      "faq_t02_2_answer_html": "Le T-02 combine 13 kW de puissance de pointe, une batterie amovible 72V et un amortisseur arrière réglable au prix de son véhicule. Si vous envisagez le Sur-Ron Ultra Bee, le 79Bike Falcon Pro ou le Qronge x7, comparez les configurations exactes, les capacités des batteries et les prix d’achat dans ",
       "faq_t02_3_question": "Le T-02 convient-il aux adultes ?",
       "faq_t02_3_answer_html": "Alors que le T-02 Convient aux adolescents ayant une expérience de conduite à moto, il est principalement conçu pour les cyclistes adultes en raison de sa vitesse maximale. 100 km/h (62 mph) et la puissance de crête de 13,000 W. Nos tests ont confirmé que le T-02 Peut soutenir les cyclistes pesant jusqu'à 150 kg (331 lb) et est idéal pour les cyclistes plus grands que 160 cm (5'3\"). Par conséquent, nous pouvons dire avec confiance que les coureurs expérimentés âgés de 16 et au-dessus, qui répondent à ces exigences peuvent surfer sur le T-02 Confortablement et en toute confiance, avec des précautions de sécurité appropriées.",
       "faq_t02_4_question": "Quelle est la gamme sur une seule charge ?",
@@ -452,9 +330,9 @@
       "faq_t02_5_question": "Quelle garantie ai-je ?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Garantie limitée d'un an</a> Couvre le moteur, la batterie et le contrôleur à partir de la date de livraison. Vos droits de consommation statutaires s'appliquent également.",
       "faq_t02_6_question": "À quelle vitesse sera-t-il expédié ?",
-      "faq_t02_6_answer_html": "Nous visons à envoyer les commandes en stock dans les trois jours ouvrables suivant la confirmation du paiement et tous les chèques requis. Si vous précommandez, vous verrez le calendrier applicable avant de payer. La livraison prend jusqu'à 30 jours civils à compter de la confirmation de commande aux États-Unis, au Canada, au Mexique et en Europe, et jusqu'à 35 jours civils ailleurs. voir le <a href=\"{{ shipping_url }}\">Politique d'expédition</a>.",
+      "faq_t02_6_answer_html": "Nous visons à envoyer les commandes en stock dans les trois jours ouvrables suivant la confirmation du paiement et tous les chèques requis. Si vous précommandez, vous verrez le calendrier applicable avant de payer. La livraison prend jusqu'à 30 jours civils à compter de la confirmation de commande aux États-Unis, au Canada, au Mexique et en Europe, et jusqu'à 35 jours civils ailleurs. voir le ",
       "faq_t02_7_question": "Que faire si j'ai besoin d'aide ou de service ?",
-      "faq_t02_7_answer_html": "email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> ou utilisez notre <a href=\"{{ contact_url }}\">Contactez nous</a> Page. Si vous avez déjà commandé, indiquez votre numéro de commande et une brève description du problème. Pour une réclamation de garantie, incluez votre preuve d'achat afin que nous puissions revoir votre réclamation et expliquer les prochaines étapes."
+      "faq_t02_7_answer_html": "email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> ou alors "
     }
   },
   "blocks": {

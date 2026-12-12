@@ -18,36 +18,6 @@
     pointer-events: none;
   }
 
-  .pq-announcement__snowcap-art { display: none; }
-
-  @media (min-width: 750px) {
-    .pq-announcement__snowcap-art {
-      display: block;
-      position: absolute;
-      inset: 0 0 auto;
-      z-index: 1;
-      width: 100%;
-      height: 75px;
-      pointer-events: none;
-    }
-
-    .pq-announcement__snowcap-overlay {
-      width: calc(2 * var(--pq-announcement-clearance) + 20px);
-      height: auto;
-      margin-inline: auto;
-      mask-image: linear-gradient(to right, transparent, #000 2px calc(100% - 2px), transparent);
-    }
-
-    .pq-announcement__snowcap-sides {
-      mask-image: linear-gradient(
-        to right,
-        #000 0 calc(50% - var(--pq-announcement-clearance) - 8px),
-        transparent calc(50% - var(--pq-announcement-clearance)) calc(50% + var(--pq-announcement-clearance)),
-        #000 calc(50% + var(--pq-announcement-clearance) + 8px) 100%
-      );
-    }
-  }
-
   .pq-announcement__message {
     display: block;
     box-sizing: border-box;
@@ -58,19 +28,6 @@
 {% endstyle %}
 <header class="pq pq-header">
   {% if section.settings.announcement != blank %}<div class="pq-announcement pq-announcement--snowcap">
-    <svg class="pq-announcement__snowcap-art" aria-hidden="true" focusable="false">
-      <defs>
-        {% comment %}Frame the solid top edge and mirror the tile to match its edges at each join.{% endcomment %}
-        <symbol id="pq-snowcap-image-{{ section.id }}" viewBox="7 228 2160 275">
-          <image href="{{ 'pq-announcement-snowcap.png' | asset_url }}" width="2172" height="724" />
-        </symbol>
-        <pattern id="pq-snowcap-pattern-{{ section.id }}" width="4320" height="300" patternUnits="userSpaceOnUse" patternTransform="scale(.27)">
-          <use href="#pq-snowcap-image-{{ section.id }}" width="2160" height="275" />
-          <use href="#pq-snowcap-image-{{ section.id }}" width="2160" height="275" transform="translate(4320 0) scale(-1 1)" />
-        </pattern>
-      </defs>
-      <rect class="pq-announcement__snowcap-sides" width="100%" height="100%" fill="url(#pq-snowcap-pattern-{{ section.id }})" />
-    </svg>
     <svg class="pq-announcement__snowcap-overlay" viewBox="0 230 2172 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
       <image href="{{ 'pq-announcement-snowcap-overlay.png' | asset_url }}" width="2172" height="724" />
     </svg>

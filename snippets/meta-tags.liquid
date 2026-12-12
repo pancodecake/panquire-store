@@ -69,15 +69,12 @@
   endif
   assign og_title = document_title | default: site_name
 
+  if seo_language == 'en'
   if request.page_type == 'index'
-    if seo_language == 'en'
-      assign document_title = 'Panquire Electric Dirt Bikes & Motorcycles'
-      assign og_description = 'Panquire electric dirt bikes and e-motorcycles combine affordability with performance. Shop high-performance electric dirt bikes for teens and adults, with free shipping from our US and EU warehouses. From off-road trails to the street, our bikes are powerful, lightweight, and sustainable, proving that electric is superior to gas.'
-    else
-      assign document_title = 'panquire.localization.home_title' | t
-      assign og_description = 'panquire.localization.home_description' | t
-    endif
+    assign document_title = 'Panquire Electric Dirt Bikes & Motorcycles'
     assign og_title = document_title
+    assign og_description = 'Panquire electric dirt bikes and e-motorcycles combine affordability with performance. Shop high-performance electric dirt bikes for teens and adults, with free shipping from our US and EU warehouses. From off-road trails to the street, our bikes are powerful, lightweight, and sustainable, proving that electric is superior to gas.'
+  endif
   endif
 
   if seo_language == 'en' and request.page_type == 'page' and page.handle == 'terms' and page_description.size > 160
@@ -155,7 +152,7 @@
 >
 <meta
   property="og:title"
-  content="{{ og_title | escape_once }}"
+  content="{{ og_title | escape }}"
 >
 <meta
   property="og:type"
@@ -163,7 +160,7 @@
 >
 <meta
   property="og:description"
-  content="{{ og_description | escape_once }}"
+  content="{{ og_description | escape }}"
 >
 
 {%- if page_image -%}
@@ -209,15 +206,15 @@
 >
 <meta
   name="twitter:title"
-  content="{{ og_title | escape_once }}"
+  content="{{ og_title | escape }}"
 >
 <meta
   name="twitter:description"
-  content="{{ og_description | escape_once }}"
+  content="{{ og_description | escape }}"
 >
 
 <title>
-  {{ document_title | escape_once }}
+  {{ document_title | escape }}
   {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
   {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
   {%- unless document_title contains site_name %} &ndash; {{ site_name }}{% endunless -%}
@@ -231,6 +228,6 @@
 {% if seo_description != blank %}
   <meta
     name="description"
-    content="{{ seo_description | escape_once }}"
+    content="{{ seo_description | escape }}"
   >
 {% endif %}

@@ -9,129 +9,7 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "Modello",
-    "type": "Tipo",
-    "color": "Colore",
-    "frame_material": "Materiale del telaio",
-    "warranty": "Garanzia",
-    "after_sales_service": "Assistenza post-vendita",
-    "packaging": "Imballaggio",
-    "package_contents": "Contenuto della confezione",
-    "container_loading": "Carico del container",
-    "motor": "Motore",
-    "range_eco_mode": "Autonomia in modalità Eco",
-    "climbing_ability": "Capacità di salita",
-    "drivetrain": "Trasmissione",
-    "chain": "Catena",
-    "power_levels": "Livelli di potenza",
-    "operation": "Comandi",
-    "configuration": "Configurazione",
-    "battery_voltage": "Tensione della batteria",
-    "nominal_battery_energy": "Energia nominale della batteria",
-    "charger": "Caricabatterie",
-    "charging_time": "Tempo di ricarica",
-    "front_rear_suspension": "Sospensioni anteriori e posteriori",
-    "rear_shock": "Ammortizzatore posteriore",
-    "suspension_rider_weight_range": "Intervallo di peso del pilota per la sospensione",
-    "brakes": "Freni",
-    "brake_disc_thickness": "Spessore del disco freno",
-    "brake_lever": "Leva del freno",
-    "front_tire": "Pneumatico anteriore",
-    "rear_tire": "Pneumatico posteriore",
-    "tire_type": "Tipo di pneumatico",
-    "brake_pads": "Pastiglie freno",
-    "vehicle_dimensions": "Dimensioni del veicolo",
-    "net_weight": "Peso netto",
-    "gross_weight": "Peso lordo",
-    "packing_dimensions": "Dimensioni dell’imballaggio",
-    "overall_length": "Lunghezza complessiva",
-    "overall_width": "Larghezza complessiva",
-    "overall_height": "Altezza complessiva",
-    "battery_cell_supplier": "Fornitore delle celle",
-    "battery_pack_weight": "Peso del pacco batteria"
-  },
-  "values": {
-    "electric_dirt_bike": "Moto elettrica da cross",
-    "electric_street_bike": "Moto elettrica stradale",
-    "black": "Nero",
-    "aluminum_alloy": "Lega di alluminio",
-    "high_strength_aluminum_alloy": "Lega di alluminio ad alta resistenza",
-    "1_year_limited_warranty_motor_battery_and_controller": "Garanzia limitata di un anno su motore, batteria e centralina",
-    "double_carton": "Doppio cartone",
-    "chain_drive": "Trasmissione a catena",
-    "less_than_30": "Meno di 30°",
-    "3_level_electronic_adjustment_low_medium_high": "Regolazione elettronica a tre livelli: basso, medio e alto",
-    "3_electronic_power_levels": "Tre livelli di potenza elettronici",
-    "removable_lithium_battery_21700_cells": "Batteria al litio rimovibile con celle 21700",
-    "hydraulic_suspension": "Sospensione idraulica",
-    "adjustable_compression_rebound_and_preload": "Compressione, ritorno e precarico regolabili",
-    "dual_piston_hydraulic_disc_brakes": "Freni a disco idraulici a due pistoncini",
-    "reach_adjustable": "Distanza della leva regolabile",
-    "tubed": "Con camera d’aria",
-    "hydraulic_brake_pads": "Pastiglie per freni idraulici",
-    "removable_lithium_ion_battery": "Batteria agli ioni di litio rimovibile",
-    "hydraulic_disc_brakes": "Freni a disco idraulici",
-    "1_year": "1 anno",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Moto, batteria rimovibile e caricabatterie specifici per il modello, manuale d’uso",
-    "handlebar_buttons_no_clutch": "Pulsanti sul manubrio, senza frizione",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Ammortizzatore oleoidraulico ad azoto regolabile, con compressione, ritorno e precarico regolabili"
-  },
-  "recommendations": "Potrebbe piacerti anche",
-  "description": {
-    "t_01": "Moto elettrica da cross leggera e potente con 9.500 W di potenza di picco, 270 Nm di coppia e batteria da 60 V e 31,2 Ah, progettata per adolescenti e adulti in fuoristrada.",
-    "t_02": "Moto elettrica da cross leggera e potente con 13.000 W di potenza di picco, 270 Nm di coppia e batteria da 72 V e 41 Ah, progettata per adolescenti e adulti in fuoristrada.",
-    "t_03": "Mini moto elettrica leggera con 9.500 W di potenza di picco, 270 Nm di coppia e batteria da 60 V e 31,2 Ah, progettata per adolescenti e adulti su strada."
-  },
-  "features": {
-    "battery": {
-      "label": "Batteria",
-      "heading": "Quanta strada percorre la T-02 in modalità Eco?",
-      "text": "Un percorso con una lunga salita richiede più energia rispetto alla stessa distanza in piano. Nel telaio in alluminio della T-02, la batteria da 72 V e 41 Ah immagazzina 2.952 Wh. Panquire indica fino a 90 km in modalità Eco. Per il ritorno considera terreno, velocità, peso del pilota e condizioni. Una ricarica completa richiede circa quattro ore.",
-      "image_alt": "Batteria nel telaio della Panquire T-02."
-    },
-    "suspension": {
-      "label": "Sospensione posteriore",
-      "heading": "Come l’ammortizzatore posteriore della T-02 segue il terreno",
-      "text": "Quando la ruota posteriore supera una radice, sale e comprime la molla. L’ammortizzatore controlla la velocità del movimento, aiutando la ruota a ritrovare il contatto con il terreno. La sospensione posteriore della T-02 si regola in base al peso del pilota e al terreno.",
-      "detail": "Ammortizzatore posteriore regolabile",
-      "image_alt": "Ammortizzatore e sospensione posteriore della Panquire T-02."
-    },
-    "controls": {
-      "label": "Comandi",
-      "heading": "Scegliere un livello di potenza su T-01 e T-02",
-      "text": "Per un tratto stretto seleziona una potenza bassa dal manubrio. Entrambe le moto offrono tre livelli elettronici: basso, medio e alto. Il selettore determina la potenza disponibile tramite l’acceleratore. Scegli il livello in base al terreno e alla tua esperienza. Non occorre azionare una frizione.",
-      "detail": "3 livelli elettronici | Comandi al manubrio | Senza frizione",
-      "image_alt": "Comandi al manubrio e leva del freno della Panquire T-02."
-    },
-    "motor": {
-      "label": "Motore",
-      "heading": "Come la T-01 aziona la ruota posteriore",
-      "text": "Accelerando all’uscita di una curva, il motore elettrico della T-01 aziona un pignone. La catena trasmette il movimento alla ruota posteriore. Panquire indica una potenza di picco di 9,5 kW, disponibile per brevi periodi. Il peso netto dichiarato è di 55 kg.",
-      "detail": "Potenza di picco di 9,5 kW",
-      "image_alt": "Coperchio del motore e trasmissione a catena della Panquire T-01."
-    },
-    "cockpit": {
-      "label": "Cruscotto",
-      "heading": "Leggere il cruscotto della T-01 al punto di ritorno",
-      "text": "Fermandoti a un bivio, controlla il contachilometri parziale e il livello della batteria per decidere quando tornare. La velocità appare al centro del cruscotto digitale della T-01. Lo stesso schermo mostra la modalità di guida selezionata.",
-      "image_alt": "Cruscotto digitale della T-01 con velocità, batteria e distanza percorsa."
-    }
-  }
-},
-    "localization": {
-      "home_title": "Panquire — Moto elettriche da cross e da strada",
-      "home_description": "Scopri le moto elettriche da cross e le mini moto elettriche Panquire. Confronta T-01, T-02 e T-03 per il fuoristrada e i percorsi asfaltati.",
-      "overview": "Panoramica",
-      "performance": "Prestazioni",
-      "charging": "Batteria e ricarica",
-      "suspension": "Sospensioni e freni",
-      "dimensions": "Dimensioni e peso"
-    },
     "shopping": {
-      "electric_dirt_bikes": "Moto elettriche da cross",
-      "electric_motorcycles": "Moto elettriche",
       "shipping_included": "La spedizione gratuita è inclusa nel prezzo del prodotto.",
       "taxes_may_apply": "Potrebbero essere applicate imposte.",
       "conversion_fees": "La tua banca o l’emittente della carta potrebbe addebitare commissioni di conversione.",
@@ -444,7 +322,7 @@
       "faq_t02_1_question": "Cos'è una bici da cross elettrica e dove puoi guidarne una?",
       "faq_t02_1_answer_html": "Una Dirt Bike elettrica è una moto a batteria progettata per l'uso fuoristrada. Percorri il T-02 nei parchi e su percorsi motorizzati designati che consentono motociclette elettriche o su terreno privato con il permesso. Controlla le regole locali prima di utilizzare strade pubbliche, piste ciclabili o percorsi condivisi.",
       "faq_t02_2_question": "Perché scegliere le alternative Panquire T-02?",
-      "faq_t02_2_answer_html": "Il T-02 combina 13 kW di picco del motore, una batteria rimovibile 72V e un ammortizzatore posteriore regolabile al prezzo del veicolo indicato. Se stai considerando Sur-Ron Ultra Bee, 79Bike Falcon Pro o Qronge X7 Spark, confronta le configurazioni esatte, le capacità della batteria e i prezzi di acquisto in <a href=\"{{ compare_url }}\">Panquire vs concorrenti</a>.",
+      "faq_t02_2_answer_html": "Il T-02 combina 13 kW di picco del motore, una batteria rimovibile 72V e un ammortizzatore posteriore regolabile al prezzo del veicolo indicato. Se stai considerando Sur-Ron Ultra Bee, 79Bike Falcon Pro o Qronge X7 Spark, confronta le configurazioni esatte, le capacità della batteria e i prezzi di acquisto in ",
       "faq_t02_3_question": "Il T-02 è adatto per gli adulti?",
       "faq_t02_3_answer_html": "Sebbene il T-02 sia adatto per adolescenti con una precedente esperienza di guida in moto, è progettato principalmente per i ciclisti di dimensioni adulti grazie alla sua velocità massima di 100 km/h (62 mph) e potenza di picco di 13,000 W. Il nostro test ha confermato che il T-02 può supportare i motociclisti che pesano fino a 150 kg (331 lb) ed è ideale per i ciclisti più alti di 160 cm (5 ' 3 \"). Pertanto, possiamo affermare con sicurezza che i motociclisti esperti di età 16 e oltre che soddisfano questi requisiti possono cavalcare il T-02 in modo confortevole e sicuro, con adeguate precauzioni di sicurezza.",
       "faq_t02_4_question": "Qual è l'intervallo con una singola carica?",
@@ -452,9 +330,9 @@
       "faq_t02_5_question": "Che garanzia ricevo?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Garanzia limitata di un anno</a> Copre il motore, la batteria e il controller dalla data di consegna. Si applicano anche i tuoi diritti legali per i consumatori.",
       "faq_t02_6_question": "Quanto velocemente spedirà?",
-      "faq_t02_6_answer_html": "Miriamo a inviare ordini in stock entro tre giorni lavorativi dalla conferma del pagamento e da eventuali assegni richiesti. Se prenoti, vedrai la pianificazione applicabile prima di pagare. La consegna richiede fino a 30 giorni di calendario dalla conferma dell'ordine negli Stati Uniti, Canada, Messico ed Europa e fino a 35 giorni di calendario altrove. Vedi il <a href=\"{{ shipping_url }}\">Politica di spedizione</a>.",
+      "faq_t02_6_answer_html": "Miriamo a inviare ordini in stock entro tre giorni lavorativi dalla conferma del pagamento e da eventuali assegni richiesti. Se prenoti, vedrai la pianificazione applicabile prima di pagare. La consegna richiede fino a 30 giorni di calendario dalla conferma dell'ordine negli Stati Uniti, Canada, Messico ed Europa e fino a 35 giorni di calendario altrove. Vedi il ",
       "faq_t02_7_question": "E se ho bisogno di aiuto o servizio?",
-      "faq_t02_7_answer_html": "Posta elettronica <a href=\"mailto:support@panquire.com\">support@panquire.com</a> o usa il nostro <a href=\"{{ contact_url }}\">Contattaci</a> pagina. Se hai già ordinato, includi il numero dell'ordine e una breve descrizione del problema. Per un reclamo in garanzia, includi la tua prova di acquisto in modo che possiamo rivedere la tua richiesta e spiegare i passaggi successivi."
+      "faq_t02_7_answer_html": "Posta elettronica <a href=\"mailto:support@panquire.com\">support@panquire.com</a> o "
     }
   },
   "blocks": {

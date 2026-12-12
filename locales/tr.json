@@ -9,129 +9,7 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "Model",
-    "type": "Tür",
-    "color": "Renk",
-    "frame_material": "Kadro malzemesi",
-    "warranty": "Garanti",
-    "after_sales_service": "Satış sonrası hizmet",
-    "packaging": "Ambalaj",
-    "package_contents": "Paket içeriği",
-    "container_loading": "Konteyner yükleme kapasitesi",
-    "motor": "Motor",
-    "range_eco_mode": "Menzil — Eco modu",
-    "climbing_ability": "Tırmanma kabiliyeti",
-    "drivetrain": "Aktarma",
-    "chain": "Zincir",
-    "power_levels": "Güç seviyeleri",
-    "operation": "Kullanım",
-    "configuration": "Yapılandırma",
-    "battery_voltage": "Batarya voltajı",
-    "nominal_battery_energy": "Nominal batarya enerjisi",
-    "charger": "Şarj cihazı",
-    "charging_time": "Şarj süresi",
-    "front_rear_suspension": "Ön ve arka süspansiyon",
-    "rear_shock": "Arka amortisör",
-    "suspension_rider_weight_range": "Süspansiyon sürücü ağırlığı aralığı",
-    "brakes": "Frenler",
-    "brake_disc_thickness": "Fren diski kalınlığı",
-    "brake_lever": "Fren kolu",
-    "front_tire": "Ön lastik",
-    "rear_tire": "Arka lastik",
-    "tire_type": "Lastik türü",
-    "brake_pads": "Fren balataları",
-    "vehicle_dimensions": "Araç boyutları",
-    "net_weight": "Net ağırlık",
-    "gross_weight": "Brüt ağırlık",
-    "packing_dimensions": "Paket boyutları",
-    "overall_length": "Toplam uzunluk",
-    "overall_width": "Toplam genişlik",
-    "overall_height": "Toplam yükseklik",
-    "battery_cell_supplier": "Batarya hücresi tedarikçisi",
-    "battery_pack_weight": "Batarya paketi ağırlığı"
-  },
-  "values": {
-    "electric_dirt_bike": "Elektrikli arazi motosikleti",
-    "electric_street_bike": "Elektrikli yol motosikleti",
-    "black": "Siyah",
-    "aluminum_alloy": "Alüminyum alaşım",
-    "high_strength_aluminum_alloy": "Yüksek dayanımlı alüminyum alaşım",
-    "1_year_limited_warranty_motor_battery_and_controller": "Motor, batarya ve kontrol ünitesi için bir yıl sınırlı garanti",
-    "double_carton": "Çift karton kutu",
-    "chain_drive": "Zincir tahriki",
-    "less_than_30": "30° altı",
-    "3_level_electronic_adjustment_low_medium_high": "Üç seviyeli elektronik ayar: düşük, orta ve yüksek",
-    "3_electronic_power_levels": "Üç elektronik güç seviyesi",
-    "removable_lithium_battery_21700_cells": "21700 hücreli çıkarılabilir lityum batarya",
-    "hydraulic_suspension": "Hidrolik süspansiyon",
-    "adjustable_compression_rebound_and_preload": "Ayarlanabilir sıkışma, geri tepme ve ön yük",
-    "dual_piston_hydraulic_disc_brakes": "Çift pistonlu hidrolik disk frenler",
-    "reach_adjustable": "Ayarlanabilir kol mesafesi",
-    "tubed": "İç lastikli",
-    "hydraulic_brake_pads": "Hidrolik fren balataları",
-    "removable_lithium_ion_battery": "Çıkarılabilir lityum iyon batarya",
-    "hydraulic_disc_brakes": "Hidrolik disk frenler",
-    "1_year": "1 yıl",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motosiklet, modele özel çıkarılabilir batarya ve şarj cihazı, kullanım kılavuzu",
-    "handlebar_buttons_no_clutch": "Gidon düğmeleri, debriyaj yok",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Sıkışma, geri tepme ve ön yük ayarlı yağlı hidrolik azotlu amortisör"
-  },
-  "recommendations": "Bunları da beğenebilirsiniz",
-  "description": {
-    "t_01": "9.500 W tepe güç, 270 Nm tork ve 60 V, 31,2 Ah bataryaya sahip hafif ve güçlü elektrikli arazi motosikleti. Gençlerin ve yetişkinlerin arazi sürüşü için tasarlanmıştır.",
-    "t_02": "13.000 W tepe güç, 270 Nm tork ve 72 V, 41 Ah bataryaya sahip hafif ve güçlü elektrikli arazi motosikleti. Gençlerin ve yetişkinlerin arazi sürüşü için tasarlanmıştır.",
-    "t_03": "9.500 W tepe güç, 270 Nm tork ve 60 V, 31,2 Ah bataryaya sahip hafif mini elektrikli motosiklet. Gençlerin ve yetişkinlerin yol sürüşü için tasarlanmıştır."
-  },
-  "features": {
-    "battery": {
-      "label": "Batarya",
-      "heading": "T-02 Eco modunda ne kadar yol gidebilir?",
-      "text": "Uzun bir tırmanış içeren parkur, aynı mesafedeki düz yoldan daha fazla batarya tüketir. T-02’nin alüminyum kadrosundaki 72 V, 41 Ah batarya 2.952 Wh enerji depolar. Panquire Eco modunda 90 km’ye kadar menzil belirtir. Dönüşü planlarken araziyi, hızı, sürücü ağırlığını ve koşulları hesaba katın. Tam şarj yaklaşık dört saat sürer.",
-      "image_alt": "Panquire T-02 kadrosundaki batarya."
-    },
-    "suspension": {
-      "label": "Arka süspansiyon",
-      "heading": "T-02 arka amortisörü araziye nasıl uyum sağlar?",
-      "text": "Arka tekerlek bir kökün üzerinden geçerken yükselir ve yayı sıkıştırır. Amortisör süspansiyonun hareket hızını kontrol ederek tekerleğin bir sonraki engele kadar tekrar yere temas etmesine yardımcı olur. T-02’nin arka süspansiyonu sürücünün ağırlığına ve araziye göre ayarlanabilir.",
-      "detail": "Ayarlanabilir arka amortisör",
-      "image_alt": "Panquire T-02 arka amortisörü ve süspansiyonu."
-    },
-    "controls": {
-      "label": "Kontroller",
-      "heading": "T-01 ve T-02’de güç seviyesi seçimi",
-      "text": "Dar bir parkur bölümü için gidondan düşük güç seviyesini seçin. Her iki elektrikli arazi motosikletinde düşük, orta ve yüksek olmak üzere üç elektronik seviye bulunur. Anahtar, gaz koluyla kullanılabilen motor gücünü belirler. Araziye ve deneyiminize uygun seviyeyi seçin. Debriyaj kullanmanız gerekmez.",
-      "detail": "3 elektronik güç seviyesi | Gidondan kontrol | Debriyaj yok",
-      "image_alt": "Panquire T-02 gidon kontrolleri ve fren kolu."
-    },
-    "motor": {
-      "label": "Motor",
-      "heading": "T-01 arka tekerleği nasıl hareket ettirir?",
-      "text": "Virajdan çıkarken hızlandığınızda T-01’in elektrik motoru bir dişliyi döndürür. Zincir bu hareketi arka tekerleğe aktarır. Panquire kısa süreyle sunulan en yüksek güç olan 9,5 kW tepe güç belirtir. Beyan edilen net ağırlık 55 kg’dır.",
-      "detail": "9,5 kW tepe güç",
-      "image_alt": "Panquire T-01 motor kapağı ve zincir tahriki."
-    },
-    "cockpit": {
-      "label": "Gösterge paneli",
-      "heading": "Dönüş noktasında T-01 gösterge panelini okuma",
-      "text": "Bir yol ayrımında durduğunuzda ne kadar yol aldığınızı görmek için yol sayacını, ne zaman dönmeniz gerektiğine karar vermek için de batarya seviyesini kontrol edin. Hız, T-01’in dijital gösterge panelinin ortasında görünür. Seçili sürüş modu da aynı ekranda gösterilir.",
-      "image_alt": "Hızı, batarya seviyesini ve yol mesafesini gösteren T-01 dijital paneli."
-    }
-  }
-},
-    "localization": {
-      "home_title": "Panquire — Elektrikli arazi ve yol motosikletleri",
-      "home_description": "Panquire elektrikli arazi motosikletlerini ve mini elektrikli motosikletlerini keşfedin. Arazi ve asfalt sürüşleri için T-01, T-02 ve T-03 modellerini karşılaştırın.",
-      "overview": "Genel bakış",
-      "performance": "Performans",
-      "charging": "Batarya ve şarj",
-      "suspension": "Süspansiyon ve frenler",
-      "dimensions": "Boyutlar ve ağırlık"
-    },
     "shopping": {
-      "electric_dirt_bikes": "Elektrikli arazi motosikletleri",
-      "electric_motorcycles": "Elektrikli motosikletler",
       "shipping_included": "Ücretsiz gönderim ürün fiyatına dahildir.",
       "taxes_may_apply": "Vergi uygulanabilir.",
       "conversion_fees": "Bankanız veya kart sağlayıcınız döviz dönüştürme ücreti alabilir.",
@@ -444,7 +322,7 @@
       "faq_t02_1_question": "Elektrikli kir bisiklet nedir ve nereye binebilirsiniz?",
       "faq_t02_1_answer_html": "Elektrikli kir bisikleti, arazi kullanımı için tasarlanmış pille çalışan bir motosiklettir. T-02 parklarda ve elektrikli motosikletlere izin veren belirlenmiş motorlu parkurlarda veya izinli özel arazide sürün. Halka açık yolları, bisiklet yollarını veya ortak yolları kullanmadan önce yerel kuralları kontrol edin.",
       "faq_t02_2_question": "Alternatifler yerine neden Panquire T-02'yi seçmelisiniz?",
-      "faq_t02_2_answer_html": "T-02, listelenen araç fiyatında 13 kW tepe motor gücünü, çıkarılabilir 72V pili ve ayarlanabilir bir arka şoku birleştirir. Sur-Ron Ultra Bee, 79bike Falcon Pro veya Qronge X7 Spark'ı düşünüyorsanız, tam konfigürasyonları, pil kapasitelerini ve satın alma fiyatlarını karşılaştırın. <a href=\"{{ compare_url }}\">Panquire rakiplere karşı</a>.",
+      "faq_t02_2_answer_html": "T-02, listelenen araç fiyatında 13 kW tepe motor gücünü, çıkarılabilir 72V pili ve ayarlanabilir bir arka şoku birleştirir. Sur-Ron Ultra Bee, 79bike Falcon Pro veya Qronge X7 Spark'ı düşünüyorsanız, tam konfigürasyonları, pil kapasitelerini ve satın alma fiyatlarını karşılaştırın. ",
       "faq_t02_3_question": "T-02 yetişkinler için uygun mu?",
       "faq_t02_3_answer_html": "iken T-02 Daha önce motosiklet sürme deneyimi olan gençler için uygundur, en yüksek hızı nedeniyle öncelikle yetişkin boyutunda biniciler için tasarlanmıştır. 100 km/h (62 mph) ve en yüksek gücü 13,000 W. Testimiz, T-02 ağırlığa kadar binenleri destekleyebilir 150 kg (331 lb) ve daha uzun biniciler için idealdir. 160 cm (5'3\") Bu nedenle, deneyimli binicilerin yaşlandığını güvenle söyleyebiliriz. 16 ve bu gereksinimleri karşılayanların üzerinde T-02 Uygun güvenlik önlemleri ile rahat ve güvenle.",
       "faq_t02_4_question": "Tek bir şarjda menzil nedir?",
@@ -452,9 +330,9 @@
       "faq_t02_5_question": "Hangi garantiyi alırım?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Bir yıllık sınırlı garanti</a> Teslimat tarihinden itibaren motoru, pili ve kontrol cihazını kapsar. Yasal tüketici haklarınız da geçerlidir.",
       "faq_t02_6_question": "Ne kadar hızlı gönderilecek?",
-      "faq_t02_6_answer_html": "Ödeme onayından ve gerekli çeklerden sonra stok siparişlerini üç iş günü içinde göndermeyi amaçlıyoruz. Ön sipariş verirseniz, ödeme yapmadan önce geçerli programı göreceksiniz. Teslimat, Amerika Birleşik Devletleri, Kanada, Meksika ve Avrupa'da sipariş onayından sonra 30 takvim gününe kadar ve başka yerlerde 35 takvim gününe kadar sürer. görmek <a href=\"{{ shipping_url }}\">nakliye politikası</a>.",
+      "faq_t02_6_answer_html": "Ödeme onayından ve gerekli çeklerden sonra stok siparişlerini üç iş günü içinde göndermeyi amaçlıyoruz. Ön sipariş verirseniz, ödeme yapmadan önce geçerli programı göreceksiniz. Teslimat, Amerika Birleşik Devletleri, Kanada, Meksika ve Avrupa'da sipariş onayından sonra 30 takvim gününe kadar ve başka yerlerde 35 takvim gününe kadar sürer. görmek ",
       "faq_t02_7_question": "Yardıma veya hizmete ihtiyacım olursa ne olur?",
-      "faq_t02_7_answer_html": "emanet <a href=\"mailto:support@panquire.com\">support@panquire.com</a> veya bizimkileri kullan <a href=\"{{ contact_url }}\">Bizimle iletişime geçin</a> sayfa. Daha önce sipariş verdiyseniz, sipariş numaranızı ve sorunun kısa bir açıklamasını ekleyin. Bir garanti talebi için, talebinizi gözden geçirip sonraki adımları açıklayabilmemiz için satın alma belgenizi ekleyin."
+      "faq_t02_7_answer_html": "emanet <a href=\"mailto:support@panquire.com\">support@panquire.com</a> veya "
     }
   },
   "blocks": {

@@ -9,129 +9,7 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "Mẫu xe",
-    "type": "Loại",
-    "color": "Màu sắc",
-    "frame_material": "Vật liệu khung",
-    "warranty": "Bảo hành",
-    "after_sales_service": "Dịch vụ sau bán hàng",
-    "packaging": "Đóng gói",
-    "package_contents": "Thành phần trong hộp",
-    "container_loading": "Số lượng xếp công-ten-nơ",
-    "motor": "Động cơ",
-    "range_eco_mode": "Quãng đường ở chế độ Eco",
-    "climbing_ability": "Khả năng leo dốc",
-    "drivetrain": "Hệ truyền động",
-    "chain": "Xích",
-    "power_levels": "Các mức công suất",
-    "operation": "Điều khiển",
-    "configuration": "Cấu hình",
-    "battery_voltage": "Điện áp pin",
-    "nominal_battery_energy": "Năng lượng danh định của pin",
-    "charger": "Bộ sạc",
-    "charging_time": "Thời gian sạc",
-    "front_rear_suspension": "Hệ thống treo trước và sau",
-    "rear_shock": "Giảm xóc sau",
-    "suspension_rider_weight_range": "Khoảng cân nặng người lái phù hợp với hệ thống treo",
-    "brakes": "Phanh",
-    "brake_disc_thickness": "Độ dày đĩa phanh",
-    "brake_lever": "Tay phanh",
-    "front_tire": "Lốp trước",
-    "rear_tire": "Lốp sau",
-    "tire_type": "Loại lốp",
-    "brake_pads": "Má phanh",
-    "vehicle_dimensions": "Kích thước xe",
-    "net_weight": "Khối lượng tịnh",
-    "gross_weight": "Khối lượng cả bì",
-    "packing_dimensions": "Kích thước đóng gói",
-    "overall_length": "Chiều dài tổng thể",
-    "overall_width": "Chiều rộng tổng thể",
-    "overall_height": "Chiều cao tổng thể",
-    "battery_cell_supplier": "Nhà cung cấp cell pin",
-    "battery_pack_weight": "Khối lượng bộ pin"
-  },
-  "values": {
-    "electric_dirt_bike": "Xe mô tô điện địa hình",
-    "electric_street_bike": "Xe mô tô điện đường phố",
-    "black": "Đen",
-    "aluminum_alloy": "Hợp kim nhôm",
-    "high_strength_aluminum_alloy": "Hợp kim nhôm độ bền cao",
-    "1_year_limited_warranty_motor_battery_and_controller": "Bảo hành giới hạn một năm cho động cơ, pin và bộ điều khiển",
-    "double_carton": "Thùng carton hai lớp",
-    "chain_drive": "Truyền động bằng xích",
-    "less_than_30": "Dưới 30°",
-    "3_level_electronic_adjustment_low_medium_high": "Điều chỉnh điện tử ba mức: thấp, trung bình và cao",
-    "3_electronic_power_levels": "Ba mức công suất điện tử",
-    "removable_lithium_battery_21700_cells": "Pin lithium tháo rời với cell 21700",
-    "hydraulic_suspension": "Hệ thống treo thủy lực",
-    "adjustable_compression_rebound_and_preload": "Điều chỉnh được độ nén, hồi và tải trước",
-    "dual_piston_hydraulic_disc_brakes": "Phanh đĩa thủy lực hai piston",
-    "reach_adjustable": "Điều chỉnh được khoảng cách tay phanh",
-    "tubed": "Có săm",
-    "hydraulic_brake_pads": "Má phanh thủy lực",
-    "removable_lithium_ion_battery": "Pin lithium-ion tháo rời",
-    "hydraulic_disc_brakes": "Phanh đĩa thủy lực",
-    "1_year": "1 năm",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Xe, pin tháo rời và bộ sạc dành riêng cho mẫu xe, sách hướng dẫn sử dụng",
-    "handlebar_buttons_no_clutch": "Nút trên tay lái, không có côn",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Giảm xóc dầu thủy lực nạp khí nitơ, điều chỉnh được độ nén, hồi và tải trước"
-  },
-  "recommendations": "Có thể bạn cũng thích",
-  "description": {
-    "t_01": "Xe mô tô điện địa hình nhẹ và mạnh mẽ, có công suất cực đại 9.500 W, mô-men xoắn 270 Nm và pin 60 V, 31,2 Ah. Thiết kế cho thanh thiếu niên và người lớn đi địa hình.",
-    "t_02": "Xe mô tô điện địa hình nhẹ và mạnh mẽ, có công suất cực đại 13.000 W, mô-men xoắn 270 Nm và pin 72 V, 41 Ah. Thiết kế cho thanh thiếu niên và người lớn đi địa hình.",
-    "t_03": "Xe mô tô điện mini nhẹ, có công suất cực đại 9.500 W, mô-men xoắn 270 Nm và pin 60 V, 31,2 Ah. Thiết kế cho thanh thiếu niên và người lớn đi đường phố."
-  },
-  "features": {
-    "battery": {
-      "label": "Pin",
-      "heading": "T-02 đi được bao xa ở chế độ Eco?",
-      "text": "Một cung đường có dốc dài tiêu hao pin nhiều hơn cùng quãng đường trên mặt phẳng. Trong khung nhôm của T-02, pin 72 V, 41 Ah lưu trữ 2.952 Wh năng lượng. Panquire công bố quãng đường tối đa 90 km ở chế độ Eco. Khi lên kế hoạch quay về, hãy tính đến địa hình, tốc độ, cân nặng người lái và điều kiện di chuyển. Sạc đầy mất khoảng bốn giờ.",
-      "image_alt": "Pin trong khung xe Panquire T-02."
-    },
-    "suspension": {
-      "label": "Hệ thống treo sau",
-      "heading": "Giảm xóc sau của T-02 thích ứng với địa hình như thế nào?",
-      "text": "Khi bánh sau vượt qua một rễ cây, bánh xe nâng lên và lò xo bị nén. Giảm xóc kiểm soát tốc độ chuyển động của hệ thống treo, giúp bánh xe tiếp xúc lại với mặt đất trước chướng ngại tiếp theo. Hệ thống treo sau của T-02 có thể điều chỉnh theo cân nặng người lái và địa hình.",
-      "detail": "Giảm xóc sau có thể điều chỉnh",
-      "image_alt": "Giảm xóc và hệ thống treo sau của Panquire T-02."
-    },
-    "controls": {
-      "label": "Điều khiển",
-      "heading": "Chọn mức công suất trên T-01 và T-02",
-      "text": "Với đoạn đường hẹp, hãy chọn mức công suất thấp trên tay lái. Cả hai xe địa hình điện đều có ba mức điện tử: thấp, trung bình và cao. Công tắc quyết định công suất động cơ có thể sử dụng qua tay ga. Hãy chọn mức phù hợp với địa hình và kinh nghiệm. Bạn không cần điều khiển côn.",
-      "detail": "3 mức công suất điện tử | Điều khiển trên tay lái | Không có côn",
-      "image_alt": "Bộ điều khiển trên tay lái và tay phanh của Panquire T-02."
-    },
-    "motor": {
-      "label": "Động cơ",
-      "heading": "T-01 truyền lực đến bánh sau như thế nào?",
-      "text": "Khi bạn tăng tốc ra khỏi khúc cua, động cơ điện của T-01 quay một bánh răng. Xích truyền chuyển động đến bánh sau. Panquire công bố công suất cực đại 9,5 kW, là công suất cao nhất động cơ cung cấp trong thời gian ngắn. Khối lượng tịnh công bố là 55 kg.",
-      "detail": "Công suất cực đại 9,5 kW",
-      "image_alt": "Nắp động cơ và bộ truyền động xích của Panquire T-01."
-    },
-    "cockpit": {
-      "label": "Bảng đồng hồ",
-      "heading": "Đọc bảng đồng hồ T-01 tại điểm quay về",
-      "text": "Khi dừng tại ngã rẽ, hãy xem đồng hồ hành trình và mức pin để quyết định thời điểm quay về. Tốc độ hiển thị ở giữa bảng đồng hồ kỹ thuật số của T-01. Màn hình này cũng hiển thị chế độ lái đã chọn.",
-      "image_alt": "Bảng đồng hồ kỹ thuật số T-01 hiển thị tốc độ, mức pin và quãng đường."
-    }
-  }
-},
-    "localization": {
-      "home_title": "Panquire — Xe mô tô điện địa hình và đường phố",
-      "home_description": "Khám phá xe mô tô điện địa hình và xe mô tô điện mini Panquire. So sánh T-01, T-02 và T-03 cho đường mòn và đường trải nhựa.",
-      "overview": "Tổng quan",
-      "performance": "Hiệu năng",
-      "charging": "Pin và sạc",
-      "suspension": "Hệ thống treo và phanh",
-      "dimensions": "Kích thước và trọng lượng"
-    },
     "shopping": {
-      "electric_dirt_bikes": "Xe mô tô điện địa hình",
-      "electric_motorcycles": "Xe mô tô điện",
       "shipping_included": "Giá sản phẩm đã bao gồm phí giao hàng miễn phí.",
       "taxes_may_apply": "Có thể áp dụng thuế.",
       "conversion_fees": "Ngân hàng hoặc đơn vị phát hành thẻ có thể thu phí chuyển đổi ngoại tệ.",
@@ -444,7 +322,7 @@
       "faq_t02_1_question": "Xe đạp điện là gì, và bạn có thể đi xe ở đâu?",
       "faq_t02_1_answer_html": "Xe đạp điện là một chiếc xe máy chạy bằng pin được thiết kế để sử dụng cho địa hình. Đi xe T-02 tại các công viên và trên những con đường mòn có động cơ được chỉ định cho phép xe máy điện, hoặc trên đất tư nhân được phép. Kiểm tra các quy tắc địa phương trước khi sử dụng đường công cộng, làn đường dành cho xe đạp hoặc đường đi chung.",
       "faq_t02_2_question": "Tại sao chọn Panquire T-02 thay vì các lựa chọn thay thế?",
-      "faq_t02_2_answer_html": "T-02 kết hợp công suất động cơ cao nhất 13 kW, pin 72V có thể tháo rời và giảm xóc sau có thể điều chỉnh theo giá xe niêm yết của nó. Nếu bạn đang xem xét Sur-Ron Ultra Bee, 79Bike Falcon Pro hoặc Qronge X7 Spark, hãy so sánh cấu hình chính xác, dung lượng pin và giá mua trong <a href=\"{{ compare_url }}\">Panquire vs đối thủ cạnh tranh</a>.",
+      "faq_t02_2_answer_html": "T-02 kết hợp công suất động cơ cao nhất 13 kW, pin 72V có thể tháo rời và giảm xóc sau có thể điều chỉnh theo giá xe niêm yết của nó. Nếu bạn đang xem xét Sur-Ron Ultra Bee, 79Bike Falcon Pro hoặc Qronge X7 Spark, hãy so sánh cấu hình chính xác, dung lượng pin và giá mua trong ",
       "faq_t02_3_question": "T-02 có phù hợp với người lớn không?",
       "faq_t02_3_answer_html": "Trong khi T-02 thích hợp cho thanh thiếu niên có kinh nghiệm lái xe máy, nó chủ yếu được thiết kế cho những người lái xe cỡ lớn do tốc độ tối đa của nó 100 km/h (62 mph) và công suất đỉnh của 13,000 W. Thử nghiệm của chúng tôi đã xác nhận rằng T-02 có thể hỗ trợ các tay đua cân nặng lên đến 150 kg (331 lb) và lý tưởng cho những người đi xe cao hơn 160 cm (5'3\"). Do đó, chúng tôi có thể tự tin nói rằng những tay đua có kinh nghiệm 16 và ở trên, những người đáp ứng các yêu cầu này có thể đi T-02 thoải mái và tự tin, với các biện pháp phòng ngừa an toàn thích hợp.",
       "faq_t02_4_question": "Phạm vi trên một lần sạc là bao nhiêu?",
@@ -452,9 +330,9 @@
       "faq_t02_5_question": "Tôi được bảo hành gì?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Bảo hành giới hạn một năm</a> Bao gồm động cơ, pin và bộ điều khiển kể từ ngày giao hàng. Quyền của người tiêu dùng theo luật định của bạn cũng được áp dụng.",
       "faq_t02_6_question": "Nó sẽ vận chuyển nhanh như thế nào?",
-      "faq_t02_6_answer_html": "Chúng tôi mong muốn gửi đơn đặt hàng trong vòng ba ngày làm việc sau khi xác nhận thanh toán và bất kỳ séc bắt buộc nào. Nếu bạn đặt hàng trước, bạn sẽ thấy lịch trình áp dụng trước khi thanh toán. Giao hàng mất tối đa 30 ngày theo lịch kể từ khi xác nhận đơn hàng ở Hoa Kỳ, Canada, Mexico và Châu Âu, và tối đa 35 ngày theo lịch ở nơi khác. xem <a href=\"{{ shipping_url }}\">Chính sách vận chuyển</a>.",
+      "faq_t02_6_answer_html": "Chúng tôi mong muốn gửi đơn đặt hàng trong vòng ba ngày làm việc sau khi xác nhận thanh toán và bất kỳ séc bắt buộc nào. Nếu bạn đặt hàng trước, bạn sẽ thấy lịch trình áp dụng trước khi thanh toán. Giao hàng mất tối đa 30 ngày theo lịch kể từ khi xác nhận đơn hàng ở Hoa Kỳ, Canada, Mexico và Châu Âu, và tối đa 35 ngày theo lịch ở nơi khác. xem ",
       "faq_t02_7_question": "Nếu tôi cần trợ giúp hoặc dịch vụ thì sao?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> hoặc sử dụng của chúng tôi <a href=\"{{ contact_url }}\">Liên hệ với chúng tôi</a> trang. Nếu bạn đã đặt hàng, hãy bao gồm số đơn đặt hàng của bạn và mô tả ngắn về vấn đề. Đối với yêu cầu bảo hành, hãy bao gồm bằng chứng mua hàng của bạn để chúng tôi có thể xem xét yêu cầu của bạn và giải thích các bước tiếp theo."
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> hoặc là "
     }
   },
   "blocks": {

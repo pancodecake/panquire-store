@@ -9,18 +9,7 @@
  */
 {
   "panquire": {
-    "localization": {
-      "home_title": "Panquire Electric Dirt Bikes & Motorcycles",
-      "home_description": "Explore Panquire electric dirt bikes and mini electric motorcycles. Compare the T-01, T-02 and T-03, from off-road trails to paved rides.",
-      "overview": "Overview",
-      "performance": "Performance",
-      "charging": "Battery & charging",
-      "suspension": "Suspension & brakes",
-      "dimensions": "Dimensions & weight"
-    },
     "shopping": {
-      "electric_dirt_bikes": "Electric Dirt Bikes",
-      "electric_motorcycles": "Electric Motorcycles",
       "shipping_included": "Free shipping is included in the product price.",
       "taxes_may_apply": "Taxes may apply.",
       "conversion_fees": "Your bank or card provider may charge conversion fees.",
@@ -292,7 +281,7 @@
       "the_60v_31_2ah_battery_comes_out": "The 60V 31.2Ah battery comes out so you can take it to an outlet and charge it with the supplied 6A charger. For an out-and-back ride, use the stated Eco range as a starting point. Sustained climbs, loose ground and higher speeds can shorten it. Leave enough charge for the return leg.",
       "panquire_t_02_price_and_performance": "Panquire T-02 / Price and performance",
       "a_72v_electric_dirt_bike_for_demanding": "A 72V electric dirt bike for demanding trails",
-      "the_t_02_pairs_a_13_kw": "We made the <strong>T-02</strong> for riders who simply want better performance. It's a direct <strong>battery and power upgrade over the T-01</strong>, designed to rival more expensive bikes in the premium segment. It can compete with industry-leading models like the <strong>Sur-Ron Ultra Bee, Qronge X7 Spark, and KTM Freeride E</strong> while still being more affordable. And if you don't believe us, you can see for yourself on our <a href=\"https://panquire.com/pages/compare\"><strong>Comparison Page</strong></a>.",
+      "the_t_02_pairs_a_13_kw": "The T-02 pairs a 13 kW peak motor with a removable 2,952 Wh battery and an adjustable rear shock. The Qronge X7 Spark lists 12 kW peak and a larger 3,600 Wh battery. If you’re choosing between them, weigh that extra battery capacity against the T-02’s vehicle price and equipment. Peak power alone tells you little about how either bike accelerates or handles.",
       "13_kw_peak_performance": "13 kW peak performance",
       "stated_top_speed_of_100_km_h": "Stated top speed of 100 km/h (about 62 mph), depending on riding conditions.",
       "removable_72v_41ah_battery": "Removable 72V 41Ah battery",
@@ -333,7 +322,7 @@
       "faq_t02_1_question": "What is an electric dirt bike, and where can you ride one?",
       "faq_t02_1_answer_html": "An electric dirt bike is a battery-powered motorcycle designed for off-road use. Ride the T-02 at parks and on designated motorized trails that permit electric motorcycles, or on private land with permission. Check local rules before using public roads, bike lanes or shared paths.",
       "faq_t02_2_question": "Why choose the Panquire T-02 over alternatives?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
       "faq_t02_3_question": "Is the T-02 suitable for adults?",
       "faq_t02_3_answer_html": "While the T-02 is suitable for teenagers with prior motorcycle riding experience, it is primarily designed for adult-sized riders due to its top speed of 100 km/h (62 mph) and peak power of 13,000 W. Our testing has confirmed that the T-02 can support riders weighing up to 150 kg (331 lb) and is ideal for riders taller than 160 cm (5'3\"). Therefore, we can confidently say that experienced riders aged 16 and above who meet these requirements can ride the T-02 comfortably and confidently, with appropriate safety precautions.",
       "faq_t02_4_question": "What is the range on a single charge?",
@@ -341,9 +330,9 @@
       "faq_t02_5_question": "What warranty do I get?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">one-year limited warranty</a> covers the motor, battery and controller from the date of delivery. Your statutory consumer rights also apply.",
       "faq_t02_6_question": "How fast will it ship?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Shipping Policy</a> for eligibility and timing.",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
       "faq_t02_7_question": "What if I need help or service?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or use our <a href=\"{{ contact_url }}\">Contact Us</a> page. If you’ve already ordered, include your order number and a short description of the issue. For a warranty claim, include your proof of purchase so we can review your claim and explain the next steps."
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
     }
   },
   "accessibility": {

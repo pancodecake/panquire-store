@@ -9,129 +9,7 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-      "labels": {
-        "model": "Model",
-        "type": "Type",
-        "color": "Kleur",
-        "frame_material": "Framemateriaal",
-        "warranty": "Garantie",
-        "after_sales_service": "Service na aankoop",
-        "packaging": "Verpakking",
-        "package_contents": "Inhoud van de verpakking",
-        "container_loading": "Containerbelading",
-        "motor": "Motor",
-        "range_eco_mode": "Actieradius in Eco-modus",
-        "climbing_ability": "Klimvermogen",
-        "drivetrain": "Aandrijving",
-        "chain": "Ketting",
-        "power_levels": "Vermogensstanden",
-        "operation": "Bediening",
-        "configuration": "Configuratie",
-        "battery_voltage": "Accuspanning",
-        "nominal_battery_energy": "Nominale accu-energie",
-        "charger": "Oplader",
-        "charging_time": "Laadtijd",
-        "front_rear_suspension": "Voor- en achtervering",
-        "rear_shock": "Achterschokdemper",
-        "suspension_rider_weight_range": "Gewichtsbereik voor de vering",
-        "brakes": "Remmen",
-        "brake_disc_thickness": "Dikte remschijf",
-        "brake_lever": "Remhendel",
-        "front_tire": "Voorband",
-        "rear_tire": "Achterband",
-        "tire_type": "Bandtype",
-        "brake_pads": "Remblokken",
-        "vehicle_dimensions": "Voertuigafmetingen",
-        "net_weight": "Nettogewicht",
-        "gross_weight": "Brutogewicht",
-        "packing_dimensions": "Verpakkingsafmetingen",
-        "overall_length": "Totale lengte",
-        "overall_width": "Totale breedte",
-        "overall_height": "Totale hoogte",
-        "battery_cell_supplier": "Leverancier van accucellen",
-        "battery_pack_weight": "Accugewicht"
-      },
-      "values": {
-        "electric_dirt_bike": "Elektrische crossmotor",
-        "electric_street_bike": "Elektrische motorfiets",
-        "black": "Zwart",
-        "aluminum_alloy": "Aluminiumlegering",
-        "high_strength_aluminum_alloy": "Hoogwaardige aluminiumlegering",
-        "1_year_limited_warranty_motor_battery_and_controller": "1 jaar beperkte garantie op motor, accu en regelaar",
-        "double_carton": "Dubbele kartonnen verpakking",
-        "chain_drive": "Kettingaandrijving",
-        "less_than_30": "Minder dan 30°",
-        "3_level_electronic_adjustment_low_medium_high": "3 elektronische vermogensstanden: laag, midden en hoog",
-        "3_electronic_power_levels": "3 elektronische vermogensstanden",
-        "removable_lithium_battery_21700_cells": "Uitneembare lithiumaccu met 21700-cellen",
-        "hydraulic_suspension": "Hydraulische vering",
-        "adjustable_compression_rebound_and_preload": "Instelbare ingaande en uitgaande demping en veervoorspanning",
-        "dual_piston_hydraulic_disc_brakes": "Hydraulische schijfremmen met twee zuigers",
-        "reach_adjustable": "Verstelbare greepafstand",
-        "tubed": "Met binnenband",
-        "hydraulic_brake_pads": "Remblokken voor hydraulische remmen",
-        "removable_lithium_ion_battery": "Uitneembare lithium-ionaccu",
-        "hydraulic_disc_brakes": "Hydraulische schijfremmen",
-        "1_year": "1 jaar",
-        "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motorfiets, modelspecifieke uitneembare accu en oplader, en handleiding",
-        "handlebar_buttons_no_clutch": "Stuurknoppen, zonder koppeling",
-        "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Verstelbare oliehydraulische stikstofschokdemper met instelbare ingaande en uitgaande demping en veervoorspanning"
-      },
-      "recommendations": "Misschien ook interessant",
-      "description": {
-        "t_01": "Lichte, krachtige elektrische crossmotor met 9.500 W piekvermogen, 270 Nm koppel en een accu van 60 V en 31,2 Ah, ontworpen voor offroad rijden door tieners en volwassenen.",
-        "t_02": "Lichte, krachtige elektrische crossmotor met 13.000 W piekvermogen, 270 Nm koppel en een accu van 72 V en 41 Ah, ontworpen voor offroad rijden door tieners en volwassenen.",
-        "t_03": "Lichte elektrische minimotorfiets met 9.500 W piekvermogen, 270 Nm koppel en een accu van 60 V en 31,2 Ah, ontworpen voor tieners en volwassenen die op straat rijden."
-      },
-      "features": {
-        "battery": {
-          "label": "Accu",
-          "heading": "Hoe ver komt de T-02 in Eco-modus?",
-          "text": "Een route met een lange klim vraagt meer van de accu dan dezelfde afstand op vlak terrein. In het aluminium frame van de T-02 slaat de accu van 72 V en 41 Ah 2.952 wattuur op. Panquire geeft in Eco-modus een actieradius van maximaal 90 km op. Houd bij het plannen van de terugrit rekening met terrein, snelheid, gewicht van de rijder en omstandigheden. Thuis duurt volledig opladen ongeveer vier uur.",
-          "image_alt": "Accu in het frame van een elektrische Panquire T-02."
-        },
-        "suspension": {
-          "label": "Achtervering",
-          "heading": "Hoe de achterschokdemper van de T-02 het terrein volgt",
-          "text": "Wanneer de achterband over een wortel rijdt, veert het wiel omhoog en wordt de schroefveer samengedrukt. De schokdemper bepaalt hoe snel de vering beweegt, zodat het wiel voor de volgende hobbel weer contact kan maken. Op de Panquire T-02 kun je de achtervering afstellen op je gewicht en het terrein.",
-          "detail": "Verstelbare achterschokdemper",
-          "image_alt": "Achterschokdemper en achtervering van een elektrische Panquire T-02."
-        },
-        "controls": {
-          "label": "Bediening",
-          "heading": "Een vermogensstand kiezen op de T-01 en T-02",
-          "text": "Voor een smal stuk van het parcours kies je via het stuur een lage vermogensstand. Beide elektrische crossmotoren hebben drie elektronische standen: laag, midden en hoog. De schakelaar bepaalt hoeveel motorvermogen beschikbaar is via de gashendel. Kies de stand die bij het terrein en je ervaring past. Je hoeft geen koppeling te bedienen.",
-          "detail": "3 elektronische vermogensstanden | Stuurbediening | Geen koppeling",
-          "image_alt": "Stuurbediening en remhendel van een elektrische Panquire T-02."
-        },
-        "motor": {
-          "label": "Motor",
-          "heading": "Hoe de T-01 het achterwiel aandrijft",
-          "text": "Als je uit een bocht accelereert, drijft de elektromotor van de T-01 een tandwiel aan. De ketting brengt die beweging over op het achterwiel. Panquire geeft een piekvermogen van 9,5 kW op, het hoogste vermogen dat de motor kortstondig levert. Stap je af om op een smal pad te keren, dan heb je een motorfiets met een opgegeven nettogewicht van 55 kg in handen.",
-          "detail": "9,5 kW piekvermogen",
-          "image_alt": "Motorafdekking en kettingaandrijving van een elektrische Panquire T-01."
-        },
-        "cockpit": {
-          "label": "Dashboard",
-          "heading": "Het dashboard van de T-01 aflezen bij het keerpunt",
-          "text": "Als je bij een splitsing stopt, zie je op de ritteller hoe ver je bent gekomen. Bekijk ook het accuniveau om te bepalen wanneer je terug moet. Je snelheid staat groot midden op het digitale dashboard van de T-01. Op hetzelfde scherm staat de gekozen rijstand, zodat je die kunt controleren voordat je weer vertrekt.",
-          "image_alt": "Digitaal dashboard van de Panquire T-01 met snelheid, accuniveau en ritafstand."
-        }
-      }
-    },
-    "localization": {
-      "home_title": "Panquire — Elektrische crossmotoren en motorfietsen",
-      "home_description": "Ontdek de elektrische crossmotoren en minimotorfietsen van Panquire. Vergelijk de T-01, T-02 en T-03 voor onverharde paden en verharde wegen.",
-      "overview": "Overzicht",
-      "performance": "Prestaties",
-      "charging": "Accu en opladen",
-      "suspension": "Vering en remmen",
-      "dimensions": "Afmetingen en gewicht"
-    },
     "shopping": {
-      "electric_dirt_bikes": "Elektrische crossmotoren",
-      "electric_motorcycles": "Elektrische motorfietsen",
       "shipping_included": "Gratis verzending is inbegrepen in de productprijs.",
       "taxes_may_apply": "Er kunnen belastingen van toepassing zijn.",
       "conversion_fees": "Je bank of kaartaanbieder kan omrekenkosten in rekening brengen.",
@@ -444,7 +322,7 @@
       "faq_t02_1_question": "Wat is een elektrische crossmotor en waar kun je er op rijden?",
       "faq_t02_1_answer_html": "Een elektrische crossmotor is een op batterijen werkende motorfiets die is ontworpen voor off-road gebruik. Berijd de T-02 in parken en op aangewezen gemotoriseerde paden die elektrische motorfietsen toestaan, of op privéland met toestemming. Controleer de lokale regels voordat u openbare wegen, fietspaden of gedeelde paden gebruikt.",
       "faq_t02_2_question": "Waarom kiezen voor de Panquire T-02 boven alternatieven?",
-      "faq_t02_2_answer_html": "De T-02 combineert 13 kW piekmotorvermogen, een verwijderbare 72V batterij en een instelbare achterschok tegen de vermelde prijs van het voertuig. Als u de Sur-Ron Ultra Bee, 79Bike Falcon Pro of Qronge X7 Spark overweegt, vergelijk dan de exacte configuraties, batterijcapaciteiten en aankoopprijzen in <a href=\"{{ compare_url }}\">Panquire VS concurrenten</a>.",
+      "faq_t02_2_answer_html": "De T-02 combineert 13 kW piekmotorvermogen, een verwijderbare 72V batterij en een instelbare achterschok tegen de vermelde prijs van het voertuig. Als u de Sur-Ron Ultra Bee, 79Bike Falcon Pro of Qronge X7 Spark overweegt, vergelijk dan de exacte configuraties, batterijcapaciteiten en aankoopprijzen in ",
       "faq_t02_3_question": "Is de T-02 geschikt voor volwassenen?",
       "faq_t02_3_answer_html": "terwijl de T-02 is geschikt voor tieners met eerdere motorrijervaring, het is voornamelijk ontworpen voor rijders ter grootte van een volwassene vanwege de topsnelheid van 100 km/h (62 mph) en piekvermogen van 13,000 W. Onze tests hebben bevestigd dat de T-02 kan ruiters ondersteunen die tot 150 kg (331 lb) en is ideaal voor rijders groter dan 160 cm (5'3\") Daarom kunnen we vol vertrouwen zeggen dat ervaren ruiters ouder worden 16 en hoger die aan deze vereisten voldoen, kunnen op de T-02 Comfortabel en zelfverzekerd, met passende veiligheidsmaatregelen.",
       "faq_t02_4_question": "Wat is het bereik op een enkele lading?",
@@ -452,9 +330,9 @@
       "faq_t02_5_question": "Welke garantie krijg ik?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Een jaar beperkte garantie</a> Dekt de motor, batterij en controller vanaf de datum van levering. Uw wettelijke consumentenrechten zijn ook van toepassing.",
       "faq_t02_6_question": "Hoe snel wordt het verzonden?",
-      "faq_t02_6_answer_html": "We streven ernaar om bestellingen op voorraad binnen drie werkdagen na betalingsbevestiging en eventuele vereiste cheques te verzenden. Als u pre-ordert, ziet u het toepasselijke schema voordat u betaalt. Levering duurt tot 30 Kalenderdagen vanaf de orderbevestiging in de Verenigde Staten, Canada, Mexico en Europa, en tot 35 kalenderdagen elders. zie de <a href=\"{{ shipping_url }}\">Verzendbeleid</a>.",
+      "faq_t02_6_answer_html": "We streven ernaar om bestellingen op voorraad binnen drie werkdagen na betalingsbevestiging en eventuele vereiste cheques te verzenden. Als u pre-ordert, ziet u het toepasselijke schema voordat u betaalt. Levering duurt tot 30 Kalenderdagen vanaf de orderbevestiging in de Verenigde Staten, Canada, Mexico en Europa, en tot 35 kalenderdagen elders. zie de ",
       "faq_t02_7_question": "Wat als ik hulp of service nodig heb?",
-      "faq_t02_7_answer_html": "email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> of gebruik onze <a href=\"{{ contact_url }}\">Neem contact op</a> pagina. Als je al hebt besteld, voeg dan je bestelnummer en een korte beschrijving van het probleem toe. Voeg voor een garantieclaim uw aankoopbewijs toe, zodat we uw claim kunnen bekijken en de volgende stappen kunnen uitleggen."
+      "faq_t02_7_answer_html": "email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> of "
     }
   },
   "blocks": {

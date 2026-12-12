@@ -9,117 +9,6 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "Model",
-    "type": "Tip",
-    "color": "Barva",
-    "frame_material": "Material okvirja",
-    "warranty": "Garancija",
-    "after_sales_service": "Poprodajne storitve",
-    "packaging": "Embalaža",
-    "package_contents": "Vsebina paketa",
-    "container_loading": "Nalaganje zabojnika",
-    "motor": "Motor",
-    "range_eco_mode": "Doseg v načinu Eco",
-    "climbing_ability": "Sposobnost vzpenjanja",
-    "drivetrain": "Pogon",
-    "chain": "Veriga",
-    "power_levels": "Stopnje moči",
-    "operation": "Upravljanje",
-    "configuration": "Konfiguracija",
-    "battery_voltage": "Napetost baterije",
-    "nominal_battery_energy": "Nazivna energija baterije",
-    "charger": "Polnilnik",
-    "charging_time": "Čas polnjenja",
-    "front_rear_suspension": "Sprednje in zadnje vzmetenje",
-    "rear_shock": "Zadnji blažilnik",
-    "suspension_rider_weight_range": "Območje teže voznika za vzmetenje",
-    "brakes": "Zavore",
-    "brake_disc_thickness": "Debelina zavornega koluta",
-    "brake_lever": "Zavorna ročica",
-    "front_tire": "Sprednja pnevmatika",
-    "rear_tire": "Zadnja pnevmatika",
-    "tire_type": "Vrsta pnevmatike",
-    "brake_pads": "Zavorne ploščice",
-    "vehicle_dimensions": "Mere vozila",
-    "net_weight": "Neto teža",
-    "gross_weight": "Bruto teža",
-    "packing_dimensions": "Mere embalaže",
-    "overall_length": "Skupna dolžina",
-    "overall_width": "Skupna širina",
-    "overall_height": "Skupna višina",
-    "battery_cell_supplier": "Dobavitelj baterijskih celic",
-    "battery_pack_weight": "Teža baterijskega sklopa"
-  },
-  "values": {
-    "electric_dirt_bike": "Električni terenski motocikel",
-    "electric_street_bike": "Električni cestni motocikel",
-    "black": "Črna",
-    "aluminum_alloy": "Aluminijeva zlitina",
-    "high_strength_aluminum_alloy": "Visokotrdna aluminijeva zlitina",
-    "1_year_limited_warranty_motor_battery_and_controller": "Enoletna omejena garancija za motor, baterijo in krmilnik",
-    "double_carton": "Dvojna kartonska škatla",
-    "chain_drive": "Verižni pogon",
-    "less_than_30": "Manj kot 30°",
-    "3_level_electronic_adjustment_low_medium_high": "Tri elektronske stopnje: nizka, srednja in visoka",
-    "3_electronic_power_levels": "Tri elektronske stopnje moči",
-    "removable_lithium_battery_21700_cells": "Odstranljiva litijeva baterija s celicami 21700",
-    "hydraulic_suspension": "Hidravlično vzmetenje",
-    "adjustable_compression_rebound_and_preload": "Nastavljivi kompresija, povratek in prednapetost",
-    "dual_piston_hydraulic_disc_brakes": "Hidravlične kolutne zavore z dvema batoma",
-    "reach_adjustable": "Nastavljiva oddaljenost ročice",
-    "tubed": "Z zračnico",
-    "hydraulic_brake_pads": "Ploščice za hidravlične zavore",
-    "removable_lithium_ion_battery": "Odstranljiva litij-ionska baterija",
-    "hydraulic_disc_brakes": "Hidravlične kolutne zavore",
-    "1_year": "1 leto",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motocikel, odstranljiva baterija in polnilnik za posamezni model ter uporabniški priročnik",
-    "handlebar_buttons_no_clutch": "Gumbi na krmilu, brez sklopke",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Nastavljivi oljno-hidravlični dušikov blažilnik z nastavitvijo kompresije, povratka in prednapetosti"
-  },
-  "recommendations": "Morda vam bo všeč tudi",
-  "description": {
-    "t_01": "Lahek in zmogljiv električni terenski motocikel z največjo močjo 9.500 W, navorom 270 Nm in baterijo 60 V / 31,2 Ah. Namenjen je terenski vožnji mladostnikov in odraslih.",
-    "t_02": "Lahek in zmogljiv električni terenski motocikel z največjo močjo 13.000 W, navorom 270 Nm in baterijo 72 V / 41 Ah. Namenjen je terenski vožnji mladostnikov in odraslih.",
-    "t_03": "Lahek električni minimotocikel z največjo močjo 9.500 W, navorom 270 Nm in baterijo 60 V / 31,2 Ah. Namenjen je cestni vožnji mladostnikov in odraslih."
-  },
-  "features": {
-    "battery": {
-      "label": "Baterija",
-      "heading": "Kako daleč lahko T-02 prevozi v načinu Eco?",
-      "text": "Pot z dolgim vzponom porabi več energije kot enaka razdalja po ravnem. Baterija 72 V in 41 Ah v aluminijastem okvirju modela T-02 shrani 2.952 Wh energije. Panquire navaja do 90 km dosega v načinu Eco. Pri načrtovanju povratka upoštevajte teren, hitrost, težo voznika in razmere. Popolno polnjenje traja približno štiri ure.",
-      "image_alt": "Baterija v okvirju motocikla Panquire T-02."
-    },
-    "suspension": {
-      "label": "Zadnje vzmetenje",
-      "heading": "Kako zadnji blažilnik modela T-02 sledi terenu",
-      "text": "Ko zadnje kolo zapelje čez korenino, se dvigne in stisne vzmet. Blažilnik nadzoruje hitrost gibanja vzmetenja, da se kolo pred naslednjo oviro znova dotakne tal. Zadnje vzmetenje modela T-02 je mogoče prilagoditi teži voznika in terenu.",
-      "detail": "Nastavljivi zadnji blažilnik",
-      "image_alt": "Zadnji blažilnik in vzmetenje motocikla Panquire T-02."
-    },
-    "controls": {
-      "label": "Upravljanje",
-      "heading": "Izbira stopnje moči pri modelih T-01 in T-02",
-      "text": "Za ozek del poti na krmilu izberite nizko stopnjo moči. Oba električna terenska motocikla imata tri elektronske stopnje: nizko, srednjo in visoko. Stikalo določa moč motorja, ki je na voljo prek ročice za plin. Stopnjo izberite glede na teren in izkušnje. Sklopke ni treba uporabljati.",
-      "detail": "3 elektronske stopnje moči | Upravljanje na krmilu | Brez sklopke",
-      "image_alt": "Upravljalni elementi in zavorna ročica na krmilu motocikla Panquire T-02."
-    },
-    "motor": {
-      "label": "Motor",
-      "heading": "Kako T-01 poganja zadnje kolo",
-      "text": "Pri pospeševanju iz ovinka elektromotor modela T-01 poganja verižnik. Veriga prenese gibanje na zadnje kolo. Panquire navaja največjo moč 9,5 kW, ki jo motor zagotavlja kratek čas. Navedena neto teža je 55 kg.",
-      "detail": "Največja moč 9,5 kW",
-      "image_alt": "Pokrov motorja in verižni pogon motocikla Panquire T-01."
-    },
-    "cockpit": {
-      "label": "Instrumentna plošča",
-      "heading": "Odčitavanje instrumentne plošče T-01 na točki obrata",
-      "text": "Ko se ustavite na razcepu poti, preverite števec poti in stanje baterije, da se odločite, kdaj se vrniti. Hitrost je prikazana na sredini digitalne instrumentne plošče modela T-01. Na istem zaslonu je prikazan tudi izbrani način vožnje.",
-      "image_alt": "Digitalna instrumentna plošča T-01 s hitrostjo, stanjem baterije in prevoženo razdaljo."
-    }
-  }
-},
     "purchase": {
       "configuration": "Konfiguracija",
       "select_variant": "Izberite",
@@ -415,7 +304,7 @@
       "faq_t02_1_question": "Kaj je električni terenski motocikel in kje ga lahko vozite?",
       "faq_t02_1_answer_html": "Električni terenski motocikel je motocikel na baterijski pogon, zasnovan za terensko uporabo. Vozite T-02 v parkih in na določenih motoriziranih poteh, ki dovoljujejo električne motorje, ali na zasebnih zemljiščih z dovoljenjem. Pred uporabo javnih cest, kolesarskih stez ali skupnih poti preverite lokalne predpise.",
       "faq_t02_2_question": "Zakaj izbrati Panquire T-02 namesto alternativ?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
       "faq_t02_3_question": "Ali je T-02 primeren za odrasle?",
       "faq_t02_3_answer_html": "Medtem ko je T-02 primeren za najstnike s predhodnimi izkušnjami z vožnjo motornih koles, je zaradi svoje največje hitrosti 100 km/h (62 mph) in največje moči 13,000 W zasnovan predvsem za odrasle voznike. Naše testiranje je potrdilo, da lahko T-02 podpira kolesarje s težo do 150 kg (331 lb) in je idealen za kolesarje, višje od 160 cm (5'3\"). Zato lahko z gotovostjo trdimo, da izkušeni kolesarji starosti 16 in več ki izpolnjujejo te zahteve, lahko vozijo T-02 udobno in samozavestno, z ustreznimi varnostnimi ukrepi.",
       "faq_t02_4_question": "Kakšen je doseg z enim polnjenjem?",
@@ -423,9 +312,9 @@
       "faq_t02_5_question": "Kakšno garancijo dobim?",
       "faq_t02_5_answer_html": "<a href=\"{{ terms_url }}\">Enoletna omejena garancija</a> družbe Panquire krije motor, baterijo in krmilnik od dneva dostave. Veljajo tudi vaše zakonske pravice potrošnika.",
       "faq_t02_6_question": "Kako hitro bo odposlano?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Politika pošiljanja</a> for eligibility and timing.",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
       "faq_t02_7_question": "Kaj pa, če potrebujem pomoč ali storitev?",
-      "faq_t02_7_answer_html": "Pošljite e-pošto <a href=\"mailto:support@panquire.com\">support@panquire.com</a> ali uporabite našo stran <a href=\"{{ contact_url }}\">Pišite nam</a>. Če ste že naročili, vključite številko naročila in kratek opis težave. Za garancijski zahtevek priložite dokazilo o nakupu, da bomo lahko pregledali vaš zahtevek in pojasnili naslednje korake."
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
     }
   },
   "blocks": {

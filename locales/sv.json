@@ -9,129 +9,7 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "Modell",
-    "type": "Typ",
-    "color": "Färg",
-    "frame_material": "Rammaterial",
-    "warranty": "Garanti",
-    "after_sales_service": "Service efter köp",
-    "packaging": "Förpackning",
-    "package_contents": "Förpackningens innehåll",
-    "container_loading": "Containerlastning",
-    "motor": "Motor",
-    "range_eco_mode": "Räckvidd i Eco-läge",
-    "climbing_ability": "Klättringsförmåga",
-    "drivetrain": "Drivning",
-    "chain": "Kedja",
-    "power_levels": "Effektnivåer",
-    "operation": "Manövrering",
-    "configuration": "Konfiguration",
-    "battery_voltage": "Batterispänning",
-    "nominal_battery_energy": "Batteriets nominella energi",
-    "charger": "Laddare",
-    "charging_time": "Laddningstid",
-    "front_rear_suspension": "Fram- och bakfjädring",
-    "rear_shock": "Bakre stötdämpare",
-    "suspension_rider_weight_range": "Förarviktsintervall för fjädringen",
-    "brakes": "Bromsar",
-    "brake_disc_thickness": "Bromsskivans tjocklek",
-    "brake_lever": "Bromshandtag",
-    "front_tire": "Framdäck",
-    "rear_tire": "Bakdäck",
-    "tire_type": "Däcktyp",
-    "brake_pads": "Bromsbelägg",
-    "vehicle_dimensions": "Fordonsmått",
-    "net_weight": "Nettovikt",
-    "gross_weight": "Bruttovikt",
-    "packing_dimensions": "Förpackningsmått",
-    "overall_length": "Total längd",
-    "overall_width": "Total bredd",
-    "overall_height": "Total höjd",
-    "battery_cell_supplier": "Leverantör av battericeller",
-    "battery_pack_weight": "Batteripaketets vikt"
-  },
-  "values": {
-    "electric_dirt_bike": "Elektrisk terrängmotorcykel",
-    "electric_street_bike": "Elektrisk landsvägsmotorcykel",
-    "black": "Svart",
-    "aluminum_alloy": "Aluminiumlegering",
-    "high_strength_aluminum_alloy": "Höghållfast aluminiumlegering",
-    "1_year_limited_warranty_motor_battery_and_controller": "Ett års begränsad garanti på motor, batteri och styrenhet",
-    "double_carton": "Dubbel kartong",
-    "chain_drive": "Kedjedrift",
-    "less_than_30": "Mindre än 30°",
-    "3_level_electronic_adjustment_low_medium_high": "Tre elektroniska effektlägen: låg, medel och hög",
-    "3_electronic_power_levels": "Tre elektroniska effektnivåer",
-    "removable_lithium_battery_21700_cells": "Löstagbart litiumbatteri med 21700-celler",
-    "hydraulic_suspension": "Hydraulisk fjädring",
-    "adjustable_compression_rebound_and_preload": "Justerbar kompression, retur och förspänning",
-    "dual_piston_hydraulic_disc_brakes": "Hydrauliska skivbromsar med två kolvar",
-    "reach_adjustable": "Justerbart handtagsavstånd",
-    "tubed": "Med slang",
-    "hydraulic_brake_pads": "Bromsbelägg för hydrauliska bromsar",
-    "removable_lithium_ion_battery": "Löstagbart litiumjonbatteri",
-    "hydraulic_disc_brakes": "Hydrauliska skivbromsar",
-    "1_year": "1 år",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motorcykel, modellspecifikt löstagbart batteri och laddare samt instruktionsbok",
-    "handlebar_buttons_no_clutch": "Knappar på styret, ingen koppling",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Justerbar oljehydraulisk kvävestötdämpare med justerbar kompression, retur och förspänning"
-  },
-  "recommendations": "Du kanske också gillar",
-  "description": {
-    "t_01": "Lätt och kraftfull elektrisk terrängmotorcykel med 9 500 W toppeffekt, 270 Nm vridmoment och ett batteri på 60 V och 31,2 Ah. Utformad för terrängkörning av ungdomar och vuxna.",
-    "t_02": "Lätt och kraftfull elektrisk terrängmotorcykel med 13 000 W toppeffekt, 270 Nm vridmoment och ett batteri på 72 V och 41 Ah. Utformad för terrängkörning av ungdomar och vuxna.",
-    "t_03": "Lätt elektrisk minimotorcykel med 9 500 W toppeffekt, 270 Nm vridmoment och ett batteri på 60 V och 31,2 Ah. Utformad för vägkörning av ungdomar och vuxna."
-  },
-  "features": {
-    "battery": {
-      "label": "Batteri",
-      "heading": "Hur långt kan T-02 köra i Eco-läge?",
-      "text": "En tur med en lång stigning kräver mer av batteriet än samma sträcka på plan mark. I T-02:ans aluminiumram lagrar batteriet på 72 V och 41 Ah 2 952 Wh energi. Panquire anger upp till 90 km i Eco-läge. Planera återresan med hänsyn till terräng, hastighet, förarvikt och förhållanden. En full laddning tar cirka fyra timmar.",
-      "image_alt": "Batteriet i ramen på en Panquire T-02."
-    },
-    "suspension": {
-      "label": "Bakfjädring",
-      "heading": "Så följer T-02:ans bakre stötdämpare terrängen",
-      "text": "När bakhjulet kör över en rot rör sig hjulet uppåt och spiralfjädern trycks ihop. Stötdämparen styr hur snabbt fjädringen rör sig så att hjulet kan få markkontakt igen före nästa hinder. T-02:ans bakfjädring kan ställas in efter din vikt och terrängen.",
-      "detail": "Justerbar bakre stötdämpare",
-      "image_alt": "Bakre stötdämpare och fjädring på Panquire T-02."
-    },
-    "controls": {
-      "label": "Reglage",
-      "heading": "Välj effektnivå på T-01 och T-02",
-      "text": "Inför en smal del av leden väljer du en låg effektnivå på styret. Båda terrängmotorcyklarna har tre elektroniska lägen: låg, medel och hög. Reglaget bestämmer hur mycket motoreffekt som finns tillgänglig via gashandtaget. Välj läge efter terräng och erfarenhet. Du behöver inte använda någon koppling.",
-      "detail": "3 elektroniska effektnivåer | Reglage på styret | Ingen koppling",
-      "image_alt": "Styrreglage och bromshandtag på Panquire T-02."
-    },
-    "motor": {
-      "label": "Motor",
-      "heading": "Så driver T-01 bakhjulet",
-      "text": "När du accelererar ut ur en kurva driver T-01:ans elmotor ett kedjehjul. Kedjan överför rörelsen till bakhjulet. Panquire anger 9,5 kW toppeffekt, den högsta effekt motorn levererar under korta perioder. Den angivna nettovikten är 55 kg.",
-      "detail": "9,5 kW toppeffekt",
-      "image_alt": "Motorkåpa och kedjedrift på Panquire T-01."
-    },
-    "cockpit": {
-      "label": "Instrumentpanel",
-      "heading": "Läs av T-01:ans instrumentpanel vid vändpunkten",
-      "text": "När du stannar vid en förgrening kan du kontrollera trippmätaren och batterinivån för att avgöra när det är dags att vända. Hastigheten visas i mitten av T-01:ans digitala instrumentpanel. Samma skärm visar det valda körläget.",
-      "image_alt": "T-01:ans digitala instrumentpanel med hastighet, batterinivå och körsträcka."
-    }
-  }
-},
-    "localization": {
-      "home_title": "Panquire — Elektriska dirtbikes och motorcyklar",
-      "home_description": "Upptäck Panquires elektriska dirtbikes och minimotorcyklar. Jämför T-01, T-02 och T-03 för terrängkörning och asfalterade vägar.",
-      "overview": "Översikt",
-      "performance": "Prestanda",
-      "charging": "Batteri och laddning",
-      "suspension": "Fjädring och bromsar",
-      "dimensions": "Mått och vikt"
-    },
     "shopping": {
-      "electric_dirt_bikes": "Elektriska dirtbikes",
-      "electric_motorcycles": "Elektriska motorcyklar",
       "shipping_included": "Fri frakt ingår i produktpriset.",
       "taxes_may_apply": "Skatter kan tillkomma.",
       "conversion_fees": "Din bank eller kortutgivare kan ta ut en växlingsavgift.",
@@ -444,7 +322,7 @@
       "faq_t02_1_question": "Vad är en elektrisk smutscykel, och var kan man köra en?",
       "faq_t02_1_answer_html": "En elektrisk smutscykel är en batteridriven motorcykel designad för terrängbruk. Åk T-02 vid parker och på utsedda motoriserade stigar som tillåter elektriska motorcyklar, eller på privat mark med tillstånd. Kontrollera lokala regler innan du använder allmänna vägar, cykelbanor eller delade stigar.",
       "faq_t02_2_question": "Varför välja Panquire T-02 framför alternativ?",
-      "faq_t02_2_answer_html": "T-02 kombinerar 13 kW toppmotorkraft, ett avtagbart 72V-batteri och en justerbar bakre stötdämpare till det angivna fordonspriset. Om du överväger Sur-Ron Ultra Bee, 79Bike Falcon Pro eller Qronge X7 Spark, jämför de exakta konfigurationerna, batterikapaciteten och inköpspriserna i <a href=\"{{ compare_url }}\">Panquire vs konkurrenter</a>.",
+      "faq_t02_2_answer_html": "T-02 kombinerar 13 kW toppmotorkraft, ett avtagbart 72V-batteri och en justerbar bakre stötdämpare till det angivna fordonspriset. Om du överväger Sur-Ron Ultra Bee, 79Bike Falcon Pro eller Qronge X7 Spark, jämför de exakta konfigurationerna, batterikapaciteten och inköpspriserna i ",
       "faq_t02_3_question": "Är T-02 lämplig för vuxna?",
       "faq_t02_3_answer_html": "Även om T-02 är lämplig för tonåringar med tidigare erfarenhet av motorcykelkörning, är den främst designad för ryttare i vuxenstorlek på grund av dess topphastighet på 100 km/h (62 mph) och toppeffekt på 13,000 W. Testning har bekräftat att T-02 kan stödja ryttare som väger upp till 150 kg ( 331 lb ) och är idealisk för ryttare längre än 160 cm ( 5 ' 3 \"). Därför kan vi med säkerhet säga att erfarna ryttare i åldern 16 och högre som uppfyller dessa krav kan åka T-02 bekvämt och säkert, med lämpliga säkerhetsåtgärder.",
       "faq_t02_4_question": "Vad är intervallet på en enda laddning?",
@@ -452,9 +330,9 @@
       "faq_t02_5_question": "Vilken garanti får jag?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Ett års begränsad garanti</a> Täcker motor, batteri och styrenhet från leveransdatum. Dina lagstadgade konsumenträttigheter gäller också.",
       "faq_t02_6_question": "Hur snabbt kommer den att skickas?",
-      "faq_t02_6_answer_html": "Vi strävar efter att skicka beställningar i lager inom tre arbetsdagar efter betalningsbekräftelse och eventuella nödvändiga kontroller. Om du förbeställer ser du det tillämpliga schemat innan du betalar. Leverans tar upp till 30 kalenderdagar från orderbekräftelse i USA, Kanada, Mexiko och Europa, och upp till 35 kalenderdagar någon annanstans. Se <a href=\"{{ shipping_url }}\">sjöfartspolicy</a>.",
+      "faq_t02_6_answer_html": "Vi strävar efter att skicka beställningar i lager inom tre arbetsdagar efter betalningsbekräftelse och eventuella nödvändiga kontroller. Om du förbeställer ser du det tillämpliga schemat innan du betalar. Leverans tar upp till 30 kalenderdagar från orderbekräftelse i USA, Kanada, Mexiko och Europa, och upp till 35 kalenderdagar någon annanstans. Se ",
       "faq_t02_7_question": "Vad händer om jag behöver hjälp eller service?",
-      "faq_t02_7_answer_html": "e-post <a href=\"mailto:support@panquire.com\">support@panquire.com</a> eller använd vår <a href=\"{{ contact_url }}\">Kontakta oss</a> Sida. Om du redan har beställt, inkludera ditt ordernummer och en kort beskrivning av problemet. För ett garantianspråk, inkludera ditt köpbevis så att vi kan granska ditt anspråk och förklara nästa steg."
+      "faq_t02_7_answer_html": "e-post <a href=\"mailto:support@panquire.com\">support@panquire.com</a> eller "
     }
   },
   "blocks": {

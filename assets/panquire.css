@@ -213,7 +213,7 @@
 .pq-feature-selectors {margin-top:30px; position: relative; z-index: 1; display: flex; justify-content: center; gap: clamp(18px, 4vw, 52px); min-height: 90px;  }
 .pq-feature-selectors button { position: relative; min-width: 112px; min-height: 78px; padding: 10px 18px 34px; border: 0; background: transparent; color: #8c8e93; font-size: clamp(21px, 2vw, 28px); font-weight: 700; letter-spacing: .01em; transition: color var(--pq-motion-base) ease, transform var(--pq-motion-base) var(--pq-ease-out); }
 
-.pq-feature-selectors button::after { content: ''; position: absolute; left: 50%; bottom: 8px; width: 8px; height: 8px; border-radius: 50%; background: currentColor; transform: translateX(-50%); transition: transform var(--pq-motion-base) var(--pq-ease-out); }
+.pq-feature-selectors button::after { content: ''; position: absolute; inset-inline-start: 50%; bottom: 8px; width: 8px; height: 8px; border-radius: 50%; background: currentColor; transform: translateX(-50%); transition: transform var(--pq-motion-base) var(--pq-ease-out); }
 .pq-feature-selectors button[aria-pressed='true'] { color: var(--color-accent-solid); }
 .pq-feature-selectors button[aria-pressed='true']::after { transform: translateX(-50%) scale(1.25); }
 .pq-feature-selectors button[aria-pressed='true']::before { opacity: 1; }
@@ -285,7 +285,7 @@
 .pq-gallery { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); }
 .pq-gallery-image { aspect-ratio: 2.2; min-height: 220px; }
 .pq-gallery-image:nth-child(even) .pq-placeholder { background: #202126; }
-.pq-newsletter-panel { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(760px, 100%); padding: 64px 40px; background: #08090bf2; text-align: center; }
+.pq-newsletter-panel { position: absolute; bottom: 0; inset-inline-start: 50%; transform: translateX(-50%); width: min(760px, 100%); padding: 64px 40px; background: #08090bf2; text-align: center; }
 .pq-newsletter-panel h2 { color: var(--color-heading-accent); font-size: clamp(24px, 2.2vw, 32px); margin-block-end: 20px; }
 .pq-newsletter-panel > p { color: var(--pq-muted); }
 .pq-newsletter-form {margin: 24px auto 0; text-align: start; }

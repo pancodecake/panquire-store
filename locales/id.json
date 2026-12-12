@@ -9,129 +9,7 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "Model",
-    "type": "Jenis",
-    "color": "Warna",
-    "frame_material": "Bahan rangka",
-    "warranty": "Garansi",
-    "after_sales_service": "Layanan purnajual",
-    "packaging": "Kemasan",
-    "package_contents": "Isi kemasan",
-    "container_loading": "Kapasitas muatan kontainer",
-    "motor": "Motor",
-    "range_eco_mode": "Jarak tempuh mode Eco",
-    "climbing_ability": "Kemampuan menanjak",
-    "drivetrain": "Sistem penggerak",
-    "chain": "Rantai",
-    "power_levels": "Tingkat daya",
-    "operation": "Pengoperasian",
-    "configuration": "Konfigurasi",
-    "battery_voltage": "Tegangan baterai",
-    "nominal_battery_energy": "Energi nominal baterai",
-    "charger": "Pengisi daya",
-    "charging_time": "Waktu pengisian",
-    "front_rear_suspension": "Suspensi depan dan belakang",
-    "rear_shock": "Peredam kejut belakang",
-    "suspension_rider_weight_range": "Rentang berat pengendara untuk suspensi",
-    "brakes": "Rem",
-    "brake_disc_thickness": "Ketebalan cakram rem",
-    "brake_lever": "Tuas rem",
-    "front_tire": "Ban depan",
-    "rear_tire": "Ban belakang",
-    "tire_type": "Jenis ban",
-    "brake_pads": "Kampas rem",
-    "vehicle_dimensions": "Dimensi kendaraan",
-    "net_weight": "Berat bersih",
-    "gross_weight": "Berat kotor",
-    "packing_dimensions": "Dimensi kemasan",
-    "overall_length": "Panjang keseluruhan",
-    "overall_width": "Lebar keseluruhan",
-    "overall_height": "Tinggi keseluruhan",
-    "battery_cell_supplier": "Pemasok sel baterai",
-    "battery_pack_weight": "Berat paket baterai"
-  },
-  "values": {
-    "electric_dirt_bike": "Motor listrik trail",
-    "electric_street_bike": "Motor listrik jalan raya",
-    "black": "Hitam",
-    "aluminum_alloy": "Paduan aluminium",
-    "high_strength_aluminum_alloy": "Paduan aluminium berkekuatan tinggi",
-    "1_year_limited_warranty_motor_battery_and_controller": "Garansi terbatas satu tahun untuk motor, baterai, dan pengontrol",
-    "double_carton": "Karton ganda",
-    "chain_drive": "Penggerak rantai",
-    "less_than_30": "Kurang dari 30°",
-    "3_level_electronic_adjustment_low_medium_high": "Pengaturan elektronik tiga tingkat: rendah, sedang, dan tinggi",
-    "3_electronic_power_levels": "Tiga tingkat daya elektronik",
-    "removable_lithium_battery_21700_cells": "Baterai litium lepas-pasang dengan sel 21700",
-    "hydraulic_suspension": "Suspensi hidraulis",
-    "adjustable_compression_rebound_and_preload": "Kompresi, rebound, dan preload dapat disetel",
-    "dual_piston_hydraulic_disc_brakes": "Rem cakram hidraulis dua piston",
-    "reach_adjustable": "Jarak tuas dapat disetel",
-    "tubed": "Dengan ban dalam",
-    "hydraulic_brake_pads": "Kampas rem hidraulis",
-    "removable_lithium_ion_battery": "Baterai litium-ion lepas-pasang",
-    "hydraulic_disc_brakes": "Rem cakram hidraulis",
-    "1_year": "1 tahun",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motor, baterai lepas-pasang dan pengisi daya khusus model, serta buku panduan",
-    "handlebar_buttons_no_clutch": "Tombol pada setang, tanpa kopling",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Peredam kejut nitrogen minyak-hidraulis dengan pengaturan kompresi, rebound, dan preload"
-  },
-  "recommendations": "Anda mungkin juga suka",
-  "description": {
-    "t_01": "Motor listrik trail yang ringan dan bertenaga dengan daya puncak 9.500 W, torsi 270 Nm, serta baterai 60 V dan 31,2 Ah. Dirancang untuk remaja dan orang dewasa berkendara di medan off-road.",
-    "t_02": "Motor listrik trail yang ringan dan bertenaga dengan daya puncak 13.000 W, torsi 270 Nm, serta baterai 72 V dan 41 Ah. Dirancang untuk remaja dan orang dewasa berkendara di medan off-road.",
-    "t_03": "Motor listrik mini yang ringan dengan daya puncak 9.500 W, torsi 270 Nm, serta baterai 60 V dan 31,2 Ah. Dirancang untuk remaja dan orang dewasa berkendara di jalan."
-  },
-  "features": {
-    "battery": {
-      "label": "Baterai",
-      "heading": "Seberapa jauh T-02 dapat melaju dalam mode Eco?",
-      "text": "Jalur dengan tanjakan panjang membutuhkan lebih banyak daya baterai daripada jarak yang sama di permukaan datar. Di dalam rangka aluminium T-02, baterai 72 V dan 41 Ah menyimpan energi 2.952 Wh. Panquire menyebutkan jarak tempuh hingga 90 km dalam mode Eco. Saat merencanakan perjalanan pulang, pertimbangkan medan, kecepatan, berat pengendara, dan kondisi. Pengisian penuh memerlukan sekitar empat jam.",
-      "image_alt": "Baterai di dalam rangka Panquire T-02."
-    },
-    "suspension": {
-      "label": "Suspensi belakang",
-      "heading": "Cara peredam kejut belakang T-02 mengikuti medan",
-      "text": "Saat roda belakang melewati akar, roda bergerak naik dan menekan pegas. Peredam kejut mengatur kecepatan gerak suspensi agar roda dapat kembali menyentuh tanah sebelum menghadapi rintangan berikutnya. Suspensi belakang T-02 dapat disetel sesuai berat pengendara dan medan.",
-      "detail": "Peredam kejut belakang dapat disetel",
-      "image_alt": "Peredam kejut dan suspensi belakang Panquire T-02."
-    },
-    "controls": {
-      "label": "Kontrol",
-      "heading": "Memilih tingkat daya pada T-01 dan T-02",
-      "text": "Untuk bagian jalur yang sempit, pilih tingkat daya rendah melalui setang. Kedua motor listrik trail memiliki tiga tingkat elektronik: rendah, sedang, dan tinggi. Sakelar menentukan daya motor yang tersedia melalui gas. Pilih tingkat sesuai medan dan pengalaman Anda. Tidak perlu mengoperasikan kopling.",
-      "detail": "3 tingkat daya elektronik | Kontrol di setang | Tanpa kopling",
-      "image_alt": "Kontrol setang dan tuas rem Panquire T-02."
-    },
-    "motor": {
-      "label": "Motor",
-      "heading": "Cara T-01 menggerakkan roda belakang",
-      "text": "Saat berakselerasi keluar dari tikungan, motor listrik T-01 memutar gir. Rantai meneruskan gerakan itu ke roda belakang. Panquire menyebutkan daya puncak 9,5 kW, yaitu daya tertinggi yang diberikan motor untuk waktu singkat. Berat bersih yang tercantum adalah 55 kg.",
-      "detail": "Daya puncak 9,5 kW",
-      "image_alt": "Penutup motor dan penggerak rantai Panquire T-01."
-    },
-    "cockpit": {
-      "label": "Panel instrumen",
-      "heading": "Membaca panel T-01 di titik balik",
-      "text": "Saat berhenti di persimpangan, periksa meter perjalanan dan tingkat baterai untuk menentukan kapan harus kembali. Kecepatan tampil di tengah panel digital T-01. Layar yang sama juga menunjukkan mode berkendara yang dipilih.",
-      "image_alt": "Panel digital T-01 yang menampilkan kecepatan, tingkat baterai, dan jarak perjalanan."
-    }
-  }
-},
-    "localization": {
-      "home_title": "Panquire — Motor Trail dan Sepeda Motor Listrik",
-      "home_description": "Jelajahi motor trail listrik dan motor listrik mini Panquire. Bandingkan T-01, T-02, dan T-03 untuk jalur off-road dan jalan beraspal.",
-      "overview": "Ringkasan",
-      "performance": "Performa",
-      "charging": "Baterai dan pengisian daya",
-      "suspension": "Suspensi dan rem",
-      "dimensions": "Dimensi dan berat"
-    },
     "shopping": {
-      "electric_dirt_bikes": "Motor trail listrik",
-      "electric_motorcycles": "Sepeda motor listrik",
       "shipping_included": "Harga produk sudah termasuk pengiriman gratis.",
       "taxes_may_apply": "Pajak mungkin berlaku.",
       "conversion_fees": "Bank atau penerbit kartu Anda dapat mengenakan biaya konversi.",
@@ -444,7 +322,7 @@
       "faq_t02_1_question": "Apa itu sepeda motor trail listrik, dan di mana Anda bisa mengendarainya?",
       "faq_t02_1_answer_html": "Sepeda motor listrik adalah sepeda motor bertenaga baterai yang dirancang untuk penggunaan off-road. Naik T-02 di taman dan di jalur bermotor khusus yang memungkinkan sepeda motor listrik, atau di tanah pribadi dengan izin. Periksa aturan lokal sebelum menggunakan jalan umum, jalur sepeda, atau jalur bersama.",
       "faq_t02_2_question": "Mengapa Memilih Panquire T-02 daripada Alternatif?",
-      "faq_t02_2_answer_html": "T-02 menggabungkan 13 kW daya motor puncak, baterai 72V yang dapat dilepas dan guncangan belakang yang dapat disesuaikan dengan harga kendaraan yang tercantum. Jika Anda mempertimbangkan Sur-Ron Ultra Bee, 79bike Falcon Pro atau Qronge X7 Spark, bandingkan konfigurasi yang tepat, kapasitas baterai, dan harga pembelian di <a href=\"{{ compare_url }}\">Panquire vs pesaing</a>.",
+      "faq_t02_2_answer_html": "T-02 menggabungkan 13 kW daya motor puncak, baterai 72V yang dapat dilepas dan guncangan belakang yang dapat disesuaikan dengan harga kendaraan yang tercantum. Jika Anda mempertimbangkan Sur-Ron Ultra Bee, 79bike Falcon Pro atau Qronge X7 Spark, bandingkan konfigurasi yang tepat, kapasitas baterai, dan harga pembelian di ",
       "faq_t02_3_question": "Apakah T-02 cocok untuk orang dewasa?",
       "faq_t02_3_answer_html": "Sedangkan T-02 cocok untuk remaja dengan pengalaman bersepeda motor sebelumnya, ini terutama dirancang untuk pengendara ukuran dewasa karena kecepatan tertingginya 100 km/h (62 mph) dan kekuatan puncak 13,000 W. Pengujian kami telah mengkonfirmasi bahwa T-02 Dapat menunjang pengendara yang menimbang hingga 150 kg (331 lb) dan sangat ideal untuk pengendara yang lebih tinggi dari 160 cm (5'3\"). Oleh karena itu, kita dapat dengan percaya diri mengatakan bahwa pengendara berpengalaman berusia 16 dan di atas yang memenuhi persyaratan ini dapat mengendarai T-02 dengan nyaman dan percaya diri, dengan tindakan pencegahan keamanan yang sesuai.",
       "faq_t02_4_question": "Berapa kisaran pada satu muatan?",
@@ -452,9 +330,9 @@
       "faq_t02_5_question": "Garansi apa yang saya dapatkan?",
       "faq_t02_5_answer_html": "Panquire’s <a href=\"{{ terms_url }}\">Garansi terbatas satu tahun</a> Meliputi motor, baterai, dan pengontrol sejak tanggal pengiriman. Hak konsumen menurut undang-undang Anda juga berlaku.",
       "faq_t02_6_question": "seberapa cepat itu akan dikirim?",
-      "faq_t02_6_answer_html": "Kami bertujuan untuk mengirimkan pesanan dalam stok dalam waktu tiga hari kerja setelah konfirmasi pembayaran dan cek yang diperlukan. Jika Anda melakukan preorder, Anda akan melihat jadwal yang berlaku sebelum Anda membayar. Pengiriman memakan waktu hingga 30 hari kalender dari konfirmasi pesanan di Amerika Serikat, Kanada, Meksiko dan Eropa, dan hingga 35 hari kalender di tempat lain. lihat <a href=\"{{ shipping_url }}\">Kebijakan Pengiriman</a>.",
+      "faq_t02_6_answer_html": "Kami bertujuan untuk mengirimkan pesanan dalam stok dalam waktu tiga hari kerja setelah konfirmasi pembayaran dan cek yang diperlukan. Jika Anda melakukan preorder, Anda akan melihat jadwal yang berlaku sebelum Anda membayar. Pengiriman memakan waktu hingga 30 hari kalender dari konfirmasi pesanan di Amerika Serikat, Kanada, Meksiko dan Eropa, dan hingga 35 hari kalender di tempat lain. lihat ",
       "faq_t02_7_question": "Bagaimana jika saya membutuhkan bantuan atau layanan?",
-      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> atau menggunakan kami <a href=\"{{ contact_url }}\">Hubungi kami</a> halaman. Jika Anda sudah memesan, sertakan nomor pesanan Anda dan deskripsi singkat tentang masalah tersebut. Untuk klaim garansi, sertakan bukti pembelian Anda sehingga kami dapat meninjau klaim Anda dan menjelaskan langkah selanjutnya."
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> atau "
     }
   },
   "blocks": {

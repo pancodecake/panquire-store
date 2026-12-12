@@ -9,117 +9,6 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "Μοντέλο",
-    "type": "Τύπος",
-    "color": "Χρώμα",
-    "frame_material": "Υλικό πλαισίου",
-    "warranty": "Εγγύηση",
-    "after_sales_service": "Εξυπηρέτηση μετά την πώληση",
-    "packaging": "Συσκευασία",
-    "package_contents": "Περιεχόμενα συσκευασίας",
-    "container_loading": "Φόρτωση εμπορευματοκιβωτίου",
-    "motor": "Κινητήρας",
-    "range_eco_mode": "Αυτονομία στη λειτουργία Eco",
-    "climbing_ability": "Ικανότητα ανάβασης",
-    "drivetrain": "Σύστημα μετάδοσης",
-    "chain": "Αλυσίδα",
-    "power_levels": "Επίπεδα ισχύος",
-    "operation": "Χειρισμός",
-    "configuration": "Διαμόρφωση",
-    "battery_voltage": "Τάση μπαταρίας",
-    "nominal_battery_energy": "Ονομαστική ενέργεια μπαταρίας",
-    "charger": "Φορτιστής",
-    "charging_time": "Χρόνος φόρτισης",
-    "front_rear_suspension": "Εμπρός και πίσω ανάρτηση",
-    "rear_shock": "Πίσω αμορτισέρ",
-    "suspension_rider_weight_range": "Εύρος βάρους αναβάτη για την ανάρτηση",
-    "brakes": "Φρένα",
-    "brake_disc_thickness": "Πάχος δισκόπλακας",
-    "brake_lever": "Μανέτα φρένου",
-    "front_tire": "Εμπρός ελαστικό",
-    "rear_tire": "Πίσω ελαστικό",
-    "tire_type": "Τύπος ελαστικού",
-    "brake_pads": "Τακάκια φρένων",
-    "vehicle_dimensions": "Διαστάσεις οχήματος",
-    "net_weight": "Καθαρό βάρος",
-    "gross_weight": "Μικτό βάρος",
-    "packing_dimensions": "Διαστάσεις συσκευασίας",
-    "overall_length": "Συνολικό μήκος",
-    "overall_width": "Συνολικό πλάτος",
-    "overall_height": "Συνολικό ύψος",
-    "battery_cell_supplier": "Προμηθευτής κυψελών μπαταρίας",
-    "battery_pack_weight": "Βάρος μπαταρίας"
-  },
-  "values": {
-    "electric_dirt_bike": "Ηλεκτρική μοτοσικλέτα εκτός δρόμου",
-    "electric_street_bike": "Ηλεκτρική μοτοσικλέτα δρόμου",
-    "black": "Μαύρο",
-    "aluminum_alloy": "Κράμα αλουμινίου",
-    "high_strength_aluminum_alloy": "Κράμα αλουμινίου υψηλής αντοχής",
-    "1_year_limited_warranty_motor_battery_and_controller": "Περιορισμένη εγγύηση ενός έτους για κινητήρα, μπαταρία και ελεγκτή",
-    "double_carton": "Διπλό χαρτοκιβώτιο",
-    "chain_drive": "Μετάδοση με αλυσίδα",
-    "less_than_30": "Λιγότερο από 30°",
-    "3_level_electronic_adjustment_low_medium_high": "Τρία ηλεκτρονικά επίπεδα: χαμηλό, μεσαίο και υψηλό",
-    "3_electronic_power_levels": "Τρία ηλεκτρονικά επίπεδα ισχύος",
-    "removable_lithium_battery_21700_cells": "Αφαιρούμενη μπαταρία λιθίου με κυψέλες 21700",
-    "hydraulic_suspension": "Υδραυλική ανάρτηση",
-    "adjustable_compression_rebound_and_preload": "Ρυθμιζόμενη συμπίεση, επαναφορά και προφόρτιση",
-    "dual_piston_hydraulic_disc_brakes": "Υδραυλικά δισκόφρενα δύο εμβόλων",
-    "reach_adjustable": "Ρυθμιζόμενη απόσταση μανέτας",
-    "tubed": "Με σαμπρέλα",
-    "hydraulic_brake_pads": "Τακάκια για υδραυλικά φρένα",
-    "removable_lithium_ion_battery": "Αφαιρούμενη μπαταρία ιόντων λιθίου",
-    "hydraulic_disc_brakes": "Υδραυλικά δισκόφρενα",
-    "1_year": "1 έτος",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Μοτοσικλέτα, αφαιρούμενη μπαταρία και φορτιστής ειδικά για το μοντέλο και εγχειρίδιο χρήσης",
-    "handlebar_buttons_no_clutch": "Κουμπιά στο τιμόνι, χωρίς συμπλέκτη",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Ρυθμιζόμενο ελαιοϋδραυλικό αμορτισέρ αζώτου με ρύθμιση συμπίεσης, επαναφοράς και προφόρτισης"
-  },
-  "recommendations": "Μπορεί επίσης να σας αρέσουν",
-  "description": {
-    "t_01": "Ελαφριά και ισχυρή ηλεκτρική μοτοσικλέτα εκτός δρόμου με μέγιστη ισχύ 9.500 W, ροπή 270 Nm και μπαταρία 60 V / 31,2 Ah. Σχεδιασμένη για εφήβους και ενήλικες σε διαδρομές εκτός δρόμου.",
-    "t_02": "Ελαφριά και ισχυρή ηλεκτρική μοτοσικλέτα εκτός δρόμου με μέγιστη ισχύ 13.000 W, ροπή 270 Nm και μπαταρία 72 V / 41 Ah. Σχεδιασμένη για εφήβους και ενήλικες σε διαδρομές εκτός δρόμου.",
-    "t_03": "Ελαφριά μίνι ηλεκτρική μοτοσικλέτα με μέγιστη ισχύ 9.500 W, ροπή 270 Nm και μπαταρία 60 V / 31,2 Ah. Σχεδιασμένη για εφήβους και ενήλικες σε δρόμους."
-  },
-  "features": {
-    "battery": {
-      "label": "Μπαταρία",
-      "heading": "Πόσο μακριά μπορεί να φτάσει το T-02 στη λειτουργία Eco;",
-      "text": "Μια διαδρομή με μεγάλη ανηφόρα απαιτεί περισσότερη ενέργεια από την ίδια απόσταση σε επίπεδο έδαφος. Στο αλουμινένιο πλαίσιο του T-02, η μπαταρία 72 V και 41 Ah αποθηκεύει 2.952 Wh ενέργειας. Η Panquire αναφέρει αυτονομία έως 90 km στη λειτουργία Eco. Για την επιστροφή υπολογίστε το έδαφος, την ταχύτητα, το βάρος του αναβάτη και τις συνθήκες. Η πλήρης φόρτιση διαρκεί περίπου τέσσερις ώρες.",
-      "image_alt": "Η μπαταρία στο πλαίσιο του Panquire T-02."
-    },
-    "suspension": {
-      "label": "Πίσω ανάρτηση",
-      "heading": "Πώς το πίσω αμορτισέρ του T-02 ακολουθεί το έδαφος",
-      "text": "Όταν ο πίσω τροχός περνά πάνω από μια ρίζα, ανεβαίνει και συμπιέζει το ελατήριο. Το αμορτισέρ ελέγχει την ταχύτητα κίνησης της ανάρτησης ώστε ο τροχός να επανέλθει σε επαφή με το έδαφος πριν από το επόμενο εμπόδιο. Η πίσω ανάρτηση του T-02 ρυθμίζεται ανάλογα με το βάρος του αναβάτη και το έδαφος.",
-      "detail": "Ρυθμιζόμενο πίσω αμορτισέρ",
-      "image_alt": "Πίσω αμορτισέρ και ανάρτηση του Panquire T-02."
-    },
-    "controls": {
-      "label": "Χειριστήρια",
-      "heading": "Επιλογή επιπέδου ισχύος στα T-01 και T-02",
-      "text": "Για ένα στενό τμήμα της διαδρομής επιλέξτε χαμηλό επίπεδο ισχύος από το τιμόνι. Και οι δύο μοτοσικλέτες διαθέτουν τρία ηλεκτρονικά επίπεδα: χαμηλό, μεσαίο και υψηλό. Ο διακόπτης καθορίζει την ισχύ που διατίθεται μέσω του γκαζιού. Επιλέξτε επίπεδο ανάλογα με το έδαφος και την εμπειρία σας. Δεν χρειάζεται χειρισμός συμπλέκτη.",
-      "detail": "3 ηλεκτρονικά επίπεδα ισχύος | Χειριστήρια στο τιμόνι | Χωρίς συμπλέκτη",
-      "image_alt": "Χειριστήρια τιμονιού και μανέτα φρένου του Panquire T-02."
-    },
-    "motor": {
-      "label": "Κινητήρας",
-      "heading": "Πώς το T-01 κινεί τον πίσω τροχό",
-      "text": "Κατά την επιτάχυνση στην έξοδο μιας στροφής, ο ηλεκτροκινητήρας του T-01 κινεί ένα γρανάζι. Η αλυσίδα μεταφέρει την κίνηση στον πίσω τροχό. Η Panquire αναφέρει μέγιστη ισχύ 9,5 kW, την υψηλότερη ισχύ που αποδίδει ο κινητήρας για μικρό χρονικό διάστημα. Το δηλωμένο καθαρό βάρος είναι 55 kg.",
-      "detail": "Μέγιστη ισχύς 9,5 kW",
-      "image_alt": "Κάλυμμα κινητήρα και μετάδοση με αλυσίδα του Panquire T-01."
-    },
-    "cockpit": {
-      "label": "Πίνακας οργάνων",
-      "heading": "Ανάγνωση του πίνακα οργάνων του T-01 στο σημείο επιστροφής",
-      "text": "Όταν σταματήσετε σε μια διασταύρωση, ελέγξτε τον μετρητή διαδρομής και τη στάθμη της μπαταρίας για να αποφασίσετε πότε θα επιστρέψετε. Η ταχύτητα εμφανίζεται στο κέντρο του ψηφιακού πίνακα του T-01. Στην ίδια οθόνη εμφανίζεται και η επιλεγμένη λειτουργία οδήγησης.",
-      "image_alt": "Ψηφιακός πίνακας του T-01 με ταχύτητα, στάθμη μπαταρίας και απόσταση διαδρομής."
-    }
-  }
-},
     "purchase": {
       "configuration": "Διαμόρφωση",
       "select_variant": "Επιλέξτε",
@@ -415,7 +304,7 @@
       "faq_t02_1_question": "Τι είναι μια ηλεκτρική μοτοσικλέτα εκτός δρόμου και πού μπορείτε να το οδηγήσετε;",
       "faq_t02_1_answer_html": "Μια ηλεκτρική μοτοσικλέτα εκτός δρόμου είναι μια μοτοσικλέτα με μπαταρίες σχεδιασμένη για χρήση εκτός δρόμου. Οδηγήστε το T-02 σε πάρκα και σε καθορισμένα μηχανοκίνητα μονοπάτια που επιτρέπουν ηλεκτρικές μοτοσικλέτες ή σε ιδιωτική γη με άδεια. Ελέγξτε τους τοπικούς κανόνες πριν χρησιμοποιήσετε δημόσιους δρόμους, ποδηλατόδρομους ή κοινόχρηστους δρόμους.",
       "faq_t02_2_question": "Γιατί να επιλέξετε το Panquire T-02 από εναλλακτικές;",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
       "faq_t02_3_question": "Είναι το T-02 κατάλληλο για ενήλικες;",
       "faq_t02_3_answer_html": "Η T-02 είναι κατάλληλη για εφήβους με προηγούμενη εμπειρία οδήγησης μοτοσικλέτας, αλλά έχει σχεδιαστεί κυρίως για αναβάτες με σωματότυπο ενηλίκου λόγω της μέγιστης ταχύτητας 100 km/h (62 mph) και της ισχύος αιχμής 13,000 W. Οι δοκιμές μας επιβεβαίωσαν ότι η T-02 μπορεί να υποστηρίξει αναβάτες έως 150 kg (331 lb) και είναι ιδανική για ύψος άνω των 160 cm (5'3\"). Έμπειροι αναβάτες ηλικίας 16 ετών και άνω που πληρούν αυτές τις προϋποθέσεις μπορούν να οδηγούν άνετα και με αυτοπεποίθηση, λαμβάνοντας τα κατάλληλα μέτρα ασφαλείας.",
       "faq_t02_4_question": "Ποιο είναι το εύρος με μία μόνο φόρτιση;",
@@ -423,9 +312,9 @@
       "faq_t02_5_question": "Τι εγγύηση παίρνω;",
       "faq_t02_5_answer_html": "Η περιορισμένη εγγύηση Panquire <a href=\"{{ terms_url }}\">one έτους </a> καλύπτει τον κινητήρα, την μπαταρία και τον ελεγκτή από την ημερομηνία παράδοσης. Ισχύουν επίσης τα νόμιμα δικαιώματα καταναλωτή σας.",
       "faq_t02_6_question": "Πόσο γρήγορα θα αποσταλεί;",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Πολιτική Αποστολής</a> for eligibility and timing.",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
       "faq_t02_7_question": "Τι γίνεται αν χρειαστώ βοήθεια ή υπηρεσία;",
-      "faq_t02_7_answer_html": "Στείλτε email στο <a href=\"mailto:support@panquire.com\">support@panquire.com</a> ή χρησιμοποιήστε τη σελίδα μας <a href=\"{{ contact_url }}\">Επικοινωνήστε μαζί μας</a>. Εάν έχετε ήδη παραγγείλει, συμπεριλάβετε τον αριθμό παραγγελίας σας και μια σύντομη περιγραφή του προβλήματος. Για αξίωση εγγύησης, συμπεριλάβετε την απόδειξη αγοράς, ώστε να μπορέσουμε να εξετάσουμε την αξίωσή σας και να εξηγήσουμε τα επόμενα βήματα."
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
     }
   },
   "blocks": {

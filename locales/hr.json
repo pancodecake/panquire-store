@@ -9,117 +9,6 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "Model",
-    "type": "Tip",
-    "color": "Boja",
-    "frame_material": "Materijal okvira",
-    "warranty": "Jamstvo",
-    "after_sales_service": "Poslijeprodajna usluga",
-    "packaging": "Pakiranje",
-    "package_contents": "Sadržaj paketa",
-    "container_loading": "Utovar u kontejner",
-    "motor": "Motor",
-    "range_eco_mode": "Domet u načinu Eco",
-    "climbing_ability": "Sposobnost uspona",
-    "drivetrain": "Pogon",
-    "chain": "Lanac",
-    "power_levels": "Razine snage",
-    "operation": "Upravljanje",
-    "configuration": "Konfiguracija",
-    "battery_voltage": "Napon baterije",
-    "nominal_battery_energy": "Nazivna energija baterije",
-    "charger": "Punjač",
-    "charging_time": "Vrijeme punjenja",
-    "front_rear_suspension": "Prednji i stražnji ovjes",
-    "rear_shock": "Stražnji amortizer",
-    "suspension_rider_weight_range": "Raspon težine vozača za ovjes",
-    "brakes": "Kočnice",
-    "brake_disc_thickness": "Debljina kočionog diska",
-    "brake_lever": "Ručica kočnice",
-    "front_tire": "Prednja guma",
-    "rear_tire": "Stražnja guma",
-    "tire_type": "Vrsta gume",
-    "brake_pads": "Kočione pločice",
-    "vehicle_dimensions": "Dimenzije vozila",
-    "net_weight": "Neto težina",
-    "gross_weight": "Bruto težina",
-    "packing_dimensions": "Dimenzije pakiranja",
-    "overall_length": "Ukupna duljina",
-    "overall_width": "Ukupna širina",
-    "overall_height": "Ukupna visina",
-    "battery_cell_supplier": "Dobavljač baterijskih ćelija",
-    "battery_pack_weight": "Težina baterijskog paketa"
-  },
-  "values": {
-    "electric_dirt_bike": "Električni terenski motocikl",
-    "electric_street_bike": "Električni cestovni motocikl",
-    "black": "Crna",
-    "aluminum_alloy": "Aluminijska legura",
-    "high_strength_aluminum_alloy": "Aluminijska legura visoke čvrstoće",
-    "1_year_limited_warranty_motor_battery_and_controller": "Jednogodišnje ograničeno jamstvo za motor, bateriju i kontroler",
-    "double_carton": "Dvostruka kartonska kutija",
-    "chain_drive": "Lančani pogon",
-    "less_than_30": "Manje od 30°",
-    "3_level_electronic_adjustment_low_medium_high": "Tri elektroničke razine: niska, srednja i visoka",
-    "3_electronic_power_levels": "Tri elektroničke razine snage",
-    "removable_lithium_battery_21700_cells": "Uklonjiva litijska baterija s ćelijama 21700",
-    "hydraulic_suspension": "Hidraulički ovjes",
-    "adjustable_compression_rebound_and_preload": "Podesiva kompresija, odskok i predopterećenje",
-    "dual_piston_hydraulic_disc_brakes": "Hidrauličke disk kočnice s dva klipa",
-    "reach_adjustable": "Podesiva udaljenost ručice",
-    "tubed": "Sa zračnicom",
-    "hydraulic_brake_pads": "Pločice za hidrauličke kočnice",
-    "removable_lithium_ion_battery": "Uklonjiva litij-ionska baterija",
-    "hydraulic_disc_brakes": "Hidrauličke disk kočnice",
-    "1_year": "1 godina",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motocikl, uklonjiva baterija i punjač za određeni model te korisnički priručnik",
-    "handlebar_buttons_no_clutch": "Tipke na upravljaču, bez spojke",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Podesivi uljno-hidraulički dušični amortizer s podešavanjem kompresije, odskoka i predopterećenja"
-  },
-  "recommendations": "Moglo bi vam se svidjeti i",
-  "description": {
-    "t_01": "Lagan i snažan električni terenski motocikl s vršnom snagom od 9.500 W, okretnim momentom od 270 Nm i baterijom od 60 V i 31,2 Ah. Namijenjen je terenskoj vožnji tinejdžera i odraslih.",
-    "t_02": "Lagan i snažan električni terenski motocikl s vršnom snagom od 13.000 W, okretnim momentom od 270 Nm i baterijom od 72 V i 41 Ah. Namijenjen je terenskoj vožnji tinejdžera i odraslih.",
-    "t_03": "Lagan električni minimotocikl s vršnom snagom od 9.500 W, okretnim momentom od 270 Nm i baterijom od 60 V i 31,2 Ah. Namijenjen je cestovnoj vožnji tinejdžera i odraslih."
-  },
-  "features": {
-    "battery": {
-      "label": "Baterija",
-      "heading": "Koliko daleko T-02 može prijeći u načinu Eco?",
-      "text": "Ruta s dugim usponom troši više energije od jednake udaljenosti po ravnom terenu. U aluminijskom okviru modela T-02 baterija od 72 V i 41 Ah pohranjuje 2.952 Wh energije. Panquire navodi domet do 90 km u načinu Eco. Pri planiranju povratka uzmite u obzir teren, brzinu, težinu vozača i uvjete vožnje. Potpuno punjenje traje oko četiri sata.",
-      "image_alt": "Baterija u okviru motocikla Panquire T-02."
-    },
-    "suspension": {
-      "label": "Stražnji ovjes",
-      "heading": "Kako stražnji amortizer modela T-02 prati teren",
-      "text": "Kad stražnji kotač prijeđe preko korijena, podiže se i sabija oprugu. Amortizer kontrolira brzinu kretanja ovjesa kako bi kotač ponovno dodirnuo tlo prije sljedeće prepreke. Stražnji ovjes modela T-02 može se podesiti prema težini vozača i terenu.",
-      "detail": "Podesivi stražnji amortizer",
-      "image_alt": "Stražnji amortizer i ovjes motocikla Panquire T-02."
-    },
-    "controls": {
-      "label": "Upravljanje",
-      "heading": "Odabir razine snage na modelima T-01 i T-02",
-      "text": "Za uski dio staze odaberite nisku razinu snage na upravljaču. Oba električna terenska motocikla imaju tri elektroničke razine: nisku, srednju i visoku. Prekidač određuje snagu motora dostupnu preko ručice gasa. Odaberite razinu prema terenu i iskustvu. Nije potrebno koristiti spojku.",
-      "detail": "3 elektroničke razine snage | Upravljanje na upravljaču | Bez spojke",
-      "image_alt": "Komande na upravljaču i ručica kočnice motocikla Panquire T-02."
-    },
-    "motor": {
-      "label": "Motor",
-      "heading": "Kako T-01 pokreće stražnji kotač",
-      "text": "Pri ubrzavanju iz zavoja elektromotor modela T-01 pokreće lančanik. Lanac prenosi gibanje na stražnji kotač. Panquire navodi vršnu snagu od 9,5 kW, najveću snagu koju motor kratkotrajno isporučuje. Navedena neto težina iznosi 55 kg.",
-      "detail": "Vršna snaga 9,5 kW",
-      "image_alt": "Poklopac motora i lančani pogon motocikla Panquire T-01."
-    },
-    "cockpit": {
-      "label": "Instrumentna ploča",
-      "heading": "Očitavanje instrumentne ploče T-01 na mjestu povratka",
-      "text": "Kad stanete na raskrižju staza, provjerite putno brojilo i stanje baterije kako biste odlučili kada se vratiti. Brzina se prikazuje u sredini digitalne ploče modela T-01. Na istom zaslonu prikazan je i odabrani način vožnje.",
-      "image_alt": "Digitalna instrumentna ploča T-01 s prikazom brzine, stanja baterije i prijeđene udaljenosti."
-    }
-  }
-},
     "purchase": {
       "configuration": "Konfiguracija",
       "select_variant": "Odaberite",
@@ -415,7 +304,7 @@
       "faq_t02_1_question": "Što je električni terenski motocikl i gdje ga možete voziti?",
       "faq_t02_1_answer_html": "Električni terenski motocikl je motocikl na baterije dizajniran za terensku upotrebu. Vozite T-02 u parkovima i na određenim motoriziranim stazama koje dopuštaju električne motocikle ili na privatnom zemljištu uz dopuštenje. Provjerite lokalna pravila prije korištenja javnih cesta, biciklističkih staza ili zajedničkih staza.",
       "faq_t02_2_question": "Zašto odabrati Panquire T-02 umjesto alternativa?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
       "faq_t02_3_question": "Je li T-02 prikladan za odrasle?",
       "faq_t02_3_answer_html": "Iako je T-02 prikladan za tinejdžere s prethodnim iskustvom vožnje motocikla, prvenstveno je dizajniran za odrasle vozače zbog svoje najveće brzine 100 km/h (62 mph) i najveće snage 13,000 W. Naše testiranje je potvrdilo da T-02 može podržati vozače težine do 150 kg (331 lb) i idealan je za vozače više od 160 cm (5'3\"). Stoga možemo pouzdano reći da iskusni vozači u dobi 16 i više koji ispunjavaju ove zahtjeve mogu voziti T-02 udobno i pouzdano, uz odgovarajuće sigurnosne mjere.",
       "faq_t02_4_question": "Koliki je domet s jednim punjenjem?",
@@ -423,9 +312,9 @@
       "faq_t02_5_question": "Koje jamstvo dobivam?",
       "faq_t02_5_answer_html": "Panquire <a href=\"{{ terms_url }}\">onsko jednogodišnje ograničeno jamstvo </a> pokriva motor, bateriju i kontroler od datuma isporuke. Vaša zakonska potrošačka prava također se primjenjuju.",
       "faq_t02_6_question": "Koliko brzo će biti isporučeno?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Politika dostave</a> for eligibility and timing.",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
       "faq_t02_7_question": "Što ako trebam pomoć ili uslugu?",
-      "faq_t02_7_answer_html": "Pošaljite e-poruku <a href=\"mailto:support@panquire.com\">support@panquire.com</a> ili upotrijebite našu stranicu <a href=\"{{ contact_url }}\">Kontaktirajte nas</a>. Ako ste već naručili, navedite broj svoje narudžbe i kratak opis problema. Za jamstveni zahtjev priložite svoj dokaz o kupnji kako bismo mogli pregledati vaš zahtjev i objasniti sljedeće korake."
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
     }
   },
   "blocks": {

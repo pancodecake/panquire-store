@@ -9,117 +9,6 @@
  */
 {
   "panquire": {
-    "dutch_sections": {
-  "labels": {
-    "model": "Model",
-    "type": "Type",
-    "color": "Farve",
-    "frame_material": "Rammemateriale",
-    "warranty": "Garanti",
-    "after_sales_service": "Service efter køb",
-    "packaging": "Emballage",
-    "package_contents": "Pakkens indhold",
-    "container_loading": "Containerlastning",
-    "motor": "Motor",
-    "range_eco_mode": "Rækkevidde i Eco-tilstand",
-    "climbing_ability": "Stigningsevne",
-    "drivetrain": "Drivlinje",
-    "chain": "Kæde",
-    "power_levels": "Effektniveauer",
-    "operation": "Betjening",
-    "configuration": "Konfiguration",
-    "battery_voltage": "Batterispænding",
-    "nominal_battery_energy": "Batteriets nominelle energi",
-    "charger": "Oplader",
-    "charging_time": "Opladningstid",
-    "front_rear_suspension": "For- og bagaffjedring",
-    "rear_shock": "Bagstøddæmper",
-    "suspension_rider_weight_range": "Førervægt for affjedringen",
-    "brakes": "Bremser",
-    "brake_disc_thickness": "Bremseskivens tykkelse",
-    "brake_lever": "Bremsegreb",
-    "front_tire": "Fordæk",
-    "rear_tire": "Bagdæk",
-    "tire_type": "Dæktype",
-    "brake_pads": "Bremseklodser",
-    "vehicle_dimensions": "Køretøjets mål",
-    "net_weight": "Nettovægt",
-    "gross_weight": "Bruttovægt",
-    "packing_dimensions": "Emballagens mål",
-    "overall_length": "Samlet længde",
-    "overall_width": "Samlet bredde",
-    "overall_height": "Samlet højde",
-    "battery_cell_supplier": "Leverandør af battericeller",
-    "battery_pack_weight": "Batteripakkens vægt"
-  },
-  "values": {
-    "electric_dirt_bike": "Elektrisk terrænmotorcykel",
-    "electric_street_bike": "Elektrisk gademotorcykel",
-    "black": "Sort",
-    "aluminum_alloy": "Aluminiumslegering",
-    "high_strength_aluminum_alloy": "Højstyrkealuminiumslegering",
-    "1_year_limited_warranty_motor_battery_and_controller": "Et års begrænset garanti på motor, batteri og controller",
-    "double_carton": "Dobbelt papkasse",
-    "chain_drive": "Kædetræk",
-    "less_than_30": "Mindre end 30°",
-    "3_level_electronic_adjustment_low_medium_high": "Tre elektroniske niveauer: lavt, mellem og højt",
-    "3_electronic_power_levels": "Tre elektroniske effektniveauer",
-    "removable_lithium_battery_21700_cells": "Aftageligt litiumbatteri med 21700-celler",
-    "hydraulic_suspension": "Hydraulisk affjedring",
-    "adjustable_compression_rebound_and_preload": "Justerbar kompression, retur og forspænding",
-    "dual_piston_hydraulic_disc_brakes": "Hydrauliske skivebremser med to stempler",
-    "reach_adjustable": "Justerbar grebsafstand",
-    "tubed": "Med slange",
-    "hydraulic_brake_pads": "Bremseklodser til hydrauliske bremser",
-    "removable_lithium_ion_battery": "Aftageligt litiumionbatteri",
-    "hydraulic_disc_brakes": "Hydrauliske skivebremser",
-    "1_year": "1 år",
-    "bike_model_specific_removable_battery_model_specific_charger_owners_manual": "Motorcykel, modelspecifikt aftageligt batteri og oplader samt brugervejledning",
-    "handlebar_buttons_no_clutch": "Knapper på styret, ingen kobling",
-    "adjustable_oil_hydraulic_nitrogen_shock_absorber_adjustable_compression_rebound_and_preload": "Justerbar oliehydraulisk kvælstofstøddæmper med justerbar kompression, retur og forspænding"
-  },
-  "recommendations": "Du vil måske også kunne lide",
-  "description": {
-    "t_01": "Let og kraftfuld elektrisk terrænmotorcykel med 9.500 W spidseffekt, 270 Nm drejningsmoment og et batteri på 60 V og 31,2 Ah. Udviklet til unge og voksne til terrænkørsel.",
-    "t_02": "Let og kraftfuld elektrisk terrænmotorcykel med 13.000 W spidseffekt, 270 Nm drejningsmoment og et batteri på 72 V og 41 Ah. Udviklet til unge og voksne til terrænkørsel.",
-    "t_03": "Let elektrisk minimotorcykel med 9.500 W spidseffekt, 270 Nm drejningsmoment og et batteri på 60 V og 31,2 Ah. Udviklet til unge og voksne til kørsel på vej."
-  },
-  "features": {
-    "battery": {
-      "label": "Batteri",
-      "heading": "Hvor langt kan T-02 køre i Eco-tilstand?",
-      "text": "En tur med en lang stigning kræver mere af batteriet end samme afstand på fladt terræn. I T-02’s aluminiumsramme lagrer batteriet på 72 V og 41 Ah 2.952 Wh energi. Panquire angiver op til 90 km i Eco-tilstand. Tag højde for terræn, hastighed, førervægt og forhold, når du planlægger hjemturen. En fuld opladning tager cirka fire timer.",
-      "image_alt": "Batteriet i rammen på en Panquire T-02."
-    },
-    "suspension": {
-      "label": "Bagaffjedring",
-      "heading": "Sådan følger T-02’s bagstøddæmper terrænet",
-      "text": "Når baghjulet kører over en rod, bevæger hjulet sig opad, og fjederen trykkes sammen. Støddæmperen styrer affjedringens bevægelseshastighed, så hjulet kan få kontakt med jorden igen før næste forhindring. Bagaffjedringen på T-02 kan justeres efter førerens vægt og terrænet.",
-      "detail": "Justerbar bagstøddæmper",
-      "image_alt": "Bagstøddæmper og affjedring på Panquire T-02."
-    },
-    "controls": {
-      "label": "Betjening",
-      "heading": "Vælg effektniveau på T-01 og T-02",
-      "text": "Vælg et lavt effektniveau på styret før et smalt stykke af ruten. Begge motorcykler har tre elektroniske niveauer: lavt, mellem og højt. Kontakten bestemmer den motoreffekt, der er tilgængelig via gashåndtaget. Vælg niveau efter terræn og erfaring. Du behøver ikke at betjene en kobling.",
-      "detail": "3 elektroniske effektniveauer | Betjening på styret | Ingen kobling",
-      "image_alt": "Styrbetjening og bremsegreb på Panquire T-02."
-    },
-    "motor": {
-      "label": "Motor",
-      "heading": "Sådan driver T-01 baghjulet",
-      "text": "Når du accelererer ud af et sving, driver elmotoren på T-01 et tandhjul. Kæden overfører bevægelsen til baghjulet. Panquire angiver en spidseffekt på 9,5 kW, den højeste effekt motoren leverer i korte perioder. Den angivne nettovægt er 55 kg.",
-      "detail": "9,5 kW spidseffekt",
-      "image_alt": "Motordæksel og kædetræk på Panquire T-01."
-    },
-    "cockpit": {
-      "label": "Instrumentpanel",
-      "heading": "Aflæs T-01’s instrumentpanel ved vendepunktet",
-      "text": "Når du stopper ved en forgrening, kan du kontrollere triptælleren og batteriniveauet for at afgøre, hvornår du skal vende om. Hastigheden vises midt på T-01’s digitale instrumentpanel. Den samme skærm viser den valgte køretilstand.",
-      "image_alt": "T-01’s digitale instrumentpanel med hastighed, batteriniveau og kørt afstand."
-    }
-  }
-},
     "purchase": {
       "configuration": "Konfiguration",
       "select_variant": "Vælg",
@@ -415,7 +304,7 @@
       "faq_t02_1_question": "Hvad er en elektrisk terrænmotorcykel, og hvor kan man køre på en?",
       "faq_t02_1_answer_html": "En elektrisk terrænmotorcykel er en batteridrevet motorcykel designet til off-road brug. Kør T-02 i parker og på udpegede motoriserede stier, der tillader elektriske motorcykler, eller på privat grund med tilladelse. Tjek lokale regler, før du bruger offentlige veje, cykelstier eller fælles stier.",
       "faq_t02_2_question": "Hvorfor vælge Panquire T-02 frem for alternativer?",
-      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url }}\">Compare Models</a>.",
+      "faq_t02_2_answer_html": "The T-02 combines 13 kW of peak motor power, a removable 72V battery and an adjustable rear shock at its listed vehicle price. If you’re considering the Sur-Ron Ultra Bee, 79BIKE Falcon Pro or Qronge X7 Spark, compare the exact configurations, battery capacities and purchase prices in <a href=\"{{ compare_url ",
       "faq_t02_3_question": "Er T-02 velegnet til voksne?",
       "faq_t02_3_answer_html": "T-02 er egnet til teenagere med erfaring i at køre motorcykel. Med en topfart på 100 km/h (62 mph) og en spidseffekt på 13,000 W er den dog primært designet til førere af voksenstørrelse. Vores test viser, at T-02 kan bære førere på op til 150 kg (331 lb) og passer bedst til førere over 160 cm (5'3\"). Erfarne førere på 16 år og derover, som opfylder disse krav, kan derfor køre komfortabelt og med god kontrol, når de tager de nødvendige sikkerhedsforholdsregler.",
       "faq_t02_4_question": "Hvad er rækkevidden på en enkelt opladning?",
@@ -423,9 +312,9 @@
       "faq_t02_5_question": "Hvilken garanti får jeg?",
       "faq_t02_5_answer_html": "Panquires <a href=\"{{ terms_url }}\">one-års begrænsede garanti</a> dækker motoren, batteriet og controlleren fra leveringsdatoen. Dine lovbestemte forbrugerrettigheder gælder også.",
       "faq_t02_6_question": "Hvor hurtigt vil det sendes?",
-      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url }}\">Forsendelsespolitik</a> for eligibility and timing.",
+      "faq_t02_6_answer_html": "We aim to dispatch in-stock orders within three business days after payment confirmation and any required checks. If you preorder, you’ll see the applicable schedule before you pay. Delivery takes up to 30 calendar days from order confirmation in the United States, Canada, Mexico and Europe, and up to 35 calendar days elsewhere. See the <a href=\"{{ shipping_url ",
       "faq_t02_7_question": "Hvad hvis jeg har brug for hjælp eller service?",
-      "faq_t02_7_answer_html": "Send en e-mail til <a href=\"mailto:support@panquire.com\">support@panquire.com</a> eller brug vores <a href=\"{{ contact_url }}\">Kontakt os</a> side. Hvis du allerede har bestilt, skal du inkludere dit ordrenummer og en kort beskrivelse af problemet. For et garantikrav skal du inkludere dit købsbevis, så vi kan gennemgå dit krav og forklare de næste trin."
+      "faq_t02_7_answer_html": "Email <a href=\"mailto:support@panquire.com\">support@panquire.com</a> or <a href=\"{{ contact_url "
     }
   },
   "blocks": {

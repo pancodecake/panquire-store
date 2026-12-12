@@ -4,22 +4,19 @@
     <pq-product-tabs>
       <div class="pq-product-tablist" role="tablist" aria-label="{{ section.settings.heading | escape }}">
         {% for block in section.blocks %}
-        {% assign feature_group = block.id | prepend: 'features.' %}
-          <button type="button" role="tab" id="Tab-{{ section.id }}-{{ block.id }}" aria-controls="Panel-{{ section.id }}-{{ block.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{% capture feature_copy %}{% render 'pq-dutch-copy', group: feature_group, key: 'label', text: block.settings.label %}{% endcapture %}{{ feature_copy | escape_once }}</button>
+          <button type="button" role="tab" id="Tab-{{ section.id }}-{{ block.id }}" aria-controls="Panel-{{ section.id }}-{{ block.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{{ block.settings.label | escape }}</button>
         {% endfor %}
       </div>
       {% for block in section.blocks %}
-        {% assign feature_group = block.id | prepend: 'features.' %}
         <article class="pq-product-tabpanel" role="tabpanel" id="Panel-{{ section.id }}-{{ block.id }}" aria-labelledby="Tab-{{ section.id }}-{{ block.id }}" tabindex="0" {{ block.shopify_attributes }}{% unless forloop.first %} hidden{% endunless %}>
           <div class="pq-product-tabpanel-copy">
-            <h3>{% capture feature_copy %}{% render 'pq-dutch-copy', group: feature_group, key: 'heading', text: block.settings.heading %}{% endcapture %}{{ feature_copy | escape_once }}</h3>
-            <p>{% capture feature_copy %}{% render 'pq-dutch-copy', group: feature_group, key: 'text', text: block.settings.text %}{% endcapture %}{{ feature_copy | escape_once }}</p>
-            {% if block.settings.detail != blank %}<strong>{% capture feature_copy %}{% render 'pq-dutch-copy', group: feature_group, key: 'detail', text: block.settings.detail %}{% endcapture %}{{ feature_copy | escape_once }}</strong>{% endif %}
+            <h3>{{ block.settings.heading | escape }}</h3>
+            <p>{{ block.settings.text | escape }}</p>
+            {% if block.settings.detail != blank %}<strong>{{ block.settings.detail | escape }}</strong>{% endif %}
           </div>
           {% if block.settings.image != blank %}
-            {% capture feature_alt %}{% render 'pq-dutch-copy', group: feature_group, key: 'image_alt', text: block.settings.image_alt %}{% endcapture %}
             <div class="pq-product-feature-image">
-              {{ block.settings.image | image_url: width: 1600 | image_tag: widths: '480, 750, 1100, 1600', sizes: '(min-width: 750px) 520px, 100vw', loading: 'lazy', alt: feature_alt, class: 'pq-image' }}
+              {{ block.settings.image | image_url: width: 1600 | image_tag: widths: '480, 750, 1100, 1600', sizes: '(min-width: 750px) 520px, 100vw', loading: 'lazy', alt: block.settings.image_alt, class: 'pq-image' }}
             </div>
           {% endif %}
         </article>
