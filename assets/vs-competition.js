@@ -151,6 +151,7 @@
     ['ratedPower', 'Continuous / Rated Motor Power', 'Performance'],
     ['voltage', 'Battery Voltage', 'Battery & range'],
     ['capacity', 'Battery Capacity', 'Battery & range'],
+    ['batteryEnergy', 'Battery Energy', 'Battery & range'],
     ['removable', 'Removable Battery', 'Battery & range'],
     ['range', 'Published Range', 'Battery & range'],
     ['wheels', 'Wheel Size', 'Chassis'],
@@ -177,14 +178,14 @@
   function regionalRadarSpecs(bike) {
     const voltage = radarMeasurement(bike.voltage, { V: 1 });
     const capacity = radarMeasurement(bike.capacity, { Ah: 1 });
-    const batteryEnergy = radarMeasurement(bike.battery, { Wh: 0.001, kWh: 1 })
+    const batteryEnergy = radarMeasurement(bike.batteryEnergy || bike.battery, { Wh: 0.001, kWh: 1 })
       ?? (voltage !== null && capacity !== null ? voltage * capacity / 1000 : null);
     const values = {
       peak_motor_power: radarMeasurement(bike.peakPower, { W: 1, kW: 1000 }),
       continuous_motor_power: radarMeasurement(bike.ratedPower, { W: 1, kW: 1000 }),
       maximum_speed: radarMeasurement(bike.topSpeed, { 'km/h': 1, mph: 1.609344 }),
       battery_energy: batteryEnergy,
-      ready_to_ride_weight: radarMeasurement(bike.weight, { kg: 1, lb: 0.45359237, lbs: 0.45359237 })
+      ready_to_ride_weight: radarMeasurement(bike.weight?.replace(/\s+(?:net|curb|including battery)$/i, ''), { kg: 1, lb: 0.45359237, lbs: 0.45359237 })
     };
     return Object.fromEntries(Object.entries(values).map(([key, value]) => [key, {
       value, plotValue: value, display: bike[regionalRadarFields[key]]
@@ -666,6 +667,7 @@
     render(animate) {
       this.selected = {};
       const pair = this.regionalModels?.[this.selects.panquire.value]?.find(({ handle }) => handle === this.selects.competitor.value);
+      this.percentDifferences = pair?.percentDifferences;
       const currency = this.config.regionalCurrency;
       for (const side of ['panquire', 'competitor']) {
         let record = this.records[side].find((item) => item.handle === this.selects[side].value) || normalize({ name: 'No comparison available', fields: {} });
@@ -798,7 +800,17 @@
         row.append(heading, leftCell, rightCell);
         if (margins) {
           const cell = element('td'), delta = difference(spec, left, right);
-          if (delta !== null) cell.append(element('span', delta, 'pq-compare__delta')); else cell.textContent = '—';
+          if (delta !== null) {
+            const baseline = right.specs[spec.key].value;
+            const showPercent = this.percentDifferences?.includes(spec.key)
+              && (spec.key !== 'price' || this.config.regionalCurrency === 'USD') && baseline > 0;
+            const percent = showPercent ? (left.specs[spec.key].value - baseline) / baseline : null;
+            const label = percent === null ? delta : delta + ' (' + new Intl.NumberFormat('en-US', {
+              style: 'percent', signDisplay: 'exceptZero', maximumFractionDigits: 1,
+              minimumFractionDigits: spec.key === 'price' ? 1 : 0
+            }).format(percent) + ')';
+            cell.append(element('span', label, 'pq-compare__delta'));
+          } else cell.textContent = '—';
           row.append(cell);
         }
         body.append(row);
