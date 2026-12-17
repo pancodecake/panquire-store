@@ -24,8 +24,8 @@
     class="{{ class }}"
   {% endif %}
 >
-  {%- render 'slideshow-arrow', action: 'previous', icon_style: icon_style, icon_shape: icon_shape -%}
-  {%- render 'slideshow-arrow', action: 'next', icon_style: icon_style, icon_shape: icon_shape -%}
+  {%- render 'slideshow-arrow', action: 'previous', icon_style: icon_style, icon_shape: icon_shape, overlay: true -%
+  {%- render 'slideshow-arrow', action: 'next', icon_style: icon_style, icon_shape: icon_shape, overlay: true -%
 </slideshow-arrows>
 
 {% stylesheet %}
@@ -73,6 +73,10 @@
     min-width: var(--minimum-touch-target);
     padding: 0 var(--padding-xs);
     color: var(--color-white);
+  }
+
+  slideshow-arrows .slideshow-control--previous .icon-slideshow-arrow {
+    rotate: 180deg;
   }
 
   slideshow-arrows .slideshow-control.slideshow-control--style-none {
