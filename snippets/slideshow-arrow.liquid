@@ -6,6 +6,8 @@
   @param {string} [icon_shape] - { 'none' | 'circle' | 'square' } The shape of the icon background, defaults to 'none'.
   @param {string} [icon_size] - { 'small' | 'medium' | 'large' } The size of the icon, defaults to 'medium'.
 
+  @param {boolean} [overlay] - Whether to use the overlay slideshow icon.
+
   @example
   {%- render 'slideshow-arrow', action: 'previous' -%}
 {%- enddoc -%}
@@ -31,7 +33,7 @@
     {% if shape != 'none' %} slideshow-control--shape-{{ shape }}{% endif %}
     slideshow-control--style-{{ style }}
     button button-unstyled button-unstyled--transparent
-    {% if action == 'previous' %} flip-x{% endif %}
+    {% if action == 'previous' and overlay != true %} flip-x{% endif %}
   "
   {% if action == 'previous' %}
     aria-label="{{ 'accessibility.slideshow_previous' | t }}"
@@ -41,8 +43,10 @@
   on:click="/{{ action }}"
   ref="{{ action }}"
 >
-  <span class="svg-wrapper icon-{{ icon_name }}">
-    {%- if icon_name == 'caret' -%}
+  <span class="svg-wrapper {% if overlay %}icon-slideshow-arrow{% else %}icon-{{ icon_name }}{% endif %}">
+    {%- if overlay -%}
+      {{- 'icon-slideshow-arrow.svg' | inline_asset_content -}}
+    {%- elsif icon_name == 'caret' -%}
       {{- 'icon-caret.svg' | inline_asset_content -}}
     {%- else -%}
       {{- 'icon-arrow.svg' | inline_asset_content -}}
